@@ -229,7 +229,7 @@ From the repository root, run `python3 -m http.server 8000 --bind 127.0.0.1 --di
 |---|---|
 | 🌐 Web | [Play now](https://lnn0611111.github.io/army-of-darkness-defense/) |
 | 🍎 macOS · Apple silicon / Intel | [AOD-Mac.dmg](https://github.com/LNN0611111/army-of-darkness-defense/releases/download/motionfix-3/AOD-Mac.dmg) |
-| 🪟 Windows x64 / ARM64 | [AOD.exe](https://github.com/LNN0611111/army-of-darkness-defense/releases/download/motionfix-3/AOD.exe) / [AOD-ARM64.exe](https://github.com/LNN0611111/army-of-darkness-defense/releases/download/motionfix-3/AOD-ARM64.exe) |
+| 🪟 Windows x64 / ARM64 | [x86-64 · AOD.exe](https://github.com/LNN0611111/army-of-darkness-defense/releases/download/motionfix-3/AOD.exe) / [AOD-ARM64.exe](https://github.com/LNN0611111/army-of-darkness-defense/releases/download/motionfix-3/AOD-ARM64.exe) |
 | 📱 iOS / iPadOS | [AOD-iOS.ipa](https://github.com/LNN0611111/army-of-darkness-defense/releases/download/motionfix-3/AOD-iOS.ipa)（需自行簽署 / sideload） |
 | 🤖 Android | [AOD-Android.apk](https://github.com/LNN0611111/army-of-darkness-defense/releases/download/motionfix-3/AOD-Android.apk) |
 | Web export | [aod-web-html5.zip](https://github.com/LNN0611111/army-of-darkness-defense/releases/download/motionfix-3/aod-web-html5.zip) |
