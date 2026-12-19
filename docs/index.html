@@ -4,7 +4,20 @@
 		<meta charset="utf-8">
 		<meta name="credits" content="Original Godot rebuild by Sparky125. AI assistance from Google Antigravity and OpenAI Codex.">
 		<meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
-		<title>AOD — Army of Darkness Defense</title>
+		<title>Army of Darkness Defense Remake | Play Free Online</title>
+<meta name="description" content="Play the free Godot fan remake of the 2011 tower defense game in your browser. Replay 50 classic waves or enable DLC Mode for 100 waves and Insane Mode.">
+<link rel="canonical" href="https://lnn0611111.github.io/army-of-darkness-defense/">
+<meta name="robots" content="max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Army of Darkness Defense Remake | Play Free Online">
+<meta property="og:description" content="Play the free Godot fan remake of the 2011 tower defense game in your browser. Replay 50 classic waves or enable DLC Mode for 100 waves and Insane Mode.">
+<meta property="og:url" content="https://lnn0611111.github.io/army-of-darkness-defense/">
+<meta property="og:image" content="https://lnn0611111.github.io/army-of-darkness-defense/media/original/01_main_menu.png">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="1050">
+<meta property="og:image:alt" content="Army of Darkness Defense fan remake main menu">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "VideoGame", "name": "Army of Darkness Defense (Godot Remake)", "url": "https://lnn0611111.github.io/army-of-darkness-defense/", "image": "https://lnn0611111.github.io/army-of-darkness-defense/media/original/01_main_menu.png", "description": "Play the free Godot fan remake of the 2011 tower defense game in your browser. Replay 50 classic waves or enable DLC Mode for 100 waves and Insane Mode.", "inLanguage": ["en", "zh-Hant", "zh-Hans"], "alternateName": "AOD", "genre": "Tower defense", "isAccessibleForFree": true, "gamePlatform": ["Web browser", "Windows", "macOS", "Android", "iOS", "iPadOS"], "subjectOf": {"@type": "WebPage", "url": "https://lnn0611111.github.io/army-of-darkness-defense/guide.html"}}</script>
 		<!-- iOS: launching from the Home Screen runs the game standalone —
 		fullscreen, no Safari bars (iPhone Safari has no in-page Fullscreen
 		API, so this is the only true-fullscreen path there) -->
@@ -97,23 +110,43 @@ body {
 	text-align: center;
 	z-index: 1;
 }
-		</style>
+		#game-info {
+ position:absolute;
+ top:0;
+ left:0;
+ right:0;
+ padding: max(8px, env(safe-area-inset-top)) 8px 12px;
+ text-align:center;
+ background:linear-gradient(#000e,#000a 78%,transparent);
+ font: 14px/1.4 system-ui, sans-serif;
+}
+#game-info h1 { margin:0; font-size:clamp(15px,2.3vw,20px); }
+#game-info a { color:#ffd185; text-underline-offset:3px; }
+@media (max-height:400px) {
+ #game-info { font-size:12px; padding:4px 8px 8px; }
+ #game-info h1 { display:inline; font-size:13px; margin-right:10px; }
+}
+</style>
 		<link id="-gd-engine-icon" rel="icon" type="image/png" href="index.icon.png" />
 <link rel="apple-touch-icon" href="index.apple-touch-icon.png"/>
 
 	</head>
 	<body>
-		<canvas id="canvas">
+		<canvas id="canvas" aria-label="Army of Darkness Defense — free Godot fan remake">
 			Your browser does not support the canvas tag.
 		</canvas>
 
 		<noscript>
-			Your browser does not support JavaScript.
+			Enable JavaScript to play Army of Darkness Defense. <a href="guide.html">Read the game guide and find downloads.</a>
 		</noscript>
 
 		<div id="status">
 			<img id="status-splash" class="show-image--true fullsize--true use-filter--true" src="index.png" alt="">
-			<progress id="status-progress"></progress>
+			<header id="game-info">
+    <h1>Army of Darkness Defense Remake</h1>
+    <a href="guide.html" target="_blank" rel="noopener">Controls, gameplay videos &amp; downloads</a>
+   </header>
+   <progress id="status-progress"></progress>
 			<div id="status-notice"></div>
 		</div>
 
