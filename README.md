@@ -2,7 +2,7 @@
 
 # ⚔️ AOD — Army of Darkness Defense
 
-### Godot 4.7.2 Remake & DLC Expansion
+### Godot 4.7.2 Remake & Free DLC Expansion · Up to 100 waves
 
 **[English](#english) · [繁體中文](#zh-tw) · [简体中文](#zh-cn)**
 
@@ -26,7 +26,7 @@ The original Godot rebuild is by [Sparky125](https://github.com/Sparky125/aod-re
 
 The original 2011 iOS release of *Army of Darkness Defense* shipped only as a 32-bit app. This Godot remake brings the fight back to the screens we use today. Defend the Necronomicon on **Windows (x64 or ARM64), macOS (Apple silicon or Intel), Android, iPhone and iPad**, or play in a **WebGL 2 browser** on a compatible computer, tablet or phone. The iOS and iPadOS package requires your own signature.
 
-Replay all 50 classic waves with the Wave Picker. Turn on **DLC Mode** to push through Wave 100 and take on Insane Mode.
+**Up to 100 waves** — replay the 50 classic waves with the Wave Picker, or turn on the **Free DLC Expansion** for 50 more waves and Insane Mode.
 
 ### 🎮 Original Content
 
@@ -41,7 +41,7 @@ Replay all 50 classic waves with the Wave Picker. Turn on **DLC Mode** to push t
 - Full 50 waves + Endless, Wave Picker, named save slots, custom gold / levels
 - Original-mechanism toggles: `Original Knockback`, `Original Catapults`, `Original Healer Logic`
 
-### 🔥 DLC Content
+### 🔥 Free DLC Expansion
 
 > Enable **DLC Content** in Settings (turning it off never touches your save). Clearing Wave 50 unlocks raised level caps and these new mechanics:
 
@@ -75,9 +75,9 @@ Replay all 50 classic waves with the Wave Picker. Turn on **DLC Mode** to push t
 
 ### 💬 Author's Note
 
-> I stumbled across the Godot rebuild by [Sparky125](https://github.com/Sparky125) ([Sparky125/aod-rebuild](https://github.com/Sparky125/aod-rebuild)) online by pure chance, and it immediately brought back all the joy of playing the 2011 *Army of Darkness Defense* — charging into Deadites with a chainsaw while juggling iron and troops. Thanks to the groundwork Sparky125 had already laid, I could dive straight into fine-tuning the game. Starting from scratch would have taken me much longer. Driven to capture that authentic feel, I spent two straight weeks burning through Google AI Pro tokens, relentlessly comparing animations, interactions, mechanics, and game feel side-by-side against the 2011 original until this version finally came together.
+> I stumbled across the Godot rebuild by [Sparky125](https://github.com/Sparky125) ([Sparky125/aod-rebuild](https://github.com/Sparky125/aod-rebuild)) online by pure chance, and it immediately brought back all the joy of playing the 2011 *Army of Darkness Defense* — charging into Deadites with a chainsaw while juggling iron and troops. Thanks to the groundwork Sparky125 had already laid, I could dive straight into fine-tuning the game. Starting from scratch would have taken me much longer. For two weeks, I worked with AI tools to compare the animations, combat timing, skill effects and balance against the 2011 original. I wanted the first swing of the chainsaw and the first blast of the boomstick to feel just as you remembered them.
 >
-> To make up for one of my biggest regrets from the original game — not being able to replay earlier waves or keep pushing beyond Wave 50 — I added a Wave Picker and an optional **DLC Mode** that expands the campaign all the way to Wave 100 plus Insane Mode, packed with new gameplay-enhancing perks, mobile portrait ergonomics, and more. Classic mechanics (Original Catapults, Original Knockback, and Original Healer Logic) are also preserved as optional toggles, so you can soak in the pure 2011 nostalgia while enjoying the new DLC content I crafted.
+> To make up for one of my biggest regrets from the original game — not being able to replay earlier waves or keep pushing beyond Wave 50 — I added a Wave Picker and a free, optional **DLC Mode** that expands the campaign all the way to Wave 100 plus Insane Mode, packed with new gameplay-enhancing perks, mobile portrait ergonomics, and more. Classic mechanics (Original Catapults, Original Knockback, and Original Healer Logic) are also preserved as optional toggles, so you can soak in the pure 2011 nostalgia while enjoying the new DLC content I crafted.
 >
 > This is a strictly non-commercial fan tribute and preservation project. All original characters, voices, artwork, and IP belong to MGM / Backflip Studios, with foundational rebuild credit going to [Sparky125/aod-rebuild](https://github.com/Sparky125/aod-rebuild). If you run into any bugs or balance issues, please feel free to report them — thank you all for playing! Hail to the King, baby!
 
@@ -91,7 +91,7 @@ Replay all 50 classic waves with the Wave Picker. Turn on **DLC Mode** to push t
 
 2011 年推出的《Army of Darkness Defense》iOS 原版只支援 32 位元，換了新手機，許多老玩家也就告別了那座城堡。這次用 Godot 重製，讓大家能在 **Windows（x64、ARM64）、macOS（Apple 晶片、Intel）、Android、iPhone 和 iPad** 上重返戰場，也能在支援 **WebGL 2** 的電腦、平板或手機瀏覽器直接遊玩。iOS 與 iPadOS 安裝檔需自行簽署。
 
-重製版保留原版 50 波戰役，還能自由選關，重溫最喜歡的戰鬥。開啟 **DLC 模式** 後，就能一路打到第 100 波，再挑戰 Insane 瘋狂模式。
+**最多可玩到第 100 波**。你可以自由選關，重溫經典的 50 波戰役，也可以開啟**免費 DLC 擴充內容**，再戰 50 波，挑戰 Insane 瘋狂模式。
 
 ### 🎮 原版內容
 
@@ -108,7 +108,7 @@ Replay all 50 classic waves with the Wave Picker. Turn on **DLC Mode** to push t
 - 原版機制開關：`Original Knockback`、`Original Catapults`、`Original Healer Logic`（反編譯自 2011 原版）
 - 手機直立模式（可調整鏡頭距離）、即時三語切換（English／繁體／简体）
 
-### 🔥 DLC 內容
+### 🔥 免費 DLC 擴充內容
 
 > 於設定中勾選 **DLC Content** 開啟，關閉後不會影響原有進度；破完第 50 波後解鎖等級上限提升與以下新機制。
 
@@ -142,9 +142,9 @@ Replay all 50 classic waves with the Wave Picker. Turn on **DLC Mode** to push t
 
 ### 💬 作者的話
 
-> 偶然在上網時發現了基於 [Sparky125](https://github.com/Sparky125)（[Sparky125/aod-rebuild](https://github.com/Sparky125/aod-rebuild)）打造的 Godot 重建版本，頓時喚起了 2011 年玩《Army of Darkness Defense》時那份一邊揮舞電鋸衝鋒、一邊算鐵叫兵的熱血記憶。多虧 Sparky125 先打下了這麼扎實的基礎，我才能直接著手打磨遊戲的細節。要是從零開始，肯定得花上更多時間。為了讓這個版本更貼近當年原汁原味的體驗，我不間斷地將它與 2011 年原版在動畫細節、互動手感、數值邏輯與遊戲性上逐項比對，前後整整燒了兩個禮拜的 Google AI Pro Token，反覆測試與修補，最終做出了現在這個版本。
+> 偶然在上網時發現了基於 [Sparky125](https://github.com/Sparky125)（[Sparky125/aod-rebuild](https://github.com/Sparky125/aod-rebuild)）打造的 Godot 重建版本，頓時喚起了 2011 年玩《Army of Darkness Defense》時那份一邊揮舞電鋸衝鋒、一邊算鐵叫兵的熱血記憶。多虧 Sparky125 先打下了這麼扎實的基礎，我才能直接著手打磨遊戲的細節。要是從零開始，肯定得花上更多時間。為了找回當年的手感，我花了整整兩個星期，在 AI 工具的協助下，反覆對照 2011 年原版的動畫、戰鬥節奏、技能效果與數值。希望你再次揮動電鋸、扣下霰彈槍扳機的那一刻，也能找回記憶中的感動。
 >
-> 為了彌補當年原版破完 50 關後就無法回頭重玩前面關卡、也玩不到更多後續關卡的遺憾，我特別加入了自由選關功能與可隨時開關的 **DLC 模式**——將關卡一路擴張至 100 關並新增 Insane 瘋狂模式，也設計了許多強化遊戲性的新機制（英雄專屬進階技能、技能特效與連攜強化、手機直立單手操作等）。同時，原版碎石陣、原版擊退與原版補血走位也都以可選開關的形式完整保留，讓老玩家既能沉浸在 2011 年本作帶給大家的純粹快樂當中，也能盡情享受我親手製作的 DLC 內容。
+> 為了彌補當年原版破完 50 關後就無法回頭重玩前面關卡、也玩不到更多後續關卡的遺憾，我特別加入了自由選關功能與可隨時開關的**免費 DLC 模式**——將關卡一路擴張至 100 關並新增 Insane 瘋狂模式，也設計了許多強化遊戲性的新機制（英雄專屬進階技能、技能特效與連攜強化、手機直立單手操作等）。同時，原版碎石陣、原版擊退與原版補血走位也都以可選開關的形式完整保留，讓老玩家既能沉浸在 2011 年本作帶給大家的純粹快樂當中，也能盡情享受我親手製作的 DLC 內容。
 >
 > 本專案純屬非營利粉絲致敬與技術保存作品，所有原作角色、配音、美術與世界觀版權均歸原版權方（MGM / Backflip Studios）所有，原始重建架構功勞歸於 [Sparky125/aod-rebuild](https://github.com/Sparky125/aod-rebuild)。遊玩過程中若遇到任何 Bug 或平衡性問題，都非常歡迎隨時回報與交流，感謝每一位遊玩的大家！——Hail to the King, baby!
 
@@ -158,7 +158,7 @@ Replay all 50 classic waves with the Wave Picker. Turn on **DLC Mode** to push t
 
 2011 年推出的《Army of Darkness Defense》iOS 原版只支持 32 位，换了新手机，许多老玩家也就告别了那座城堡。这次用 Godot 重制，让大家能在 **Windows（x64、ARM64）、macOS（Apple 芯片、Intel）、Android、iPhone 和 iPad** 上重返战场，也能在支持 **WebGL 2** 的电脑、平板或手机浏览器直接游玩。iOS 与 iPadOS 安装包需自行签名。
 
-重制版保留原版 50 波战役，还能自由选关，重温最喜欢的战斗。开启 **DLC 模式** 后，就能一路打到第 100 波，再挑战 Insane 疯狂模式。
+**最多可玩到第 100 波**。你可以自由选关，重温经典的 50 波战役，也可以开启**免费 DLC 扩展内容**，再战 50 波，挑战 Insane 疯狂模式。
 
 ### 🎮 原版内容
 
@@ -173,7 +173,7 @@ Replay all 50 classic waves with the Wave Picker. Turn on **DLC Mode** to push t
 - 完整 50 波 + 无尽模式、自由选关、多栏位命名存档、自定义金币／等级
 - 原版机制开关：`Original Knockback`、`Original Catapults`、`Original Healer Logic`
 
-### 🔥 DLC 内容
+### 🔥 免费 DLC 扩展内容
 
 > 在设置中勾选 **DLC Content** 开启，关闭不影响原有进度；通关第 50 波后解锁等级上限提升与以下新机制。
 
@@ -207,9 +207,9 @@ Replay all 50 classic waves with the Wave Picker. Turn on **DLC Mode** to push t
 
 ### 💬 作者的话
 
-> 偶然在上网时发现了基于 [Sparky125](https://github.com/Sparky125)（[Sparky125/aod-rebuild](https://github.com/Sparky125/aod-rebuild)）打造的 Godot 重建版本，顿时唤起了 2011 年玩《Army of Darkness Defense》时那份一边挥舞电锯冲锋、一边算铁叫兵的热血记忆。多亏 Sparky125 先打下了这么扎实的基础，我才能直接着手打磨游戏的细节。要是从零开始，肯定得花上更多时间。为了让这个版本更贴近当年原汁原味的体验，我不间断地将它与 2011 年原版在动画细节、交互手感、数值逻辑与游戏性上逐项比对，前后整整烧了两个礼拜的 Google AI Pro Token，反复测试与修补，最终做出了现在这个版本。
+> 偶然在上网时发现了基于 [Sparky125](https://github.com/Sparky125)（[Sparky125/aod-rebuild](https://github.com/Sparky125/aod-rebuild)）打造的 Godot 重建版本，顿时唤起了 2011 年玩《Army of Darkness Defense》时那份一边挥舞电锯冲锋、一边算铁叫兵的热血记忆。多亏 Sparky125 先打下了这么扎实的基础，我才能直接着手打磨游戏的细节。要是从零开始，肯定得花上更多时间。为了找回当年的手感，我花了整整两个星期，在 AI 工具的协助下，反复对照 2011 年原版的动画、战斗节奏、技能效果与数值。希望你再次挥动电锯、扣下霰弹枪扳机的那一刻，也能找回记忆中的感动。
 >
-> 为了弥补当年原版破完 50 关后就无法回头重玩前面关卡、也玩不到更多后续关卡的遗憾，我特别加入了自由选关功能与可随时开关的 **DLC 模式**——将关卡一路扩张至 100 关并新增 Insane 疯狂模式，也设计了许多增强游戏性的新机制（英雄专属进阶技能、技能特效与连携强化、手机竖屏单手操作等）。同时，原版碎石阵、原版击退与原版补血走位也都以可选开关的形式完整保留，让老玩家既能沉浸在 2011 年本作带给大家的纯粹快乐当中，也能尽情享受我亲手制作的 DLC 内容。
+> 为了弥补当年原版破完 50 关后就无法回头重玩前面关卡、也玩不到更多后续关卡的遗憾，我特别加入了自由选关功能与可随时开关的**免费 DLC 模式**——将关卡一路扩张至 100 关并新增 Insane 疯狂模式，也设计了许多增强游戏性的新机制（英雄专属进阶技能、技能特效与连携强化、手机竖屏单手操作等）。同时，原版碎石阵、原版击退与原版补血走位也都以可选开关的形式完整保留，让老玩家既能沉浸在 2011 年本作带给大家的纯粹快乐当中，也能尽情享受我亲手制作的 DLC 内容。
 >
 > 本项目纯属非营利粉丝致敬与技术保存作品，所有原作角色、配音、美术与世界观版权均归原版权方（MGM / Backflip Studios）所有，原始重建架构功劳归于 [Sparky125/aod-rebuild](https://github.com/Sparky125/aod-rebuild)。游玩过程中若遇到任何 Bug 或平衡性问题，都非常欢迎随时反馈与交流，感谢每一位游玩的大家！——Hail to the King, baby!
 
