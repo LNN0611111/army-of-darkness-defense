@@ -6,7 +6,7 @@
 
 **[English](#english) · [繁體中文](#zh-tw) · [简体中文](#zh-cn)**
 
-**[▶ Play online](https://lnn0611111.github.io/aod-defense/) · [itch.io](https://lnn0611111.itch.io/aod-defense) · [Downloads](https://github.com/LNN0611111/aod-defense/releases/tag/motionfix-3) · [Contributors](CONTRIBUTORS.md)**
+**[▶ Play online](https://lnn0611111.github.io/army-of-darkness-defense/) · [itch.io](https://lnn0611111.itch.io/aod-defense) · [Downloads](https://github.com/LNN0611111/army-of-darkness-defense/releases/tag/motionfix-3) · [Contributors](CONTRIBUTORS.md)**
 
 <img src="docs/media/original/01_main_menu.png" width="820" alt="Army of Darkness Defense main menu">
 
@@ -22,7 +22,7 @@ The original Godot rebuild is by [Sparky125](https://github.com/Sparky125/aod-re
 
 ## 🇺🇸 English
 
-[Play in your browser](https://lnn0611111.github.io/aod-defense/)
+[Play in your browser](https://lnn0611111.github.io/army-of-darkness-defense/)
 
 The original 2011 iOS release of *Army of Darkness Defense* shipped only as a 32-bit app. This Godot remake brings the fight back to the screens we use today. Defend the Necronomicon on **Windows (x64 or ARM64), macOS (Apple silicon or Intel), Android, iPhone and iPad**, or play in a **WebGL 2 browser** on a compatible computer, tablet or phone. The iOS and iPadOS package requires your own signature.
 
@@ -36,7 +36,7 @@ Replay all 50 classic waves with the Wave Picker. Turn on **DLC Mode** to push t
 
 | Portrait mode with adjustable zoom | Original upgrade screen |
 |:---:|:---:|
-| <img src="docs/media/original/03_portrait_mode.png" width="200"> | <a href="https://lnn0611111.github.io/aod-defense/media/original/04_original_upgrades.mp4"><img src="docs/media/original/04_original_upgrades.gif" width="420"></a> |
+| <img src="docs/media/original/03_portrait_mode.png" width="200"> | <a href="https://lnn0611111.github.io/army-of-darkness-defense/media/original/04_original_upgrades.mp4"><img src="docs/media/original/04_original_upgrades.gif" width="420"></a> |
 
 - Full 50 waves + Endless, Wave Picker, named save slots, custom gold / levels
 - Original-mechanism toggles: `Original Knockback`, `Original Catapults`, `Original Healer Logic`
@@ -47,15 +47,15 @@ Replay all 50 classic waves with the Wave Picker. Turn on **DLC Mode** to push t
 
 **DLC upgrade screen**
 
-<a href="https://lnn0611111.github.io/aod-defense/media/dlc/01_dlc_upgrades.mp4"><img src="docs/media/dlc/01_dlc_upgrades.gif" width="640"></a>
+<a href="https://lnn0611111.github.io/army-of-darkness-defense/media/dlc/01_dlc_upgrades.mp4"><img src="docs/media/dlc/01_dlc_upgrades.gif" width="640"></a>
 
 **Troop rush in action with stronger troops and rebalanced skills**
 
-<a href="https://lnn0611111.github.io/aod-defense/media/dlc/02_troop_rush.mp4"><img src="docs/media/dlc/02_troop_rush.gif" width="640"></a>
+<a href="https://lnn0611111.github.io/army-of-darkness-defense/media/dlc/02_troop_rush.mp4"><img src="docs/media/dlc/02_troop_rush.gif" width="640"></a>
 
 | Super Boomstick freezes enemies for 4 seconds | Book of the Dead pulls enemies into the vortex |
 |:---:|:---:|
-| <a href="https://lnn0611111.github.io/aod-defense/media/dlc/03_super_boomstick_freeze.mp4"><img src="docs/media/dlc/03_super_boomstick_freeze.gif" width="420"></a> | <a href="https://lnn0611111.github.io/aod-defense/media/dlc/04_vortex_pull.mp4"><img src="docs/media/dlc/04_vortex_pull.gif" width="420"></a> |
+| <a href="https://lnn0611111.github.io/army-of-darkness-defense/media/dlc/03_super_boomstick_freeze.mp4"><img src="docs/media/dlc/03_super_boomstick_freeze.gif" width="420"></a> | <a href="https://lnn0611111.github.io/army-of-darkness-defense/media/dlc/04_vortex_pull.mp4"><img src="docs/media/dlc/04_vortex_pull.gif" width="420"></a> |
 
 <sub>Click any animation to watch the HD video.</sub>
 
@@ -87,7 +87,7 @@ Replay all 50 classic waves with the Wave Picker. Turn on **DLC Mode** to push t
 
 ## 🇹🇼 繁體中文
 
-[線上遊玩](https://lnn0611111.github.io/aod-defense/)
+[線上遊玩](https://lnn0611111.github.io/army-of-darkness-defense/)
 
 2011 年推出的《Army of Darkness Defense》iOS 原版只支援 32 位元，換了新手機，許多老玩家也就告別了那座城堡。這次用 Godot 重製，讓大家能在 **Windows（x64、ARM64）、macOS（Apple 晶片、Intel）、Android、iPhone 和 iPad** 上重返戰場，也能在支援 **WebGL 2** 的電腦、平板或手機瀏覽器直接遊玩。iOS 與 iPadOS 安裝檔需自行簽署。
 
@@ -101,7 +101,7 @@ Replay all 50 classic waves with the Wave Picker. Turn on **DLC Mode** to push t
 
 | 直立模式展示（可自由調整鏡頭距離） | 完整復刻原版升級頁面 |
 |:---:|:---:|
-| <img src="docs/media/original/03_portrait_mode.png" width="200"> | <a href="https://lnn0611111.github.io/aod-defense/media/original/04_original_upgrades.mp4"><img src="docs/media/original/04_original_upgrades.gif" width="420"></a> |
+| <img src="docs/media/original/03_portrait_mode.png" width="200"> | <a href="https://lnn0611111.github.io/army-of-darkness-defense/media/original/04_original_upgrades.mp4"><img src="docs/media/original/04_original_upgrades.gif" width="420"></a> |
 
 - 完整 50 波關卡 + 無盡模式，Ash 電鋸／鐵拳切換、散彈槍、鐵匠產鐵與派兵系統
 - 自由選關、多欄位命名存檔、自訂金幣／等級（不影響正式進度）
@@ -114,15 +114,15 @@ Replay all 50 classic waves with the Wave Picker. Turn on **DLC Mode** to push t
 
 **DLC 升級介面一覽**
 
-<a href="https://lnn0611111.github.io/aod-defense/media/dlc/01_dlc_upgrades.mp4"><img src="docs/media/dlc/01_dlc_upgrades.gif" width="640"></a>
+<a href="https://lnn0611111.github.io/army-of-darkness-defense/media/dlc/01_dlc_upgrades.mp4"><img src="docs/media/dlc/01_dlc_upgrades.gif" width="640"></a>
 
 **大幅增強雜兵流以及無用技能的實用性 — 雜兵流實錄**
 
-<a href="https://lnn0611111.github.io/aod-defense/media/dlc/02_troop_rush.mp4"><img src="docs/media/dlc/02_troop_rush.gif" width="640"></a>
+<a href="https://lnn0611111.github.io/army-of-darkness-defense/media/dlc/02_troop_rush.mp4"><img src="docs/media/dlc/02_troop_rush.gif" width="640"></a>
 
 | DLC 超級霰彈槍功能示意（凍住敵人 4 秒） | 魔法書 DLC 效果示意（將敵人往中心點拉） |
 |:---:|:---:|
-| <a href="https://lnn0611111.github.io/aod-defense/media/dlc/03_super_boomstick_freeze.mp4"><img src="docs/media/dlc/03_super_boomstick_freeze.gif" width="420"></a> | <a href="https://lnn0611111.github.io/aod-defense/media/dlc/04_vortex_pull.mp4"><img src="docs/media/dlc/04_vortex_pull.gif" width="420"></a> |
+| <a href="https://lnn0611111.github.io/army-of-darkness-defense/media/dlc/03_super_boomstick_freeze.mp4"><img src="docs/media/dlc/03_super_boomstick_freeze.gif" width="420"></a> | <a href="https://lnn0611111.github.io/army-of-darkness-defense/media/dlc/04_vortex_pull.mp4"><img src="docs/media/dlc/04_vortex_pull.gif" width="420"></a> |
 
 <sub>點擊動圖可觀看高畫質 MP4。</sub>
 
@@ -154,7 +154,7 @@ Replay all 50 classic waves with the Wave Picker. Turn on **DLC Mode** to push t
 
 ## 🇨🇳 简体中文
 
-[在线游玩](https://lnn0611111.github.io/aod-defense/)
+[在线游玩](https://lnn0611111.github.io/army-of-darkness-defense/)
 
 2011 年推出的《Army of Darkness Defense》iOS 原版只支持 32 位，换了新手机，许多老玩家也就告别了那座城堡。这次用 Godot 重制，让大家能在 **Windows（x64、ARM64）、macOS（Apple 芯片、Intel）、Android、iPhone 和 iPad** 上重返战场，也能在支持 **WebGL 2** 的电脑、平板或手机浏览器直接游玩。iOS 与 iPadOS 安装包需自行签名。
 
@@ -168,7 +168,7 @@ Replay all 50 classic waves with the Wave Picker. Turn on **DLC Mode** to push t
 
 | 竖屏模式（可自由调整镜头距离） | 复刻原版升级界面 |
 |:---:|:---:|
-| <img src="docs/media/original/03_portrait_mode.png" width="200"> | <a href="https://lnn0611111.github.io/aod-defense/media/original/04_original_upgrades.mp4"><img src="docs/media/original/04_original_upgrades.gif" width="420"></a> |
+| <img src="docs/media/original/03_portrait_mode.png" width="200"> | <a href="https://lnn0611111.github.io/army-of-darkness-defense/media/original/04_original_upgrades.mp4"><img src="docs/media/original/04_original_upgrades.gif" width="420"></a> |
 
 - 完整 50 波 + 无尽模式、自由选关、多栏位命名存档、自定义金币／等级
 - 原版机制开关：`Original Knockback`、`Original Catapults`、`Original Healer Logic`
@@ -179,15 +179,15 @@ Replay all 50 classic waves with the Wave Picker. Turn on **DLC Mode** to push t
 
 **DLC 升级界面一览**
 
-<a href="https://lnn0611111.github.io/aod-defense/media/dlc/01_dlc_upgrades.mp4"><img src="docs/media/dlc/01_dlc_upgrades.gif" width="640"></a>
+<a href="https://lnn0611111.github.io/army-of-darkness-defense/media/dlc/01_dlc_upgrades.mp4"><img src="docs/media/dlc/01_dlc_upgrades.gif" width="640"></a>
 
 **杂兵流实战演示：强化后的普通士兵与冷门技能**
 
-<a href="https://lnn0611111.github.io/aod-defense/media/dlc/02_troop_rush.mp4"><img src="docs/media/dlc/02_troop_rush.gif" width="640"></a>
+<a href="https://lnn0611111.github.io/army-of-darkness-defense/media/dlc/02_troop_rush.mp4"><img src="docs/media/dlc/02_troop_rush.gif" width="640"></a>
 
 | 超级霰弹枪可冻结敌人 4 秒 | 魔法书将敌人吸入漩涡中心 |
 |:---:|:---:|
-| <a href="https://lnn0611111.github.io/aod-defense/media/dlc/03_super_boomstick_freeze.mp4"><img src="docs/media/dlc/03_super_boomstick_freeze.gif" width="420"></a> | <a href="https://lnn0611111.github.io/aod-defense/media/dlc/04_vortex_pull.mp4"><img src="docs/media/dlc/04_vortex_pull.gif" width="420"></a> |
+| <a href="https://lnn0611111.github.io/army-of-darkness-defense/media/dlc/03_super_boomstick_freeze.mp4"><img src="docs/media/dlc/03_super_boomstick_freeze.gif" width="420"></a> | <a href="https://lnn0611111.github.io/army-of-darkness-defense/media/dlc/04_vortex_pull.mp4"><img src="docs/media/dlc/04_vortex_pull.gif" width="420"></a> |
 
 <sub>点击动图即可观看高清 MP4。</sub>
 
@@ -217,7 +217,7 @@ Replay all 50 classic waves with the Wave Picker. Turn on **DLC Mode** to push t
 
 ## Local play
 
-From the repository root, run `python3 -m http.server 8000 --bind 127.0.0.1 --directory docs` and open [the local game](http://127.0.0.1:8000/). Use a browser with WebGL 2 enabled. The video guide is available at [guide.html](https://lnn0611111.github.io/aod-defense/guide.html).
+From the repository root, run `python3 -m http.server 8000 --bind 127.0.0.1 --directory docs` and open [the local game](http://127.0.0.1:8000/). Use a browser with WebGL 2 enabled. The video guide is available at [guide.html](https://lnn0611111.github.io/army-of-darkness-defense/guide.html).
 
 在專案根目錄執行上方指令，再開啟本機遊戲連結。瀏覽器需支援 WebGL 2。
 
@@ -227,14 +227,14 @@ From the repository root, run `python3 -m http.server 8000 --bind 127.0.0.1 --di
 
 | Platform | Web link or build filename |
 |---|---|
-| 🌐 Web | [Play now](https://lnn0611111.github.io/aod-defense/) |
-| 🍎 macOS · Apple silicon / Intel | [AOD-Mac.dmg](https://github.com/LNN0611111/aod-defense/releases/download/motionfix-3/AOD-Mac.dmg) |
-| 🪟 Windows x64 / ARM64 | [AOD.exe](https://github.com/LNN0611111/aod-defense/releases/download/motionfix-3/AOD.exe) / [AOD-ARM64.exe](https://github.com/LNN0611111/aod-defense/releases/download/motionfix-3/AOD-ARM64.exe) |
-| 📱 iOS / iPadOS | [AOD-iOS.ipa](https://github.com/LNN0611111/aod-defense/releases/download/motionfix-3/AOD-iOS.ipa)（需自行簽署 / sideload） |
-| 🤖 Android | [AOD-Android.apk](https://github.com/LNN0611111/aod-defense/releases/download/motionfix-3/AOD-Android.apk) |
-| Web export | [aod-web-html5.zip](https://github.com/LNN0611111/aod-defense/releases/download/motionfix-3/aod-web-html5.zip) |
-| Game data (included in both Windows executables) | [AOD.pck](https://github.com/LNN0611111/aod-defense/releases/download/motionfix-3/AOD.pck) |
-| Native source / Xcode project | [AOD-Source.zip](https://github.com/LNN0611111/aod-defense/releases/download/motionfix-3/AOD-Source.zip) / [AOD-Xcode.zip](https://github.com/LNN0611111/aod-defense/releases/download/motionfix-3/AOD-Xcode.zip) |
+| 🌐 Web | [Play now](https://lnn0611111.github.io/army-of-darkness-defense/) |
+| 🍎 macOS · Apple silicon / Intel | [AOD-Mac.dmg](https://github.com/LNN0611111/army-of-darkness-defense/releases/download/motionfix-3/AOD-Mac.dmg) |
+| 🪟 Windows x64 / ARM64 | [AOD.exe](https://github.com/LNN0611111/army-of-darkness-defense/releases/download/motionfix-3/AOD.exe) / [AOD-ARM64.exe](https://github.com/LNN0611111/army-of-darkness-defense/releases/download/motionfix-3/AOD-ARM64.exe) |
+| 📱 iOS / iPadOS | [AOD-iOS.ipa](https://github.com/LNN0611111/army-of-darkness-defense/releases/download/motionfix-3/AOD-iOS.ipa)（需自行簽署 / sideload） |
+| 🤖 Android | [AOD-Android.apk](https://github.com/LNN0611111/army-of-darkness-defense/releases/download/motionfix-3/AOD-Android.apk) |
+| Web export | [aod-web-html5.zip](https://github.com/LNN0611111/army-of-darkness-defense/releases/download/motionfix-3/aod-web-html5.zip) |
+| Game data (included in both Windows executables) | [AOD.pck](https://github.com/LNN0611111/army-of-darkness-defense/releases/download/motionfix-3/AOD.pck) |
+| Native source / Xcode project | [AOD-Source.zip](https://github.com/LNN0611111/army-of-darkness-defense/releases/download/motionfix-3/AOD-Source.zip) / [AOD-Xcode.zip](https://github.com/LNN0611111/army-of-darkness-defense/releases/download/motionfix-3/AOD-Xcode.zip) |
 
 ## 🛠️ Build from source
 Open `Project/source/project.godot` with **Godot 4.7.2**. Scripts live in `Project/source/scripts` (`Project/GDScript` is a synced mirror).
