@@ -1,0 +1,37 @@
+name: Import MotionFix 3
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/import.yml']
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    timeout-minutes: 24
+    steps:
+      - uses: actions/checkout@v4
+      - name: Verify and import the release archive once
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if test -e docs/index.pck; then exit 0; fi
+          api="repos/$GITHUB_REPOSITORY/releases"
+          for attempt in {1..60}; do
+            asset=$(gh api "$api" --jq '.[] | .assets[] | select(.name=="AOD-GitHub.zip" and .state=="uploaded") | .id' | head -1)
+            if test -n "$asset"; then break; fi
+            sleep 20
+          done
+          test -n "$asset"
+          gh api -H 'Accept: application/octet-stream' "$api/assets/$asset" > "$RUNNER_TEMP/game.zip"
+          echo "52550aa859b07a6d0fd9cc4be9e922650e9d6d8efaefb5f4985bef80e9a3da98  $RUNNER_TEMP/game.zip" | sha256sum -c -
+          unzip -oq "$RUNNER_TEMP/game.zip"
+          sed -i 's|href="docs/media/|href="https://lnn0611111.github.io/aod-defense/media/|g' README.md
+          git add -f .gitignore CONTRIBUTORS.md LICENSE README.md Project Tools docs
+          test "$(git diff --cached --name-only | wc -l)" -eq 2309
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git commit -m 'Publish MotionFix 3 source, playable Web build and trilingual guide'
+          git push origin HEAD:main
