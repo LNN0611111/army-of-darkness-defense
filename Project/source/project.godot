@@ -1,0 +1,60 @@
+; Engine configuration file.
+; It's best edited using the editor UI and not directly,
+; since the parameters that go here are not all obvious.
+;
+; Format:
+;   [section] ; section goes between []
+;   param=value ; assign values to parameters
+
+config_version=5
+
+[application]
+
+config/name="AOD"
+config/use_custom_user_dir.macos=true
+config/custom_user_dir_name="Godot/app_userdata/AOD Rebuild 2"
+boot_splash/image="res://assets/ui/menu/loading_splash.png"
+boot_splash/show_image=true
+boot_splash/stretch_mode=1
+boot_splash/bg_color=Color(0, 0, 0, 1)
+run/main_scene="res://scenes/main.tscn"
+config/icon="res://export/ios/icon_1024.png"
+config/features=PackedStringArray("4.7")
+
+[autoload]
+L10n="*res://scripts/l10n.gd"
+
+WebStore="*res://scripts/web_store.gd"
+DB="*res://scripts/data_db.gd"
+GameState="*res://scripts/game_state.gd"
+Dbg="*res://scripts/dbg.gd"
+
+[display]
+
+window/size/viewport_width=960
+window/size/viewport_height=640
+window/size/mode.macos=0
+window/size/borderless.macos=true
+window/size/initial_position_type.macos=0
+window/size/initial_position.macos=Vector2i(0, 0)
+window/size/window_width_override.macos=3024
+window/size/window_height_override.macos=1986
+window/dpi/allow_hidpi.windows=true
+window/stretch/mode="canvas_items"
+window/stretch/aspect="expand"
+window/vsync/vsync_mode=1
+window/handheld/orientation=4
+window/ios/hide_home_indicator=false
+window/ios/hide_status_bar=true
+window/ios/suppress_ui_gesture=true
+
+[rendering]
+
+renderer/rendering_method="mobile"
+renderer/rendering_method.mobile="mobile"
+renderer/rendering_method.web="gl_compatibility"
+renderer/rendering_method.windows="gl_compatibility"
+rendering_device/driver.macos="metal"
+rendering_device/driver.ios="metal"
+textures/vram_compression/import_etc2_astc=true
+environment/defaults/default_clear_color=Color(0.07, 0.06, 0.05, 1)

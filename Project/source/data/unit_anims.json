@@ -1,0 +1,6338 @@
+{
+ "archer": {
+  "aabb": {
+   "pos": [
+    -119.120475769043,
+    -15.866491317749,
+    -18.616870880127
+   ],
+   "size": [
+    166.448425292969,
+    114.303382873535,
+    17.1979713439941
+   ]
+  },
+  "atlas": "res://assets/units/archer.webp",
+  "clips": {
+   "attack_a": {
+    "cols": 5,
+    "crop": [
+     173,
+     49,
+     164,
+     157
+    ],
+    "file": "res://assets/unit_frames/archer/attack_a.webp",
+    "fps": 18.0,
+    "frames": 29.0
+   },
+   "damage": {
+    "cols": 4,
+    "crop": [
+     175,
+     73,
+     132,
+     134
+    ],
+    "file": "res://assets/unit_frames/archer/damage.webp",
+    "fps": 18.0,
+    "frames": 11.0
+   },
+   "die": {
+    "cols": 3,
+    "crop": [
+     8,
+     40,
+     290,
+     188
+    ],
+    "file": "res://assets/unit_frames/archer/die.webp",
+    "fps": 18.0,
+    "frames": 15.0
+   },
+   "idle": {
+    "cols": 6,
+    "crop": [
+     193,
+     72,
+     101,
+     132
+    ],
+    "file": "res://assets/unit_frames/archer/idle.webp",
+    "fps": 18.0,
+    "frames": 18.0
+   },
+   "walk": {
+    "cols": 4,
+    "crop": [
+     189,
+     71,
+     111,
+     137
+    ],
+    "file": "res://assets/unit_frames/archer/walk.webp",
+    "fps": 18.0,
+    "frames": 12.0
+   },
+   "win": {
+    "cols": 5,
+    "crop": [
+     186,
+     16,
+     123,
+     191
+    ],
+    "file": "res://assets/unit_frames/archer/win.webp",
+    "fps": 18.0,
+    "frames": 15.0
+   }
+  },
+  "fps": 18.0,
+  "frame_h": 241.0,
+  "frame_w": 345.0,
+  "ss": 2.0
+ },
+ "armored_guard": {
+  "aabb": {
+   "pos": [
+    -73.3645401000977,
+    -6.29517841339111,
+    -58.6257019042969
+   ],
+   "size": [
+    167.540817260742,
+    129.860290527344,
+    56.3692665100098
+   ]
+  },
+  "atlas": "res://assets/units/armored_guard.webp",
+  "clips": {
+   "attack_a": {
+    "cols": 4,
+    "crop": [
+     8,
+     17,
+     332,
+     243
+    ],
+    "file": "res://assets/unit_frames/armored_guard/attack_a.webp",
+    "fps": 18.0,
+    "frames": 24.0
+   },
+   "attack_b": {
+    "cols": 3,
+    "crop": [
+     94,
+     63,
+     232,
+     199
+    ],
+    "file": "res://assets/unit_frames/armored_guard/attack_b.webp",
+    "fps": 18.0,
+    "frames": 21.0
+   },
+   "damage": {
+    "cols": 6,
+    "crop": [
+     110,
+     63,
+     142,
+     196
+    ],
+    "file": "res://assets/unit_frames/armored_guard/damage.webp",
+    "fps": 18.0,
+    "frames": 18.0
+   },
+   "die": {
+    "cols": 4,
+    "crop": [
+     30,
+     43,
+     273,
+     222
+    ],
+    "file": "res://assets/unit_frames/armored_guard/die.webp",
+    "fps": 18.0,
+    "frames": 31.0
+   },
+   "idle": {
+    "cols": 5,
+    "crop": [
+     113,
+     63,
+     122,
+     196
+    ],
+    "file": "res://assets/unit_frames/armored_guard/idle.webp",
+    "fps": 18.0,
+    "frames": 20.0
+   },
+   "walk": {
+    "cols": 4,
+    "crop": [
+     112,
+     52,
+     119,
+     207
+    ],
+    "file": "res://assets/unit_frames/armored_guard/walk.webp",
+    "fps": 18.0,
+    "frames": 12.0
+   },
+   "win": {
+    "cols": 4,
+    "crop": [
+     71,
+     91,
+     170,
+     168
+    ],
+    "file": "res://assets/unit_frames/armored_guard/win.webp",
+    "fps": 18.0,
+    "frames": 13.0
+   }
+  },
+  "fps": 18.0,
+  "frame_h": 272.0,
+  "frame_w": 348.0,
+  "ss": 2.0
+ },
+ "arthur": {
+  "aabb": {
+   "pos": [
+    -83.7088851928711,
+    -4.21316242218018,
+    -24.5644817352295
+   ],
+   "size": [
+    247.503387451172,
+    174.587905883789,
+    23.4690780639648
+   ]
+  },
+  "atlas": "res://assets/units/arthur.webp",
+  "clips": {
+   "attack_a": {
+    "cols": 3,
+    "crop": [
+     9,
+     4,
+     460,
+     346
+    ],
+    "file": "res://assets/unit_frames/arthur/attack_a.webp",
+    "fps": 18.0,
+    "frames": 18.0
+   },
+   "attack_b": {
+    "cols": 3,
+    "crop": [
+     68,
+     121,
+     430,
+     228
+    ],
+    "file": "res://assets/unit_frames/arthur/attack_b.webp",
+    "fps": 18.0,
+    "frames": 18.0
+   },
+   "damage": {
+    "cols": 4,
+    "crop": [
+     74,
+     73,
+     233,
+     276
+    ],
+    "file": "res://assets/unit_frames/arthur/damage.webp",
+    "fps": 18.0,
+    "frames": 12.0
+   },
+   "die": {
+    "cols": 4,
+    "crop": [
+     75,
+     112,
+     269,
+     244
+    ],
+    "file": "res://assets/unit_frames/arthur/die.webp",
+    "fps": 18.0,
+    "frames": 31.0
+   },
+   "idle": {
+    "cols": 4,
+    "crop": [
+     97,
+     111,
+     220,
+     238
+    ],
+    "file": "res://assets/unit_frames/arthur/idle.webp",
+    "fps": 18.0,
+    "frames": 15.0
+   },
+   "walk": {
+    "cols": 5,
+    "crop": [
+     91,
+     76,
+     177,
+     274
+    ],
+    "file": "res://assets/unit_frames/arthur/walk.webp",
+    "fps": 18.0,
+    "frames": 15.0
+   },
+   "win": {
+    "cols": 6,
+    "crop": [
+     84,
+     9,
+     204,
+     340
+    ],
+    "file": "res://assets/unit_frames/arthur/win.webp",
+    "fps": 18.0,
+    "frames": 24.0
+   }
+  },
+  "fps": 18.0,
+  "frame_h": 362.0,
+  "frame_w": 508.0,
+  "ss": 2.0
+ },
+ "ash": {
+  "aabb": {
+   "pos": [
+    -120.542907714844,
+    -71.2489395141602,
+    -79.7291717529297
+   ],
+   "size": [
+    263.203033447266,
+    261.746459960938,
+    149.412872314453
+   ]
+  },
+  "atlas": "res://assets/units/ash.webp",
+  "clips": {
+   "attack_a": {
+    "cols": 3,
+    "crop": [
+     184,
+     178,
+     218,
+     210
+    ],
+    "file": "res://assets/unit_frames/ash/attack_a.webp",
+    "fps": 18.0,
+    "frames": 18.0
+   },
+   "attack_b": {
+    "cols": 5,
+    "crop": [
+     197,
+     194,
+     134,
+     197
+    ],
+    "file": "res://assets/unit_frames/ash/attack_b.webp",
+    "fps": 18.0,
+    "frames": 14.0
+   },
+   "attack_c": {
+    "cols": 5,
+    "crop": [
+     181,
+     193,
+     140,
+     195
+    ],
+    "file": "res://assets/unit_frames/ash/attack_c.webp",
+    "fps": 18.0,
+    "frames": 13.0
+   },
+   "cast": {
+    "cols": 7,
+    "crop": [
+     199,
+     139,
+     122,
+     249
+    ],
+    "file": "res://assets/unit_frames/ash/cast.webp",
+    "fps": 18.0,
+    "frames": 13.0
+   },
+   "die": {
+    "cols": 4,
+    "crop": [
+     141,
+     162,
+     239,
+     237
+    ],
+    "file": "res://assets/unit_frames/ash/die.webp",
+    "fps": 18.0,
+    "frames": 32.0
+   },
+   "idle": {
+    "cols": 5,
+    "crop": [
+     199,
+     195,
+     112,
+     193
+    ],
+    "file": "res://assets/unit_frames/ash/idle.webp",
+    "fps": 18.0,
+    "frames": 14.0
+   },
+   "walk": {
+    "cols": 3,
+    "crop": [
+     143,
+     185,
+     204,
+     204
+    ],
+    "file": "res://assets/unit_frames/ash/walk.webp",
+    "fps": 18.0,
+    "frames": 9.0
+   }
+  },
+  "fps": 18.0,
+  "frame_h": 536.0,
+  "frame_w": 539.0,
+  "ss": 2.0
+ },
+ "ash__fist": {
+  "aabb": {
+   "pos": [
+    -120.542907714844,
+    -71.2489395141602,
+    -79.7291717529297
+   ],
+   "size": [
+    263.203033447266,
+    261.746459960938,
+    149.412872314453
+   ]
+  },
+  "atlas": "res://assets/units/ash.webp",
+  "clips": {
+   "attack_a": {
+    "cols": 3,
+    "crop": [
+     184,
+     178,
+     218,
+     210
+    ],
+    "file": "res://assets/unit_frames/ash__fist/attack_a.webp",
+    "fps": 18.0,
+    "frames": 18.0
+   },
+   "attack_b": {
+    "cols": 5,
+    "crop": [
+     195,
+     194,
+     177,
+     197
+    ],
+    "file": "res://assets/unit_frames/ash__fist/attack_b.webp",
+    "fps": 18.0,
+    "frames": 14.0
+   },
+   "attack_c": {
+    "cols": 5,
+    "crop": [
+     181,
+     192,
+     170,
+     196
+    ],
+    "file": "res://assets/unit_frames/ash__fist/attack_c.webp",
+    "fps": 18.0,
+    "frames": 13.0
+   },
+   "cast": {
+    "cols": 7,
+    "crop": [
+     199,
+     139,
+     121,
+     249
+    ],
+    "file": "res://assets/unit_frames/ash__fist/cast.webp",
+    "fps": 18.0,
+    "frames": 13.0
+   },
+   "die": {
+    "cols": 4,
+    "crop": [
+     140,
+     162,
+     244,
+     237
+    ],
+    "file": "res://assets/unit_frames/ash__fist/die.webp",
+    "fps": 18.0,
+    "frames": 32.0
+   },
+   "idle": {
+    "cols": 5,
+    "crop": [
+     199,
+     195,
+     112,
+     193
+    ],
+    "file": "res://assets/unit_frames/ash__fist/idle.webp",
+    "fps": 18.0,
+    "frames": 14.0
+   },
+   "walk": {
+    "cols": 3,
+    "crop": [
+     143,
+     184,
+     204,
+     205
+    ],
+    "file": "res://assets/unit_frames/ash__fist/walk.webp",
+    "fps": 18.0,
+    "frames": 9.0
+   }
+  },
+  "fps": 18.0,
+  "frame_h": 536.0,
+  "frame_w": 539.0,
+  "ss": 2.0
+ },
+ "ash__saw": {
+  "aabb": {
+   "pos": [
+    -120.542907714844,
+    -71.2489395141602,
+    -79.7291717529297
+   ],
+   "size": [
+    263.203033447266,
+    261.746459960938,
+    149.412872314453
+   ]
+  },
+  "atlas": "res://assets/units/ash.webp",
+  "clips": {
+   "attack_a": {
+    "cols": 3,
+    "crop": [
+     184,
+     178,
+     218,
+     215
+    ],
+    "file": "res://assets/unit_frames/ash__saw/attack_a.webp",
+    "fps": 18.0,
+    "frames": 18.0
+   },
+   "attack_b": {
+    "cols": 3,
+    "crop": [
+     196,
+     194,
+     251,
+     197
+    ],
+    "file": "res://assets/unit_frames/ash__saw/attack_b.webp",
+    "fps": 18.0,
+    "frames": 14.0
+   },
+   "attack_c": {
+    "cols": 4,
+    "crop": [
+     177,
+     160,
+     244,
+     273
+    ],
+    "file": "res://assets/unit_frames/ash__saw/attack_c.webp",
+    "fps": 18.0,
+    "frames": 13.0
+   },
+   "cast": {
+    "cols": 7,
+    "crop": [
+     199,
+     138,
+     120,
+     251
+    ],
+    "file": "res://assets/unit_frames/ash__saw/cast.webp",
+    "fps": 18.0,
+    "frames": 13.0
+   },
+   "die": {
+    "cols": 4,
+    "crop": [
+     141,
+     162,
+     288,
+     270
+    ],
+    "file": "res://assets/unit_frames/ash__saw/die.webp",
+    "fps": 18.0,
+    "frames": 32.0
+   },
+   "idle": {
+    "cols": 5,
+    "crop": [
+     199,
+     195,
+     112,
+     199
+    ],
+    "file": "res://assets/unit_frames/ash__saw/idle.webp",
+    "fps": 18.0,
+    "frames": 14.0
+   },
+   "walk": {
+    "cols": 3,
+    "crop": [
+     143,
+     184,
+     205,
+     205
+    ],
+    "file": "res://assets/unit_frames/ash__saw/walk.webp",
+    "fps": 18.0,
+    "frames": 9.0
+   }
+  },
+  "fps": 18.0,
+  "frame_h": 536.0,
+  "frame_w": 539.0,
+  "ss": 2.0
+ },
+ "catapults": {
+  "aabb": {
+   "pos": [
+    -90.2560729980469,
+    -5.00785779953003,
+    -15.6016979217529
+   ],
+   "size": [
+    164.289993286133,
+    142.857360839844,
+    15.6022491455078
+   ]
+  },
+  "atlas": "res://assets/units/catapults.webp",
+  "clips": {
+   "attack_a": {
+    "cols": 5,
+    "crop": [
+     10,
+     14,
+     319,
+     272
+    ],
+    "file": "res://assets/unit_frames/catapults/attack_a.webp",
+    "fps": 18.0,
+    "frames": 25.0
+   },
+   "idle": {
+    "cols": 1,
+    "crop": [
+     10,
+     93,
+     318,
+     193
+    ],
+    "file": "res://assets/unit_frames/catapults/idle.webp",
+    "fps": 18.0,
+    "frames": 2.0
+   }
+  },
+  "fps": 18.0,
+  "frame_h": 298.0,
+  "frame_w": 341.0,
+  "ss": 2.0
+ },
+ "crossbow_skeleton": {
+  "aabb": {
+   "pos": [
+    -34.0673408508301,
+    -7.7457013130188,
+    -25.7269058227539
+   ],
+   "size": [
+    76.2854461669922,
+    71.6170272827148,
+    21.7518501281738
+   ]
+  },
+  "atlas": "res://assets/units/crossbow_skeleton.webp",
+  "clips": {
+   "attack_a": {
+    "cols": 4,
+    "crop": [
+     19,
+     39,
+     96,
+     99
+    ],
+    "file": "res://assets/unit_frames/crossbow_skeleton/attack_a.webp",
+    "fps": 18.0,
+    "frames": 8.0
+   },
+   "damage": {
+    "cols": 3,
+    "crop": [
+     15,
+     38,
+     94,
+     100
+    ],
+    "file": "res://assets/unit_frames/crossbow_skeleton/damage.webp",
+    "fps": 18.0,
+    "frames": 9.0
+   },
+   "die": {
+    "cols": 3,
+    "crop": [
+     6,
+     9,
+     151,
+     138
+    ],
+    "file": "res://assets/unit_frames/crossbow_skeleton/die.webp",
+    "fps": 18.0,
+    "frames": 12.0
+   },
+   "idle": {
+    "cols": 2,
+    "crop": [
+     19,
+     39,
+     96,
+     99
+    ],
+    "file": "res://assets/unit_frames/crossbow_skeleton/idle.webp",
+    "fps": 18.0,
+    "frames": 2.0
+   },
+   "walk": {
+    "cols": 6,
+    "crop": [
+     18,
+     34,
+     98,
+     103
+    ],
+    "file": "res://assets/unit_frames/crossbow_skeleton/walk.webp",
+    "fps": 18.0,
+    "frames": 18.0
+   },
+   "win": {
+    "cols": 4,
+    "crop": [
+     21,
+     32,
+     82,
+     106
+    ],
+    "file": "res://assets/unit_frames/crossbow_skeleton/win.webp",
+    "fps": 18.0,
+    "frames": 11.0
+   }
+  },
+  "fps": 18.0,
+  "frame_h": 156.0,
+  "frame_w": 165.0,
+  "ss": 2.0
+ },
+ "crossbow_skeleton__he1": {
+  "aabb": {
+   "pos": [
+    -82.4673461914063,
+    -56.1457023620605,
+    -74.1269073486328
+   ],
+   "size": [
+    173.08544921875,
+    168.417022705078,
+    118.551849365234
+   ]
+  },
+  "atlas": "res://assets/units/crossbow_skeleton.webp",
+  "clips": {
+   "attack_a": {
+    "cols": 4,
+    "crop": [
+     96,
+     104,
+     116,
+     131
+    ],
+    "file": "res://assets/unit_frames/crossbow_skeleton__he1/attack_a.webp",
+    "fps": 18.0,
+    "frames": 8.0
+   },
+   "damage": {
+    "cols": 3,
+    "crop": [
+     87,
+     105,
+     115,
+     130
+    ],
+    "file": "res://assets/unit_frames/crossbow_skeleton__he1/damage.webp",
+    "fps": 18.0,
+    "frames": 9.0
+   },
+   "die": {
+    "cols": 4,
+    "crop": [
+     100,
+     82,
+     156,
+     161
+    ],
+    "file": "res://assets/unit_frames/crossbow_skeleton__he1/die.webp",
+    "fps": 18.0,
+    "frames": 12.0
+   },
+   "idle": {
+    "cols": 2,
+    "crop": [
+     96,
+     105,
+     116,
+     130
+    ],
+    "file": "res://assets/unit_frames/crossbow_skeleton__he1/idle.webp",
+    "fps": 18.0,
+    "frames": 2.0
+   },
+   "walk": {
+    "cols": 6,
+    "crop": [
+     96,
+     98,
+     117,
+     136
+    ],
+    "file": "res://assets/unit_frames/crossbow_skeleton__he1/walk.webp",
+    "fps": 18.0,
+    "frames": 18.0
+   },
+   "win": {
+    "cols": 4,
+    "crop": [
+     98,
+     98,
+     102,
+     137
+    ],
+    "file": "res://assets/unit_frames/crossbow_skeleton__he1/win.webp",
+    "fps": 18.0,
+    "frames": 11.0
+   }
+  },
+  "fps": 18.0,
+  "frame_h": 349.0,
+  "frame_w": 359.0,
+  "ss": 2.0
+ },
+ "crossbow_skeleton__he1__nohead": {
+  "aabb": {
+   "pos": [
+    -82.4673461914063,
+    -56.1457023620605,
+    -74.1269073486328
+   ],
+   "size": [
+    173.08544921875,
+    168.417022705078,
+    118.551849365234
+   ]
+  },
+  "atlas": "res://assets/units/crossbow_skeleton.webp",
+  "clips": {
+   "attack_a": {
+    "cols": 2,
+    "crop": [
+     96,
+     135,
+     116,
+     100
+    ],
+    "file": "res://assets/unit_frames/crossbow_skeleton__he1__nohead/attack_a.webp",
+    "fps": 18.0,
+    "frames": 8.0
+   },
+   "damage": {
+    "cols": 3,
+    "crop": [
+     87,
+     135,
+     116,
+     100
+    ],
+    "file": "res://assets/unit_frames/crossbow_skeleton__he1__nohead/damage.webp",
+    "fps": 18.0,
+    "frames": 9.0
+   },
+   "idle": {
+    "cols": 1,
+    "crop": [
+     96,
+     135,
+     116,
+     100
+    ],
+    "file": "res://assets/unit_frames/crossbow_skeleton__he1__nohead/idle.webp",
+    "fps": 18.0,
+    "frames": 2.0
+   },
+   "walk": {
+    "cols": 3,
+    "crop": [
+     96,
+     131,
+     117,
+     103
+    ],
+    "file": "res://assets/unit_frames/crossbow_skeleton__he1__nohead/walk.webp",
+    "fps": 18.0,
+    "frames": 18.0
+   },
+   "win": {
+    "cols": 4,
+    "crop": [
+     98,
+     112,
+     102,
+     123
+    ],
+    "file": "res://assets/unit_frames/crossbow_skeleton__he1__nohead/win.webp",
+    "fps": 18.0,
+    "frames": 11.0
+   }
+  },
+  "fps": 18.0,
+  "frame_h": 349.0,
+  "frame_w": 359.0,
+  "ss": 2.0
+ },
+ "crossbow_skeleton__he2": {
+  "aabb": {
+   "pos": [
+    -82.4673461914063,
+    -56.1457023620605,
+    -74.1269073486328
+   ],
+   "size": [
+    173.08544921875,
+    168.417022705078,
+    118.551849365234
+   ]
+  },
+  "atlas": "res://assets/units/crossbow_skeleton.webp",
+  "clips": {
+   "attack_a": {
+    "cols": 4,
+    "crop": [
+     96,
+     95,
+     116,
+     140
+    ],
+    "file": "res://assets/unit_frames/crossbow_skeleton__he2/attack_a.webp",
+    "fps": 18.0,
+    "frames": 8.0
+   },
+   "damage": {
+    "cols": 3,
+    "crop": [
+     87,
+     95,
+     117,
+     140
+    ],
+    "file": "res://assets/unit_frames/crossbow_skeleton__he2/damage.webp",
+    "fps": 18.0,
+    "frames": 9.0
+   },
+   "die": {
+    "cols": 4,
+    "crop": [
+     100,
+     73,
+     156,
+     170
+    ],
+    "file": "res://assets/unit_frames/crossbow_skeleton__he2/die.webp",
+    "fps": 18.0,
+    "frames": 12.0
+   },
+   "idle": {
+    "cols": 2,
+    "crop": [
+     96,
+     95,
+     116,
+     140
+    ],
+    "file": "res://assets/unit_frames/crossbow_skeleton__he2/idle.webp",
+    "fps": 18.0,
+    "frames": 2.0
+   },
+   "walk": {
+    "cols": 6,
+    "crop": [
+     96,
+     88,
+     117,
+     146
+    ],
+    "file": "res://assets/unit_frames/crossbow_skeleton__he2/walk.webp",
+    "fps": 18.0,
+    "frames": 18.0
+   },
+   "win": {
+    "cols": 4,
+    "crop": [
+     98,
+     88,
+     102,
+     147
+    ],
+    "file": "res://assets/unit_frames/crossbow_skeleton__he2/win.webp",
+    "fps": 18.0,
+    "frames": 11.0
+   }
+  },
+  "fps": 18.0,
+  "frame_h": 349.0,
+  "frame_w": 359.0,
+  "ss": 2.0
+ },
+ "crossbow_skeleton__he2__nohead": {
+  "aabb": {
+   "pos": [
+    -82.4673461914063,
+    -56.1457023620605,
+    -74.1269073486328
+   ],
+   "size": [
+    173.08544921875,
+    168.417022705078,
+    118.551849365234
+   ]
+  },
+  "atlas": "res://assets/units/crossbow_skeleton.webp",
+  "clips": {
+   "attack_a": {
+    "cols": 2,
+    "crop": [
+     96,
+     135,
+     116,
+     100
+    ],
+    "file": "res://assets/unit_frames/crossbow_skeleton__he2__nohead/attack_a.webp",
+    "fps": 18.0,
+    "frames": 8.0
+   },
+   "damage": {
+    "cols": 3,
+    "crop": [
+     87,
+     135,
+     119,
+     100
+    ],
+    "file": "res://assets/unit_frames/crossbow_skeleton__he2__nohead/damage.webp",
+    "fps": 18.0,
+    "frames": 9.0
+   },
+   "idle": {
+    "cols": 1,
+    "crop": [
+     96,
+     135,
+     116,
+     100
+    ],
+    "file": "res://assets/unit_frames/crossbow_skeleton__he2__nohead/idle.webp",
+    "fps": 18.0,
+    "frames": 2.0
+   },
+   "walk": {
+    "cols": 3,
+    "crop": [
+     96,
+     131,
+     117,
+     103
+    ],
+    "file": "res://assets/unit_frames/crossbow_skeleton__he2__nohead/walk.webp",
+    "fps": 18.0,
+    "frames": 18.0
+   },
+   "win": {
+    "cols": 4,
+    "crop": [
+     98,
+     112,
+     102,
+     123
+    ],
+    "file": "res://assets/unit_frames/crossbow_skeleton__he2__nohead/win.webp",
+    "fps": 18.0,
+    "frames": 11.0
+   }
+  },
+  "fps": 18.0,
+  "frame_h": 349.0,
+  "frame_w": 359.0,
+  "ss": 2.0
+ },
+ "crossbow_skeleton__he3": {
+  "aabb": {
+   "pos": [
+    -82.4673461914063,
+    -56.1457023620605,
+    -74.1269073486328
+   ],
+   "size": [
+    173.08544921875,
+    168.417022705078,
+    118.551849365234
+   ]
+  },
+  "atlas": "res://assets/units/crossbow_skeleton.webp",
+  "clips": {
+   "attack_a": {
+    "cols": 4,
+    "crop": [
+     96,
+     99,
+     116,
+     136
+    ],
+    "file": "res://assets/unit_frames/crossbow_skeleton__he3/attack_a.webp",
+    "fps": 18.0,
+    "frames": 8.0
+   },
+   "damage": {
+    "cols": 3,
+    "crop": [
+     87,
+     99,
+     120,
+     136
+    ],
+    "file": "res://assets/unit_frames/crossbow_skeleton__he3/damage.webp",
+    "fps": 18.0,
+    "frames": 9.0
+   },
+   "die": {
+    "cols": 4,
+    "crop": [
+     100,
+     77,
+     156,
+     166
+    ],
+    "file": "res://assets/unit_frames/crossbow_skeleton__he3/die.webp",
+    "fps": 18.0,
+    "frames": 12.0
+   },
+   "idle": {
+    "cols": 2,
+    "crop": [
+     96,
+     99,
+     116,
+     136
+    ],
+    "file": "res://assets/unit_frames/crossbow_skeleton__he3/idle.webp",
+    "fps": 18.0,
+    "frames": 2.0
+   },
+   "walk": {
+    "cols": 6,
+    "crop": [
+     96,
+     92,
+     117,
+     142
+    ],
+    "file": "res://assets/unit_frames/crossbow_skeleton__he3/walk.webp",
+    "fps": 18.0,
+    "frames": 18.0
+   },
+   "win": {
+    "cols": 4,
+    "crop": [
+     98,
+     92,
+     109,
+     143
+    ],
+    "file": "res://assets/unit_frames/crossbow_skeleton__he3/win.webp",
+    "fps": 18.0,
+    "frames": 11.0
+   }
+  },
+  "fps": 18.0,
+  "frame_h": 349.0,
+  "frame_w": 359.0,
+  "ss": 2.0
+ },
+ "crossbow_skeleton__he3__nohead": {
+  "aabb": {
+   "pos": [
+    -82.4673461914063,
+    -56.1457023620605,
+    -74.1269073486328
+   ],
+   "size": [
+    173.08544921875,
+    168.417022705078,
+    118.551849365234
+   ]
+  },
+  "atlas": "res://assets/units/crossbow_skeleton.webp",
+  "clips": {
+   "attack_a": {
+    "cols": 2,
+    "crop": [
+     96,
+     135,
+     116,
+     100
+    ],
+    "file": "res://assets/unit_frames/crossbow_skeleton__he3__nohead/attack_a.webp",
+    "fps": 18.0,
+    "frames": 8.0
+   },
+   "damage": {
+    "cols": 3,
+    "crop": [
+     87,
+     135,
+     116,
+     100
+    ],
+    "file": "res://assets/unit_frames/crossbow_skeleton__he3__nohead/damage.webp",
+    "fps": 18.0,
+    "frames": 9.0
+   },
+   "idle": {
+    "cols": 1,
+    "crop": [
+     96,
+     135,
+     116,
+     100
+    ],
+    "file": "res://assets/unit_frames/crossbow_skeleton__he3__nohead/idle.webp",
+    "fps": 18.0,
+    "frames": 2.0
+   },
+   "walk": {
+    "cols": 3,
+    "crop": [
+     96,
+     131,
+     117,
+     103
+    ],
+    "file": "res://assets/unit_frames/crossbow_skeleton__he3__nohead/walk.webp",
+    "fps": 18.0,
+    "frames": 18.0
+   },
+   "win": {
+    "cols": 4,
+    "crop": [
+     99,
+     112,
+     102,
+     123
+    ],
+    "file": "res://assets/unit_frames/crossbow_skeleton__he3__nohead/win.webp",
+    "fps": 18.0,
+    "frames": 11.0
+   }
+  },
+  "fps": 18.0,
+  "frame_h": 349.0,
+  "frame_w": 359.0,
+  "ss": 2.0
+ },
+ "deathcoaster": {
+  "aabb": {
+   "pos": [
+    -121.805702209473,
+    -8.35483932495117,
+    -32.5690040588379
+   ],
+   "size": [
+    323.319946289063,
+    228.979202270508,
+    31.3181629180908
+   ]
+  },
+  "atlas": "res://assets/units/deathcoaster.webp",
+  "clips": {
+   "bind": {
+    "cols": 1,
+    "crop": [
+     8,
+     13,
+     642,
+     436
+    ],
+    "file": "res://assets/unit_frames/deathcoaster/bind.webp",
+    "fps": 18.0,
+    "frames": 1.0
+   },
+   "die": {
+    "cols": 5,
+    "crop": [
+     6,
+     13,
+     637,
+     452
+    ],
+    "file": "res://assets/unit_frames/deathcoaster/die.webp",
+    "fps": 18.0,
+    "frames": 25.0
+   },
+   "walk": {
+    "cols": 2,
+    "crop": [
+     8,
+     42,
+     604,
+     407
+    ],
+    "file": "res://assets/unit_frames/deathcoaster/walk.webp",
+    "fps": 18.0,
+    "frames": 5.0
+   }
+  },
+  "fps": 18.0,
+  "frame_h": 470.0,
+  "frame_w": 659.0,
+  "ss": 2.0
+ },
+ "drummer_skeleton": {
+  "aabb": {
+   "pos": [
+    -38.50676974849816,
+    -14.719297568601243,
+    -39.43966129310658
+   ],
+   "size": [
+    88.4599369508625,
+    121.4006314093552,
+    37.15495750565943
+   ]
+  },
+  "atlas": "res://assets/units/drummer_skeleton.webp",
+  "clips": {
+   "attack_a": {
+    "cols": 6,
+    "file": "res://assets/unit_frames/drummer_skeleton/attack_a.webp",
+    "fps": 18.0,
+    "frames": 30.0
+   },
+   "damage": {
+    "cols": 5,
+    "file": "res://assets/unit_frames/drummer_skeleton/damage.webp",
+    "fps": 18.0,
+    "frames": 13.0
+   },
+   "die": {
+    "cols": 5,
+    "file": "res://assets/unit_frames/drummer_skeleton/die.webp",
+    "fps": 18.0,
+    "frames": 15.0
+   },
+   "idle": {
+    "cols": 6,
+    "file": "res://assets/unit_frames/drummer_skeleton/idle.webp",
+    "fps": 18.0,
+    "frames": 30.0
+   },
+   "walk": {
+    "cols": 6,
+    "file": "res://assets/unit_frames/drummer_skeleton/walk.webp",
+    "fps": 18.0,
+    "frames": 30.0
+   },
+   "win": {
+    "cols": 5,
+    "file": "res://assets/unit_frames/drummer_skeleton/win.webp",
+    "fps": 18.0,
+    "frames": 14.0
+   }
+  },
+  "fps": 18.0,
+  "frame_h": 243.0,
+  "frame_w": 177.0,
+  "ss": 2.0
+ },
+ "dryad": {
+  "aabb": {
+   "pos": [
+    -128.229049682617,
+    -171.499816894531,
+    -10.0703191757202
+   ],
+   "size": [
+    351.753540039063,
+    338.431030273438,
+    9.52202224731445
+   ]
+  },
+  "atlas": "res://assets/units/dryad.webp",
+  "clips": {
+   "attack_a": {
+    "cols": 5,
+    "crop": [
+     9,
+     303,
+     350,
+     365
+    ],
+    "file": "res://assets/unit_frames/dryad/attack_a.webp",
+    "fps": 18.0,
+    "frames": 18.0
+   },
+   "attack_b": {
+    "cols": 5,
+    "crop": [
+     9,
+     303,
+     350,
+     365
+    ],
+    "file": "res://assets/unit_frames/dryad/attack_b.webp",
+    "fps": 18.0,
+    "frames": 18.0
+   },
+   "damage": {
+    "cols": 4,
+    "crop": [
+     157,
+     371,
+     340,
+     286
+    ],
+    "file": "res://assets/unit_frames/dryad/damage.webp",
+    "fps": 18.0,
+    "frames": 18.0
+   },
+   "die": {
+    "cols": 5,
+    "crop": [
+     176,
+     321,
+     535,
+     362
+    ],
+    "file": "res://assets/unit_frames/dryad/die.webp",
+    "fps": 18.0,
+    "frames": 35.0
+   },
+   "idle": {
+    "cols": 6,
+    "crop": [
+     153,
+     372,
+     214,
+     302
+    ],
+    "file": "res://assets/unit_frames/dryad/idle.webp",
+    "fps": 18.0,
+    "frames": 18.0
+   },
+   "walk": {
+    "cols": 6,
+    "crop": [
+     153,
+     371,
+     214,
+     303
+    ],
+    "file": "res://assets/unit_frames/dryad/walk.webp",
+    "fps": 18.0,
+    "frames": 18.0
+   },
+   "win": {
+    "cols": 6,
+    "crop": [
+     153,
+     372,
+     214,
+     302
+    ],
+    "file": "res://assets/unit_frames/dryad/win.webp",
+    "fps": 18.0,
+    "frames": 18.0
+   }
+  },
+  "fps": 18.0,
+  "frame_h": 689.0,
+  "frame_w": 716.0,
+  "ss": 2.0
+ },
+ "evil_ash": {
+  "aabb": {
+   "pos": [
+    -95.3402633666992,
+    -125.091232299805,
+    -59.889331817627
+   ],
+   "size": [
+    169.959915161133,
+    220.936141967773,
+    57.8351554870605
+   ]
+  },
+  "atlas": "res://assets/units/evil_ash.webp",
+  "clips": {
+   "attack_a": {
+    "cols": 4,
+    "crop": [
+     8,
+     191,
+     335,
+     245
+    ],
+    "file": "res://assets/unit_frames/evil_ash/attack_a.webp",
+    "fps": 18.0,
+    "frames": 24.0
+   },
+   "attack_b": {
+    "cols": 3,
+    "crop": [
+     23,
+     189,
+     246,
+     200
+    ],
+    "file": "res://assets/unit_frames/evil_ash/attack_b.webp",
+    "fps": 18.0,
+    "frames": 21.0
+   },
+   "damage": {
+    "cols": 6,
+    "crop": [
+     103,
+     192,
+     151,
+     198
+    ],
+    "file": "res://assets/unit_frames/evil_ash/damage.webp",
+    "fps": 18.0,
+    "frames": 18.0
+   },
+   "die": {
+    "cols": 5,
+    "crop": [
+     46,
+     177,
+     280,
+     233
+    ],
+    "file": "res://assets/unit_frames/evil_ash/die.webp",
+    "fps": 18.0,
+    "frames": 45.0
+   },
+   "idle": {
+    "cols": 5,
+    "crop": [
+     123,
+     192,
+     127,
+     202
+    ],
+    "file": "res://assets/unit_frames/evil_ash/idle.webp",
+    "fps": 18.0,
+    "frames": 25.0
+   },
+   "walk": {
+    "cols": 6,
+    "crop": [
+     124,
+     192,
+     129,
+     209
+    ],
+    "file": "res://assets/unit_frames/evil_ash/walk.webp",
+    "fps": 18.0,
+    "frames": 18.0
+   },
+   "win": {
+    "cols": 4,
+    "crop": [
+     111,
+     192,
+     169,
+     168
+    ],
+    "file": "res://assets/unit_frames/evil_ash/win.webp",
+    "fps": 18.0,
+    "frames": 13.0
+   }
+  },
+  "fps": 18.0,
+  "frame_h": 454.0,
+  "frame_w": 352.0,
+  "ss": 2.0
+ },
+ "evil_sheila": {
+  "aabb": {
+   "pos": [
+    -180.238906860352,
+    -44.257381439209,
+    -150.055206298828
+   ],
+   "size": [
+    437.664916992188,
+    334.161743164063,
+    137.896713256836
+   ]
+  },
+  "atlas": "res://assets/units/evil_sheila.webp",
+  "clips": {
+   "attack_a": {
+    "cols": 3,
+    "crop": [
+     6,
+     385,
+     486,
+     204
+    ],
+    "file": "res://assets/unit_frames/evil_sheila/attack_a.webp",
+    "fps": 18.0,
+    "frames": 22.0
+   },
+   "attack_b": {
+    "cols": 5,
+    "crop": [
+     61,
+     275,
+     423,
+     399
+    ],
+    "file": "res://assets/unit_frames/evil_sheila/attack_b.webp",
+    "fps": 18.0,
+    "frames": 29.0
+   },
+   "damage": {
+    "cols": 4,
+    "crop": [
+     191,
+     303,
+     288,
+     285
+    ],
+    "file": "res://assets/unit_frames/evil_sheila/damage.webp",
+    "fps": 18.0,
+    "frames": 14.0
+   },
+   "die": {
+    "cols": 4,
+    "crop": [
+     237,
+     8,
+     643,
+     614
+    ],
+    "file": "res://assets/unit_frames/evil_sheila/die.webp",
+    "fps": 18.0,
+    "frames": 18.0
+   },
+   "idle": {
+    "cols": 5,
+    "crop": [
+     191,
+     376,
+     239,
+     212
+    ],
+    "file": "res://assets/unit_frames/evil_sheila/idle.webp",
+    "fps": 18.0,
+    "frames": 25.0
+   },
+   "walk": {
+    "cols": 3,
+    "crop": [
+     188,
+     377,
+     261,
+     212
+    ],
+    "file": "res://assets/unit_frames/evil_sheila/walk.webp",
+    "fps": 18.0,
+    "frames": 17.0
+   },
+   "win": {
+    "cols": 6,
+    "crop": [
+     254,
+     288,
+     206,
+     300
+    ],
+    "file": "res://assets/unit_frames/evil_sheila/win.webp",
+    "fps": 18.0,
+    "frames": 23.0
+   }
+  },
+  "fps": 18.0,
+  "frame_h": 681.0,
+  "frame_w": 888.0,
+  "ss": 2.0
+ },
+ "flute_skeleton": {
+  "aabb": {
+   "pos": [
+    -37.3070068359375,
+    -5.36866044998169,
+    -22.9995555877686
+   ],
+   "size": [
+    61.7808227539063,
+    83.8563003540039,
+    20.0293025970459
+   ]
+  },
+  "atlas": "res://assets/units/flute_skeleton.webp",
+  "clips": {
+   "attack_a": {
+    "cols": 6,
+    "crop": [
+     12,
+     36,
+     109,
+     132
+    ],
+    "file": "res://assets/unit_frames/flute_skeleton/attack_a.webp",
+    "fps": 18.0,
+    "frames": 18.0
+   },
+   "damage": {
+    "cols": 3,
+    "crop": [
+     13,
+     42,
+     106,
+     126
+    ],
+    "file": "res://assets/unit_frames/flute_skeleton/damage.webp",
+    "fps": 18.0,
+    "frames": 9.0
+   },
+   "die": {
+    "cols": 4,
+    "crop": [
+     8,
+     10,
+     113,
+     162
+    ],
+    "file": "res://assets/unit_frames/flute_skeleton/die.webp",
+    "fps": 18.0,
+    "frames": 11.0
+   },
+   "idle": {
+    "cols": 6,
+    "crop": [
+     12,
+     36,
+     109,
+     132
+    ],
+    "file": "res://assets/unit_frames/flute_skeleton/idle.webp",
+    "fps": 18.0,
+    "frames": 18.0
+   },
+   "walk": {
+    "cols": 6,
+    "crop": [
+     21,
+     36,
+     105,
+     132
+    ],
+    "file": "res://assets/unit_frames/flute_skeleton/walk.webp",
+    "fps": 18.0,
+    "frames": 18.0
+   },
+   "win": {
+    "cols": 4,
+    "crop": [
+     21,
+     36,
+     92,
+     132
+    ],
+    "file": "res://assets/unit_frames/flute_skeleton/win.webp",
+    "fps": 18.0,
+    "frames": 11.0
+   }
+  },
+  "fps": 18.0,
+  "frame_h": 180.0,
+  "frame_w": 136.0,
+  "ss": 2.0
+ },
+ "flying_book": {
+  "aabb": {
+   "pos": [
+    -32.2722282409668,
+    -18.0956802368164,
+    -0.0500693619251251
+   ],
+   "size": [
+    122.35432434082,
+    164.377502441406,
+    0.100140817463398
+   ]
+  },
+  "atlas": "res://assets/units/flying_book.webp",
+  "clips": {
+   "attack_a": {
+    "cols": 3,
+    "crop": [
+     19,
+     89,
+     105,
+     101
+    ],
+    "file": "res://assets/unit_frames/flying_book/attack_a.webp",
+    "fps": 18.0,
+    "frames": 9.0
+   },
+   "attack_b": {
+    "cols": 3,
+    "crop": [
+     19,
+     89,
+     105,
+     101
+    ],
+    "file": "res://assets/unit_frames/flying_book/attack_b.webp",
+    "fps": 18.0,
+    "frames": 9.0
+   },
+   "attackb": {
+    "cols": 2,
+    "crop": [
+     18,
+     92,
+     105,
+     101
+    ],
+    "file": "res://assets/unit_frames/flying_book/attackb.webp",
+    "fps": 18.0,
+    "frames": 4.0
+   },
+   "damage": {
+    "cols": 3,
+    "crop": [
+     19,
+     89,
+     105,
+     101
+    ],
+    "file": "res://assets/unit_frames/flying_book/damage.webp",
+    "fps": 18.0,
+    "frames": 9.0
+   },
+   "die": {
+    "cols": 5,
+    "crop": [
+     18,
+     9,
+     231,
+     316
+    ],
+    "file": "res://assets/unit_frames/flying_book/die.webp",
+    "fps": 18.0,
+    "frames": 15.0
+   },
+   "idle": {
+    "cols": 3,
+    "crop": [
+     19,
+     89,
+     105,
+     101
+    ],
+    "file": "res://assets/unit_frames/flying_book/idle.webp",
+    "fps": 18.0,
+    "frames": 9.0
+   },
+   "walk": {
+    "cols": 3,
+    "crop": [
+     19,
+     89,
+     105,
+     101
+    ],
+    "file": "res://assets/unit_frames/flying_book/walk.webp",
+    "fps": 18.0,
+    "frames": 9.0
+   },
+   "win": {
+    "cols": 3,
+    "crop": [
+     19,
+     89,
+     105,
+     101
+    ],
+    "file": "res://assets/unit_frames/flying_book/win.webp",
+    "fps": 18.0,
+    "frames": 9.0
+   }
+  },
+  "fps": 18.0,
+  "frame_h": 341.0,
+  "frame_w": 257.0,
+  "ss": 2.0
+ },
+ "flying_book__evil_book_02": {
+  "aabb": {
+   "pos": [
+    -32.2722282409668,
+    -18.0956802368164,
+    -0.0500693619251251
+   ],
+   "size": [
+    122.35432434082,
+    164.377502441406,
+    0.100140817463398
+   ]
+  },
+  "atlas": "res://assets/units/flying_book__evil_book_02.webp",
+  "clips": {
+   "attack_a": {
+    "cols": 3,
+    "crop": [
+     19,
+     89,
+     105,
+     101
+    ],
+    "file": "res://assets/unit_frames/flying_book__evil_book_02/attack_a.webp",
+    "fps": 18.0,
+    "frames": 9.0
+   },
+   "attack_b": {
+    "cols": 3,
+    "crop": [
+     19,
+     89,
+     105,
+     101
+    ],
+    "file": "res://assets/unit_frames/flying_book__evil_book_02/attack_b.webp",
+    "fps": 18.0,
+    "frames": 9.0
+   },
+   "attackb": {
+    "cols": 2,
+    "crop": [
+     18,
+     92,
+     105,
+     101
+    ],
+    "file": "res://assets/unit_frames/flying_book__evil_book_02/attackb.webp",
+    "fps": 18.0,
+    "frames": 4.0
+   },
+   "damage": {
+    "cols": 3,
+    "crop": [
+     19,
+     89,
+     105,
+     101
+    ],
+    "file": "res://assets/unit_frames/flying_book__evil_book_02/damage.webp",
+    "fps": 18.0,
+    "frames": 9.0
+   },
+   "die": {
+    "cols": 5,
+    "crop": [
+     19,
+     9,
+     230,
+     316
+    ],
+    "file": "res://assets/unit_frames/flying_book__evil_book_02/die.webp",
+    "fps": 18.0,
+    "frames": 15.0
+   },
+   "idle": {
+    "cols": 3,
+    "crop": [
+     19,
+     89,
+     105,
+     101
+    ],
+    "file": "res://assets/unit_frames/flying_book__evil_book_02/idle.webp",
+    "fps": 18.0,
+    "frames": 9.0
+   },
+   "walk": {
+    "cols": 3,
+    "crop": [
+     19,
+     89,
+     105,
+     101
+    ],
+    "file": "res://assets/unit_frames/flying_book__evil_book_02/walk.webp",
+    "fps": 18.0,
+    "frames": 9.0
+   },
+   "win": {
+    "cols": 3,
+    "crop": [
+     19,
+     89,
+     105,
+     101
+    ],
+    "file": "res://assets/unit_frames/flying_book__evil_book_02/win.webp",
+    "fps": 18.0,
+    "frames": 9.0
+   }
+  },
+  "fps": 18.0,
+  "frame_h": 341.0,
+  "frame_w": 257.0,
+  "ss": 2.0
+ },
+ "henry": {
+  "aabb": {
+   "pos": [
+    -75.4102401733398,
+    -31.1773471832275,
+    -50.7260055541992
+   ],
+   "size": [
+    183.3974609375,
+    192.098571777344,
+    67.936149597168
+   ]
+  },
+  "atlas": "res://assets/units/henry.webp",
+  "clips": {
+   "attack_a": {
+    "cols": 4,
+    "crop": [
+     15,
+     108,
+     324,
+     265
+    ],
+    "file": "res://assets/unit_frames/henry/attack_a.webp",
+    "fps": 18.0,
+    "frames": 18.0
+   },
+   "attack_b": {
+    "cols": 4,
+    "crop": [
+     62,
+     132,
+     218,
+     207
+    ],
+    "file": "res://assets/unit_frames/henry/attack_b.webp",
+    "fps": 18.0,
+    "frames": 20.0
+   },
+   "damage": {
+    "cols": 4,
+    "crop": [
+     61,
+     147,
+     194,
+     183
+    ],
+    "file": "res://assets/unit_frames/henry/damage.webp",
+    "fps": 18.0,
+    "frames": 15.0
+   },
+   "die": {
+    "cols": 5,
+    "crop": [
+     20,
+     9,
+     230,
+     334
+    ],
+    "file": "res://assets/unit_frames/henry/die.webp",
+    "fps": 18.0,
+    "frames": 19.0
+   },
+   "idle": {
+    "cols": 4,
+    "crop": [
+     66,
+     147,
+     186,
+     183
+    ],
+    "file": "res://assets/unit_frames/henry/idle.webp",
+    "fps": 18.0,
+    "frames": 13.0
+   },
+   "walk": {
+    "cols": 3,
+    "crop": [
+     67,
+     133,
+     187,
+     197
+    ],
+    "file": "res://assets/unit_frames/henry/walk.webp",
+    "fps": 18.0,
+    "frames": 9.0
+   },
+   "win": {
+    "cols": 5,
+    "crop": [
+     66,
+     112,
+     187,
+     218
+    ],
+    "file": "res://assets/unit_frames/henry/win.webp",
+    "fps": 18.0,
+    "frames": 25.0
+   }
+  },
+  "fps": 18.0,
+  "frame_h": 397.0,
+  "frame_w": 379.0,
+  "ss": 2.0
+ },
+ "horseback_skeleton": {
+  "aabb": {
+   "pos": [
+    -188.019515991211,
+    -223.592636108398,
+    -91.0351181030273
+   ],
+   "size": [
+    299.377716064453,
+    343.407318115234,
+    183.856979370117
+   ]
+  },
+  "atlas": "res://assets/units/horseback_skeleton.webp",
+  "clips": {
+   "attack_a": {
+    "cols": 3,
+    "crop": [
+     63,
+     243,
+     438,
+     187
+    ],
+    "file": "res://assets/unit_frames/horseback_skeleton/attack_a.webp",
+    "fps": 18.0,
+    "frames": 18.0
+   },
+   "attack_b": {
+    "cols": 5,
+    "crop": [
+     152,
+     243,
+     341,
+     354
+    ],
+    "file": "res://assets/unit_frames/horseback_skeleton/attack_b.webp",
+    "fps": 18.0,
+    "frames": 20.0
+   },
+   "damage": {
+    "cols": 3,
+    "crop": [
+     177,
+     243,
+     321,
+     187
+    ],
+    "file": "res://assets/unit_frames/horseback_skeleton/damage.webp",
+    "fps": 18.0,
+    "frames": 15.0
+   },
+   "die": {
+    "cols": 5,
+    "crop": [
+     181,
+     222,
+     400,
+     403
+    ],
+    "file": "res://assets/unit_frames/horseback_skeleton/die.webp",
+    "fps": 18.0,
+    "frames": 24.0
+   },
+   "idle": {
+    "cols": 3,
+    "crop": [
+     174,
+     243,
+     301,
+     187
+    ],
+    "file": "res://assets/unit_frames/horseback_skeleton/idle.webp",
+    "fps": 18.0,
+    "frames": 13.0
+   },
+   "walk": {
+    "cols": 3,
+    "crop": [
+     249,
+     243,
+     220,
+     325
+    ],
+    "file": "res://assets/unit_frames/horseback_skeleton/walk.webp",
+    "fps": 18.0,
+    "frames": 9.0
+   },
+   "win": {
+    "cols": 5,
+    "crop": [
+     161,
+     243,
+     309,
+     390
+    ],
+    "file": "res://assets/unit_frames/horseback_skeleton/win.webp",
+    "fps": 18.0,
+    "frames": 25.0
+   }
+  },
+  "fps": 18.0,
+  "frame_h": 699.0,
+  "frame_w": 611.0,
+  "ss": 2.0
+ },
+ "horseback_skeleton__skeleton_knight_02": {
+  "aabb": {
+   "pos": [
+    -188.019515991211,
+    -223.592636108398,
+    -91.0351181030273
+   ],
+   "size": [
+    299.377716064453,
+    343.407318115234,
+    183.856979370117
+   ]
+  },
+  "atlas": "res://assets/units/horseback_skeleton__skeleton_knight_02.webp",
+  "clips": {
+   "attack_a": {
+    "cols": 3,
+    "crop": [
+     63,
+     243,
+     438,
+     188
+    ],
+    "file": "res://assets/unit_frames/horseback_skeleton__skeleton_knight_02/attack_a.webp",
+    "fps": 18.0,
+    "frames": 18.0
+   },
+   "attack_b": {
+    "cols": 5,
+    "crop": [
+     152,
+     243,
+     341,
+     354
+    ],
+    "file": "res://assets/unit_frames/horseback_skeleton__skeleton_knight_02/attack_b.webp",
+    "fps": 18.0,
+    "frames": 20.0
+   },
+   "damage": {
+    "cols": 3,
+    "crop": [
+     177,
+     242,
+     322,
+     189
+    ],
+    "file": "res://assets/unit_frames/horseback_skeleton__skeleton_knight_02/damage.webp",
+    "fps": 18.0,
+    "frames": 15.0
+   },
+   "die": {
+    "cols": 5,
+    "crop": [
+     179,
+     222,
+     402,
+     403
+    ],
+    "file": "res://assets/unit_frames/horseback_skeleton__skeleton_knight_02/die.webp",
+    "fps": 18.0,
+    "frames": 24.0
+   },
+   "idle": {
+    "cols": 3,
+    "crop": [
+     174,
+     243,
+     301,
+     188
+    ],
+    "file": "res://assets/unit_frames/horseback_skeleton__skeleton_knight_02/idle.webp",
+    "fps": 18.0,
+    "frames": 13.0
+   },
+   "walk": {
+    "cols": 3,
+    "crop": [
+     249,
+     242,
+     220,
+     326
+    ],
+    "file": "res://assets/unit_frames/horseback_skeleton__skeleton_knight_02/walk.webp",
+    "fps": 18.0,
+    "frames": 9.0
+   },
+   "win": {
+    "cols": 5,
+    "crop": [
+     160,
+     243,
+     310,
+     390
+    ],
+    "file": "res://assets/unit_frames/horseback_skeleton__skeleton_knight_02/win.webp",
+    "fps": 18.0,
+    "frames": 25.0
+   }
+  },
+  "fps": 18.0,
+  "frame_h": 699.0,
+  "frame_w": 611.0,
+  "ss": 2.0
+ },
+ "horseman": {
+  "aabb": {
+   "pos": [
+    -114.362915039063,
+    -44.8891067504883,
+    -94.1120758056641
+   ],
+   "size": [
+    305.377136230469,
+    271.472381591797,
+    197.078720092773
+   ]
+  },
+  "atlas": "res://assets/units/horseman.webp",
+  "clips": {
+   "attack_a": {
+    "cols": 4,
+    "file": "res://assets/unit_frames/horseman/attack_a.webp",
+    "fps": 18.0,
+    "frames": 18.0
+   },
+   "attack_b": {
+    "cols": 4,
+    "file": "res://assets/unit_frames/horseman/attack_b.webp",
+    "fps": 18.0,
+    "frames": 20.0
+   },
+   "damage": {
+    "cols": 4,
+    "file": "res://assets/unit_frames/horseman/damage.webp",
+    "fps": 18.0,
+    "frames": 15.0
+   },
+   "die": {
+    "cols": 5,
+    "file": "res://assets/unit_frames/horseman/die.webp",
+    "fps": 18.0,
+    "frames": 24.0
+   },
+   "idle": {
+    "cols": 4,
+    "file": "res://assets/unit_frames/horseman/idle.webp",
+    "fps": 18.0,
+    "frames": 13.0
+   },
+   "walk": {
+    "cols": 3,
+    "file": "res://assets/unit_frames/horseman/walk.webp",
+    "fps": 18.0,
+    "frames": 9.0
+   },
+   "win": {
+    "cols": 5,
+    "file": "res://assets/unit_frames/horseman/win.webp",
+    "fps": 18.0,
+    "frames": 25.0
+   }
+  },
+  "fps": 18.0,
+  "frame_h": 555.0,
+  "frame_w": 623.0,
+  "ss": 2.0
+ },
+ "inner_wall_archer": {
+  "aabb": {
+   "pos": [
+    -119.120475769043,
+    -15.866491317749,
+    -18.616870880127
+   ],
+   "size": [
+    166.448425292969,
+    114.303382873535,
+    17.1979713439941
+   ]
+  },
+  "atlas": "res://assets/units/inner_wall_archer.webp",
+  "clips": {
+   "attack_a": {
+    "cols": 5,
+    "crop": [
+     173,
+     49,
+     164,
+     157
+    ],
+    "file": "res://assets/unit_frames/inner_wall_archer/attack_a.webp",
+    "fps": 18.0,
+    "frames": 29.0
+   },
+   "damage": {
+    "cols": 4,
+    "crop": [
+     175,
+     73,
+     132,
+     134
+    ],
+    "file": "res://assets/unit_frames/inner_wall_archer/damage.webp",
+    "fps": 18.0,
+    "frames": 11.0
+   },
+   "die": {
+    "cols": 3,
+    "crop": [
+     8,
+     40,
+     287,
+     188
+    ],
+    "file": "res://assets/unit_frames/inner_wall_archer/die.webp",
+    "fps": 18.0,
+    "frames": 15.0
+   },
+   "idle": {
+    "cols": 6,
+    "crop": [
+     193,
+     72,
+     101,
+     132
+    ],
+    "file": "res://assets/unit_frames/inner_wall_archer/idle.webp",
+    "fps": 18.0,
+    "frames": 18.0
+   },
+   "walk": {
+    "cols": 4,
+    "crop": [
+     189,
+     71,
+     111,
+     137
+    ],
+    "file": "res://assets/unit_frames/inner_wall_archer/walk.webp",
+    "fps": 18.0,
+    "frames": 12.0
+   },
+   "win": {
+    "cols": 5,
+    "crop": [
+     186,
+     16,
+     123,
+     191
+    ],
+    "file": "res://assets/unit_frames/inner_wall_archer/win.webp",
+    "fps": 18.0,
+    "frames": 15.0
+   }
+  },
+  "fps": 18.0,
+  "frame_h": 241.0,
+  "frame_w": 345.0,
+  "ss": 2.0
+ },
+ "mini_ash": {
+  "aabb": {
+   "pos": [
+    -118.063774108887,
+    -70.3780746459961,
+    -18.5751190185547
+   ],
+   "size": [
+    259.051208496094,
+    221.092651367188,
+    10.7070960998535
+   ]
+  },
+  "atlas": "res://assets/units/mini_ash.webp",
+  "clips": {
+   "attack_a": {
+    "cols": 5,
+    "crop": [
+     144,
+     41,
+     350,
+     394
+    ],
+    "file": "res://assets/unit_frames/mini_ash/attack_a.webp",
+    "fps": 18.0,
+    "frames": 21.0
+   },
+   "attack_b": {
+    "cols": 3,
+    "crop": [
+     70,
+     115,
+     293,
+     271
+    ],
+    "file": "res://assets/unit_frames/mini_ash/attack_b.webp",
+    "fps": 18.0,
+    "frames": 21.0
+   },
+   "damage": {
+    "cols": 3,
+    "crop": [
+     15,
+     195,
+     285,
+     168
+    ],
+    "file": "res://assets/unit_frames/mini_ash/damage.webp",
+    "fps": 18.0,
+    "frames": 11.0
+   },
+   "die": {
+    "cols": 4,
+    "crop": [
+     6,
+     126,
+     279,
+     320
+    ],
+    "file": "res://assets/unit_frames/mini_ash/die.webp",
+    "fps": 18.0,
+    "frames": 16.0
+   },
+   "idle": {
+    "cols": 3,
+    "crop": [
+     161,
+     210,
+     140,
+     100
+    ],
+    "file": "res://assets/unit_frames/mini_ash/idle.webp",
+    "fps": 18.0,
+    "frames": 18.0
+   },
+   "walk": {
+    "cols": 4,
+    "crop": [
+     31,
+     149,
+     386,
+     206
+    ],
+    "file": "res://assets/unit_frames/mini_ash/walk.webp",
+    "fps": 18.0,
+    "frames": 29.0
+   },
+   "win": {
+    "cols": 3,
+    "crop": [
+     161,
+     210,
+     140,
+     100
+    ],
+    "file": "res://assets/unit_frames/mini_ash/win.webp",
+    "fps": 18.0,
+    "frames": 18.0
+   }
+  },
+  "fps": 18.0,
+  "frame_h": 455.0,
+  "frame_w": 531.0,
+  "ss": 2.0
+ },
+ "peasant": {
+  "aabb": {
+   "pos": [
+    -65.3517532348633,
+    -48.9022941589355,
+    -75.5662841796875
+   ],
+   "size": [
+    143.431976318359,
+    156.985809326172,
+    119.463996887207
+   ]
+  },
+  "atlas": "res://assets/units/peasant.webp",
+  "clips": {
+   "attack_a": {
+    "cols": 2,
+    "crop": [
+     98,
+     121,
+     176,
+     104
+    ],
+    "file": "res://assets/unit_frames/peasant/attack_a.webp",
+    "fps": 18.0,
+    "frames": 10.0
+   },
+   "attack_b": {
+    "cols": 5,
+    "crop": [
+     104,
+     57,
+     151,
+     168
+    ],
+    "file": "res://assets/unit_frames/peasant/attack_b.webp",
+    "fps": 18.0,
+    "frames": 14.0
+   },
+   "damage": {
+    "cols": 3,
+    "crop": [
+     92,
+     121,
+     141,
+     104
+    ],
+    "file": "res://assets/unit_frames/peasant/damage.webp",
+    "fps": 18.0,
+    "frames": 9.0
+   },
+   "die": {
+    "cols": 3,
+    "crop": [
+     100,
+     115,
+     138,
+     110
+    ],
+    "file": "res://assets/unit_frames/peasant/die.webp",
+    "fps": 18.0,
+    "frames": 9.0
+   },
+   "idle": {
+    "cols": 1,
+    "crop": [
+     97,
+     122,
+     134,
+     103
+    ],
+    "file": "res://assets/unit_frames/peasant/idle.webp",
+    "fps": 18.0,
+    "frames": 2.0
+   },
+   "walk": {
+    "cols": 3,
+    "crop": [
+     99,
+     119,
+     139,
+     107
+    ],
+    "file": "res://assets/unit_frames/peasant/walk.webp",
+    "fps": 18.0,
+    "frames": 12.0
+   },
+   "win": {
+    "cols": 4,
+    "crop": [
+     107,
+     55,
+     124,
+     170
+    ],
+    "file": "res://assets/unit_frames/peasant/win.webp",
+    "fps": 18.0,
+    "frames": 12.0
+   }
+  },
+  "fps": 18.0,
+  "frame_h": 326.0,
+  "frame_w": 299.0,
+  "ss": 2.0
+ },
+ "peasant__hoe": {
+  "aabb": {
+   "pos": [
+    -65.3517532348633,
+    -48.9022941589355,
+    -75.5662841796875
+   ],
+   "size": [
+    143.431976318359,
+    156.985809326172,
+    119.463996887207
+   ]
+  },
+  "atlas": "res://assets/units/peasant.webp",
+  "clips": {
+   "attack_a": {
+    "cols": 2,
+    "crop": [
+     91,
+     115,
+     172,
+     104
+    ],
+    "file": "res://assets/unit_frames/peasant__hoe/attack_a.webp",
+    "fps": 18.0,
+    "frames": 10.0
+   },
+   "attack_b": {
+    "cols": 4,
+    "crop": [
+     91,
+     57,
+     156,
+     162
+    ],
+    "file": "res://assets/unit_frames/peasant__hoe/attack_b.webp",
+    "fps": 18.0,
+    "frames": 14.0
+   },
+   "damage": {
+    "cols": 3,
+    "crop": [
+     86,
+     115,
+     139,
+     104
+    ],
+    "file": "res://assets/unit_frames/peasant__hoe/damage.webp",
+    "fps": 18.0,
+    "frames": 9.0
+   },
+   "die": {
+    "cols": 3,
+    "crop": [
+     91,
+     109,
+     137,
+     110
+    ],
+    "file": "res://assets/unit_frames/peasant__hoe/die.webp",
+    "fps": 18.0,
+    "frames": 9.0
+   },
+   "idle": {
+    "cols": 1,
+    "crop": [
+     91,
+     116,
+     129,
+     103
+    ],
+    "file": "res://assets/unit_frames/peasant__hoe/idle.webp",
+    "fps": 18.0,
+    "frames": 2.0
+   },
+   "walk": {
+    "cols": 3,
+    "crop": [
+     93,
+     113,
+     136,
+     107
+    ],
+    "file": "res://assets/unit_frames/peasant__hoe/walk.webp",
+    "fps": 18.0,
+    "frames": 12.0
+   },
+   "win": {
+    "cols": 4,
+    "crop": [
+     101,
+     61,
+     123,
+     158
+    ],
+    "file": "res://assets/unit_frames/peasant__hoe/win.webp",
+    "fps": 18.0,
+    "frames": 12.0
+   }
+  },
+  "fps": 18.0,
+  "frame_h": 314.0,
+  "frame_w": 287.0,
+  "ss": 2.0
+ },
+ "peasant__pitch_fork": {
+  "aabb": {
+   "pos": [
+    -65.3517532348633,
+    -48.9022941589355,
+    -75.5662841796875
+   ],
+   "size": [
+    143.431976318359,
+    156.985809326172,
+    119.463996887207
+   ]
+  },
+  "atlas": "res://assets/units/peasant.webp",
+  "clips": {
+   "attack_a": {
+    "cols": 2,
+    "crop": [
+     91,
+     115,
+     177,
+     104
+    ],
+    "file": "res://assets/unit_frames/peasant__pitch_fork/attack_a.webp",
+    "fps": 18.0,
+    "frames": 10.0
+   },
+   "attack_b": {
+    "cols": 5,
+    "crop": [
+     91,
+     52,
+     157,
+     167
+    ],
+    "file": "res://assets/unit_frames/peasant__pitch_fork/attack_b.webp",
+    "fps": 18.0,
+    "frames": 14.0
+   },
+   "damage": {
+    "cols": 3,
+    "crop": [
+     86,
+     115,
+     142,
+     104
+    ],
+    "file": "res://assets/unit_frames/peasant__pitch_fork/damage.webp",
+    "fps": 18.0,
+    "frames": 9.0
+   },
+   "die": {
+    "cols": 3,
+    "crop": [
+     91,
+     109,
+     140,
+     110
+    ],
+    "file": "res://assets/unit_frames/peasant__pitch_fork/die.webp",
+    "fps": 18.0,
+    "frames": 9.0
+   },
+   "idle": {
+    "cols": 1,
+    "crop": [
+     91,
+     116,
+     134,
+     103
+    ],
+    "file": "res://assets/unit_frames/peasant__pitch_fork/idle.webp",
+    "fps": 18.0,
+    "frames": 2.0
+   },
+   "walk": {
+    "cols": 3,
+    "crop": [
+     93,
+     113,
+     139,
+     107
+    ],
+    "file": "res://assets/unit_frames/peasant__pitch_fork/walk.webp",
+    "fps": 18.0,
+    "frames": 12.0
+   },
+   "win": {
+    "cols": 4,
+    "crop": [
+     101,
+     51,
+     121,
+     168
+    ],
+    "file": "res://assets/unit_frames/peasant__pitch_fork/win.webp",
+    "fps": 18.0,
+    "frames": 12.0
+   }
+  },
+  "fps": 18.0,
+  "frame_h": 314.0,
+  "frame_w": 287.0,
+  "ss": 2.0
+ },
+ "peasant__sword": {
+  "aabb": {
+   "pos": [
+    -65.3517532348633,
+    -48.9022941589355,
+    -75.5662841796875
+   ],
+   "size": [
+    143.431976318359,
+    156.985809326172,
+    119.463996887207
+   ]
+  },
+  "atlas": "res://assets/units/peasant.webp",
+  "clips": {
+   "attack_a": {
+    "cols": 2,
+    "crop": [
+     102,
+     115,
+     166,
+     104
+    ],
+    "file": "res://assets/unit_frames/peasant__sword/attack_a.webp",
+    "fps": 18.0,
+    "frames": 10.0
+   },
+   "attack_b": {
+    "cols": 5,
+    "crop": [
+     99,
+     51,
+     150,
+     168
+    ],
+    "file": "res://assets/unit_frames/peasant__sword/attack_b.webp",
+    "fps": 18.0,
+    "frames": 14.0
+   },
+   "damage": {
+    "cols": 3,
+    "crop": [
+     98,
+     115,
+     130,
+     104
+    ],
+    "file": "res://assets/unit_frames/peasant__sword/damage.webp",
+    "fps": 18.0,
+    "frames": 9.0
+   },
+   "die": {
+    "cols": 3,
+    "crop": [
+     102,
+     109,
+     129,
+     110
+    ],
+    "file": "res://assets/unit_frames/peasant__sword/die.webp",
+    "fps": 18.0,
+    "frames": 9.0
+   },
+   "idle": {
+    "cols": 1,
+    "crop": [
+     102,
+     116,
+     123,
+     103
+    ],
+    "file": "res://assets/unit_frames/peasant__sword/idle.webp",
+    "fps": 18.0,
+    "frames": 2.0
+   },
+   "walk": {
+    "cols": 3,
+    "crop": [
+     105,
+     113,
+     128,
+     107
+    ],
+    "file": "res://assets/unit_frames/peasant__sword/walk.webp",
+    "fps": 18.0,
+    "frames": 12.0
+   },
+   "win": {
+    "cols": 4,
+    "crop": [
+     101,
+     51,
+     117,
+     168
+    ],
+    "file": "res://assets/unit_frames/peasant__sword/win.webp",
+    "fps": 18.0,
+    "frames": 12.0
+   }
+  },
+  "fps": 18.0,
+  "frame_h": 314.0,
+  "frame_w": 287.0,
+  "ss": 2.0
+ },
+ "pit_monster": {
+  "aabb": {
+   "pos": [
+    -66.7814102172852,
+    -17.3093070983887,
+    -42.5035514831543
+   ],
+   "size": [
+    139.385040283203,
+    118.347763061523,
+    35.992862701416
+   ]
+  },
+  "atlas": "res://assets/units/pit_monster.webp",
+  "clips": {
+   "attack_a": {
+    "cols": 4,
+    "crop": [
+     16,
+     48,
+     181,
+     170
+    ],
+    "file": "res://assets/unit_frames/pit_monster/attack_a.webp",
+    "fps": 18.0,
+    "frames": 19.0
+   },
+   "attack_b": {
+    "cols": 5,
+    "crop": [
+     22,
+     9,
+     160,
+     232
+    ],
+    "file": "res://assets/unit_frames/pit_monster/attack_b.webp",
+    "fps": 18.0,
+    "frames": 19.0
+   },
+   "bind": {
+    "cols": 1,
+    "crop": [
+     78,
+     79,
+     91,
+     131
+    ],
+    "file": "res://assets/unit_frames/pit_monster/bind.webp",
+    "fps": 18.0,
+    "frames": 1.0
+   },
+   "damage": {
+    "cols": 4,
+    "crop": [
+     55,
+     79,
+     123,
+     136
+    ],
+    "file": "res://assets/unit_frames/pit_monster/damage.webp",
+    "fps": 18.0,
+    "frames": 12.0
+   },
+   "die": {
+    "cols": 4,
+    "crop": [
+     87,
+     60,
+     197,
+     165
+    ],
+    "file": "res://assets/unit_frames/pit_monster/die.webp",
+    "fps": 18.0,
+    "frames": 19.0
+   },
+   "walk": {
+    "cols": 6,
+    "crop": [
+     73,
+     74,
+     96,
+     138
+    ],
+    "file": "res://assets/unit_frames/pit_monster/walk.webp",
+    "fps": 18.0,
+    "frames": 18.0
+   },
+   "win": {
+    "cols": 6,
+    "crop": [
+     70,
+     79,
+     101,
+     135
+    ],
+    "file": "res://assets/unit_frames/pit_monster/win.webp",
+    "fps": 18.0,
+    "frames": 22.0
+   }
+  },
+  "fps": 18.0,
+  "frame_h": 249.0,
+  "frame_w": 291.0,
+  "ss": 2.0
+ },
+ "shield_skeleton": {
+  "aabb": {
+   "pos": [
+    -112.512451171875,
+    -14.7785415649414,
+    -24.293478012085
+   ],
+   "size": [
+    150.671340942383,
+    135.826751708984,
+    20.2583026885986
+   ]
+  },
+  "atlas": "res://assets/units/shield_skeleton.webp",
+  "clips": {
+   "attack_a": {
+    "cols": 3,
+    "file": "res://assets/unit_frames/shield_skeleton/attack_a.webp",
+    "fps": 18.75,
+    "frames": 6.0
+   },
+   "damage": {
+    "cols": 4,
+    "crop": [
+     127,
+     68,
+     142,
+     205
+    ],
+    "file": "res://assets/unit_frames/shield_skeleton/damage.webp",
+    "fps": 18.0,
+    "frames": 8.0
+   },
+   "die": {
+    "cols": 3,
+    "crop": [
+     7,
+     9,
+     300,
+     262
+    ],
+    "file": "res://assets/unit_frames/shield_skeleton/die.webp",
+    "fps": 18.0,
+    "frames": 14.0
+   },
+   "idle": {
+    "cols": 2,
+    "crop": [
+     127,
+     69,
+     142,
+     204
+    ],
+    "file": "res://assets/unit_frames/shield_skeleton/idle.webp",
+    "fps": 18.0,
+    "frames": 2.0
+   },
+   "walk": {
+    "cols": 6,
+    "crop": [
+     127,
+     68,
+     146,
+     206
+    ],
+    "file": "res://assets/unit_frames/shield_skeleton/walk.webp",
+    "fps": 18.0,
+    "frames": 36.0
+   }
+  },
+  "fps": 18.0,
+  "frame_h": 284.0,
+  "frame_w": 314.0,
+  "ss": 2.0
+ },
+ "shield_skeleton__skeleton_siege_shield_02": {
+  "aabb": {
+   "pos": [
+    -112.512451171875,
+    -14.7785415649414,
+    -24.293478012085
+   ],
+   "size": [
+    150.671340942383,
+    135.826751708984,
+    20.2583026885986
+   ]
+  },
+  "atlas": "res://assets/units/shield_skeleton__skeleton_siege_shield_02.webp",
+  "clips": {
+   "attack_a": {
+    "cols": 3,
+    "file": "res://assets/unit_frames/shield_skeleton__skeleton_siege_shield_02/attack_a.webp",
+    "fps": 18.75,
+    "frames": 6.0
+   },
+   "damage": {
+    "cols": 4,
+    "crop": [
+     127,
+     68,
+     145,
+     205
+    ],
+    "file": "res://assets/unit_frames/shield_skeleton__skeleton_siege_shield_02/damage.webp",
+    "fps": 18.0,
+    "frames": 8.0
+   },
+   "die": {
+    "cols": 3,
+    "crop": [
+     6,
+     9,
+     301,
+     262
+    ],
+    "file": "res://assets/unit_frames/shield_skeleton__skeleton_siege_shield_02/die.webp",
+    "fps": 18.0,
+    "frames": 14.0
+   },
+   "idle": {
+    "cols": 2,
+    "crop": [
+     127,
+     68,
+     142,
+     205
+    ],
+    "file": "res://assets/unit_frames/shield_skeleton__skeleton_siege_shield_02/idle.webp",
+    "fps": 18.0,
+    "frames": 2.0
+   },
+   "walk": {
+    "cols": 6,
+    "crop": [
+     127,
+     67,
+     146,
+     207
+    ],
+    "file": "res://assets/unit_frames/shield_skeleton__skeleton_siege_shield_02/walk.webp",
+    "fps": 18.0,
+    "frames": 36.0
+   }
+  },
+  "fps": 18.0,
+  "frame_h": 284.0,
+  "frame_w": 314.0,
+  "ss": 2.0
+ },
+ "shield_skeleton__skeleton_siege_shield_03": {
+  "aabb": {
+   "pos": [
+    -112.512451171875,
+    -14.7785415649414,
+    -24.293478012085
+   ],
+   "size": [
+    150.671340942383,
+    135.826751708984,
+    20.2583026885986
+   ]
+  },
+  "atlas": "res://assets/units/shield_skeleton__skeleton_siege_shield_03.webp",
+  "clips": {
+   "attack_a": {
+    "cols": 3,
+    "file": "res://assets/unit_frames/shield_skeleton__skeleton_siege_shield_03/attack_a.webp",
+    "fps": 18.75,
+    "frames": 6.0
+   },
+   "damage": {
+    "cols": 4,
+    "crop": [
+     127,
+     68,
+     146,
+     205
+    ],
+    "file": "res://assets/unit_frames/shield_skeleton__skeleton_siege_shield_03/damage.webp",
+    "fps": 18.0,
+    "frames": 8.0
+   },
+   "die": {
+    "cols": 3,
+    "crop": [
+     6,
+     9,
+     302,
+     262
+    ],
+    "file": "res://assets/unit_frames/shield_skeleton__skeleton_siege_shield_03/die.webp",
+    "fps": 18.0,
+    "frames": 14.0
+   },
+   "idle": {
+    "cols": 2,
+    "crop": [
+     127,
+     69,
+     142,
+     204
+    ],
+    "file": "res://assets/unit_frames/shield_skeleton__skeleton_siege_shield_03/idle.webp",
+    "fps": 18.0,
+    "frames": 2.0
+   },
+   "walk": {
+    "cols": 6,
+    "crop": [
+     126,
+     68,
+     148,
+     207
+    ],
+    "file": "res://assets/unit_frames/shield_skeleton__skeleton_siege_shield_03/walk.webp",
+    "fps": 18.0,
+    "frames": 36.0
+   }
+  },
+  "fps": 18.0,
+  "frame_h": 284.0,
+  "frame_w": 314.0,
+  "ss": 2.0
+ },
+ "smithy": {
+  "aabb": {
+   "pos": [
+    -60.4486961364746,
+    -6.06873750686646,
+    -7.40819501876831
+   ],
+   "size": [
+    136.483200073242,
+    108.865791320801,
+    7.01903629302979
+   ]
+  },
+  "atlas": "res://assets/units/smithy.webp",
+  "clips": {
+   "attack_a": {
+    "cols": 3,
+    "crop": [
+     6,
+     5,
+     260,
+     209
+    ],
+    "file": "res://assets/unit_frames/smithy/attack_a.webp",
+    "fps": 18.0,
+    "frames": 21.0
+   },
+   "damage": {
+    "cols": 5,
+    "crop": [
+     68,
+     52,
+     122,
+     162
+    ],
+    "file": "res://assets/unit_frames/smithy/damage.webp",
+    "fps": 18.0,
+    "frames": 10.0
+   },
+   "die": {
+    "cols": 4,
+    "crop": [
+     59,
+     49,
+     220,
+     170
+    ],
+    "file": "res://assets/unit_frames/smithy/die.webp",
+    "fps": 18.0,
+    "frames": 24.0
+   },
+   "hammertime": {
+    "cols": 6,
+    "crop": [
+     72,
+     13,
+     153,
+     201
+    ],
+    "file": "res://assets/unit_frames/smithy/hammertime.webp",
+    "fps": 18.0,
+    "frames": 18.0
+   },
+   "idle": {
+    "cols": 5,
+    "crop": [
+     85,
+     48,
+     106,
+     166
+    ],
+    "file": "res://assets/unit_frames/smithy/idle.webp",
+    "fps": 18.0,
+    "frames": 15.0
+   },
+   "walk": {
+    "cols": 6,
+    "crop": [
+     63,
+     48,
+     135,
+     166
+    ],
+    "file": "res://assets/unit_frames/smithy/walk.webp",
+    "fps": 18.0,
+    "frames": 17.0
+   },
+   "win": {
+    "cols": 4,
+    "crop": [
+     61,
+     27,
+     120,
+     187
+    ],
+    "file": "res://assets/unit_frames/smithy/win.webp",
+    "fps": 18.0,
+    "frames": 16.0
+   }
+  },
+  "fps": 18.0,
+  "frame_h": 230.0,
+  "frame_w": 285.0,
+  "ss": 2.0
+ },
+ "spear_skeleton": {
+  "aabb": {
+   "pos": [
+    -53.9104232788086,
+    -7.63980770111084,
+    -25.9537220001221
+   ],
+   "size": [
+    87.2780838012695,
+    70.6177978515625,
+    21.4387302398682
+   ]
+  },
+  "atlas": "res://assets/units/spear_skeleton.webp",
+  "clips": {
+   "attack_a": {
+    "cols": 3,
+    "crop": [
+     9,
+     37,
+     152,
+     99
+    ],
+    "file": "res://assets/unit_frames/spear_skeleton/attack_a.webp",
+    "fps": 18.0,
+    "frames": 15.0
+   },
+   "attack_b": {
+    "cols": 3,
+    "crop": [
+     37,
+     24,
+     115,
+     114
+    ],
+    "file": "res://assets/unit_frames/spear_skeleton/attack_b.webp",
+    "fps": 18.0,
+    "frames": 17.0
+   },
+   "damage": {
+    "cols": 3,
+    "crop": [
+     56,
+     37,
+     93,
+     100
+    ],
+    "file": "res://assets/unit_frames/spear_skeleton/damage.webp",
+    "fps": 18.0,
+    "frames": 9.0
+   },
+   "die": {
+    "cols": 3,
+    "crop": [
+     21,
+     13,
+     160,
+     129
+    ],
+    "file": "res://assets/unit_frames/spear_skeleton/die.webp",
+    "fps": 18.0,
+    "frames": 12.0
+   },
+   "idle": {
+    "cols": 2,
+    "crop": [
+     58,
+     37,
+     94,
+     99
+    ],
+    "file": "res://assets/unit_frames/spear_skeleton/idle.webp",
+    "fps": 18.0,
+    "frames": 2.0
+   },
+   "walk": {
+    "cols": 6,
+    "crop": [
+     58,
+     32,
+     97,
+     104
+    ],
+    "file": "res://assets/unit_frames/spear_skeleton/walk.webp",
+    "fps": 18.0,
+    "frames": 18.0
+   },
+   "win": {
+    "cols": 4,
+    "crop": [
+     62,
+     12,
+     81,
+     125
+    ],
+    "file": "res://assets/unit_frames/spear_skeleton/win.webp",
+    "fps": 18.0,
+    "frames": 12.0
+   }
+  },
+  "fps": 18.0,
+  "frame_h": 154.0,
+  "frame_w": 187.0,
+  "ss": 2.0
+ },
+ "spear_skeleton__he1": {
+  "aabb": {
+   "pos": [
+    -127.51042175293,
+    -81.2398071289063,
+    -99.5537185668945
+   ],
+   "size": [
+    234.478088378906,
+    217.817794799805,
+    168.638732910156
+   ]
+  },
+  "atlas": "res://assets/units/spear_skeleton.webp",
+  "clips": {
+   "attack_a": {
+    "cols": 3,
+    "crop": [
+     0,
+     157,
+     329,
+     126
+    ],
+    "file": "res://assets/unit_frames/spear_skeleton__he1/attack_a.webp",
+    "fps": 18.0,
+    "frames": 15.0
+   },
+   "attack_b": {
+    "cols": 3,
+    "crop": [
+     34,
+     46,
+     302,
+     239
+    ],
+    "file": "res://assets/unit_frames/spear_skeleton__he1/attack_b.webp",
+    "fps": 18.0,
+    "frames": 17.0
+   },
+   "damage": {
+    "cols": 3,
+    "crop": [
+     131,
+     80,
+     161,
+     204
+    ],
+    "file": "res://assets/unit_frames/spear_skeleton__he1/damage.webp",
+    "fps": 18.0,
+    "frames": 9.0
+   },
+   "die": {
+    "cols": 4,
+    "crop": [
+     161,
+     38,
+     194,
+     251
+    ],
+    "file": "res://assets/unit_frames/spear_skeleton__he1/die.webp",
+    "fps": 18.0,
+    "frames": 12.0
+   },
+   "idle": {
+    "cols": 1,
+    "crop": [
+     122,
+     157,
+     187,
+     126
+    ],
+    "file": "res://assets/unit_frames/spear_skeleton__he1/idle.webp",
+    "fps": 18.0,
+    "frames": 2.0
+   },
+   "walk": {
+    "cols": 6,
+    "crop": [
+     149,
+     88,
+     153,
+     195
+    ],
+    "file": "res://assets/unit_frames/spear_skeleton__he1/walk.webp",
+    "fps": 18.0,
+    "frames": 18.0
+   },
+   "win": {
+    "cols": 6,
+    "crop": [
+     207,
+     18,
+     83,
+     266
+    ],
+    "file": "res://assets/unit_frames/spear_skeleton__he1/win.webp",
+    "fps": 18.0,
+    "frames": 12.0
+   }
+  },
+  "fps": 18.0,
+  "frame_h": 448.0,
+  "frame_w": 481.0,
+  "ss": 2.0
+ },
+ "spear_skeleton__he1__nohead": {
+  "aabb": {
+   "pos": [
+    -127.51042175293,
+    -81.2398071289063,
+    -99.5537185668945
+   ],
+   "size": [
+    234.478088378906,
+    217.817794799805,
+    168.638732910156
+   ]
+  },
+  "atlas": "res://assets/units/spear_skeleton.webp",
+  "clips": {
+   "attack_a": {
+    "cols": 3,
+    "crop": [
+     0,
+     169,
+     329,
+     114
+    ],
+    "file": "res://assets/unit_frames/spear_skeleton__he1__nohead/attack_a.webp",
+    "fps": 18.0,
+    "frames": 15.0
+   },
+   "attack_b": {
+    "cols": 3,
+    "crop": [
+     34,
+     46,
+     302,
+     239
+    ],
+    "file": "res://assets/unit_frames/spear_skeleton__he1__nohead/attack_b.webp",
+    "fps": 18.0,
+    "frames": 17.0
+   },
+   "damage": {
+    "cols": 3,
+    "crop": [
+     131,
+     80,
+     161,
+     204
+    ],
+    "file": "res://assets/unit_frames/spear_skeleton__he1__nohead/damage.webp",
+    "fps": 18.0,
+    "frames": 9.0
+   },
+   "idle": {
+    "cols": 1,
+    "crop": [
+     122,
+     168,
+     187,
+     115
+    ],
+    "file": "res://assets/unit_frames/spear_skeleton__he1__nohead/idle.webp",
+    "fps": 18.0,
+    "frames": 2.0
+   },
+   "walk": {
+    "cols": 6,
+    "crop": [
+     149,
+     88,
+     153,
+     195
+    ],
+    "file": "res://assets/unit_frames/spear_skeleton__he1__nohead/walk.webp",
+    "fps": 18.0,
+    "frames": 18.0
+   },
+   "win": {
+    "cols": 6,
+    "crop": [
+     207,
+     17,
+     83,
+     267
+    ],
+    "file": "res://assets/unit_frames/spear_skeleton__he1__nohead/win.webp",
+    "fps": 18.0,
+    "frames": 12.0
+   }
+  },
+  "fps": 18.0,
+  "frame_h": 448.0,
+  "frame_w": 481.0,
+  "ss": 2.0
+ },
+ "spear_skeleton__he2": {
+  "aabb": {
+   "pos": [
+    -127.51042175293,
+    -81.2398071289063,
+    -99.5537185668945
+   ],
+   "size": [
+    234.478088378906,
+    217.817794799805,
+    168.638732910156
+   ]
+  },
+  "atlas": "res://assets/units/spear_skeleton.webp",
+  "clips": {
+   "attack_a": {
+    "cols": 3,
+    "crop": [
+     0,
+     148,
+     329,
+     135
+    ],
+    "file": "res://assets/unit_frames/spear_skeleton__he2/attack_a.webp",
+    "fps": 18.0,
+    "frames": 15.0
+   },
+   "attack_b": {
+    "cols": 3,
+    "crop": [
+     34,
+     46,
+     302,
+     239
+    ],
+    "file": "res://assets/unit_frames/spear_skeleton__he2/attack_b.webp",
+    "fps": 18.0,
+    "frames": 17.0
+   },
+   "damage": {
+    "cols": 3,
+    "crop": [
+     131,
+     80,
+     161,
+     204
+    ],
+    "file": "res://assets/unit_frames/spear_skeleton__he2/damage.webp",
+    "fps": 18.0,
+    "frames": 9.0
+   },
+   "die": {
+    "cols": 4,
+    "crop": [
+     161,
+     38,
+     194,
+     251
+    ],
+    "file": "res://assets/unit_frames/spear_skeleton__he2/die.webp",
+    "fps": 18.0,
+    "frames": 12.0
+   },
+   "idle": {
+    "cols": 1,
+    "crop": [
+     122,
+     147,
+     187,
+     136
+    ],
+    "file": "res://assets/unit_frames/spear_skeleton__he2/idle.webp",
+    "fps": 18.0,
+    "frames": 2.0
+   },
+   "walk": {
+    "cols": 6,
+    "crop": [
+     149,
+     88,
+     153,
+     195
+    ],
+    "file": "res://assets/unit_frames/spear_skeleton__he2/walk.webp",
+    "fps": 18.0,
+    "frames": 18.0
+   },
+   "win": {
+    "cols": 6,
+    "crop": [
+     207,
+     18,
+     83,
+     266
+    ],
+    "file": "res://assets/unit_frames/spear_skeleton__he2/win.webp",
+    "fps": 18.0,
+    "frames": 12.0
+   }
+  },
+  "fps": 18.0,
+  "frame_h": 448.0,
+  "frame_w": 481.0,
+  "ss": 2.0
+ },
+ "spear_skeleton__he2__nohead": {
+  "aabb": {
+   "pos": [
+    -127.51042175293,
+    -81.2398071289063,
+    -99.5537185668945
+   ],
+   "size": [
+    234.478088378906,
+    217.817794799805,
+    168.638732910156
+   ]
+  },
+  "atlas": "res://assets/units/spear_skeleton.webp",
+  "clips": {
+   "attack_a": {
+    "cols": 3,
+    "crop": [
+     0,
+     169,
+     329,
+     114
+    ],
+    "file": "res://assets/unit_frames/spear_skeleton__he2__nohead/attack_a.webp",
+    "fps": 18.0,
+    "frames": 15.0
+   },
+   "attack_b": {
+    "cols": 3,
+    "crop": [
+     34,
+     46,
+     302,
+     239
+    ],
+    "file": "res://assets/unit_frames/spear_skeleton__he2__nohead/attack_b.webp",
+    "fps": 18.0,
+    "frames": 17.0
+   },
+   "damage": {
+    "cols": 3,
+    "crop": [
+     131,
+     80,
+     161,
+     204
+    ],
+    "file": "res://assets/unit_frames/spear_skeleton__he2__nohead/damage.webp",
+    "fps": 18.0,
+    "frames": 9.0
+   },
+   "idle": {
+    "cols": 1,
+    "crop": [
+     122,
+     168,
+     187,
+     115
+    ],
+    "file": "res://assets/unit_frames/spear_skeleton__he2__nohead/idle.webp",
+    "fps": 18.0,
+    "frames": 2.0
+   },
+   "walk": {
+    "cols": 6,
+    "crop": [
+     149,
+     88,
+     153,
+     195
+    ],
+    "file": "res://assets/unit_frames/spear_skeleton__he2__nohead/walk.webp",
+    "fps": 18.0,
+    "frames": 18.0
+   },
+   "win": {
+    "cols": 6,
+    "crop": [
+     207,
+     17,
+     83,
+     267
+    ],
+    "file": "res://assets/unit_frames/spear_skeleton__he2__nohead/win.webp",
+    "fps": 18.0,
+    "frames": 12.0
+   }
+  },
+  "fps": 18.0,
+  "frame_h": 448.0,
+  "frame_w": 481.0,
+  "ss": 2.0
+ },
+ "spear_skeleton__he3": {
+  "aabb": {
+   "pos": [
+    -127.51042175293,
+    -81.2398071289063,
+    -99.5537185668945
+   ],
+   "size": [
+    234.478088378906,
+    217.817794799805,
+    168.638732910156
+   ]
+  },
+  "atlas": "res://assets/units/spear_skeleton.webp",
+  "clips": {
+   "attack_a": {
+    "cols": 3,
+    "crop": [
+     0,
+     152,
+     329,
+     131
+    ],
+    "file": "res://assets/unit_frames/spear_skeleton__he3/attack_a.webp",
+    "fps": 18.0,
+    "frames": 15.0
+   },
+   "attack_b": {
+    "cols": 3,
+    "crop": [
+     34,
+     46,
+     302,
+     239
+    ],
+    "file": "res://assets/unit_frames/spear_skeleton__he3/attack_b.webp",
+    "fps": 18.0,
+    "frames": 17.0
+   },
+   "damage": {
+    "cols": 3,
+    "crop": [
+     131,
+     80,
+     162,
+     204
+    ],
+    "file": "res://assets/unit_frames/spear_skeleton__he3/damage.webp",
+    "fps": 18.0,
+    "frames": 9.0
+   },
+   "die": {
+    "cols": 4,
+    "crop": [
+     161,
+     38,
+     194,
+     251
+    ],
+    "file": "res://assets/unit_frames/spear_skeleton__he3/die.webp",
+    "fps": 18.0,
+    "frames": 12.0
+   },
+   "idle": {
+    "cols": 1,
+    "crop": [
+     122,
+     152,
+     187,
+     131
+    ],
+    "file": "res://assets/unit_frames/spear_skeleton__he3/idle.webp",
+    "fps": 18.0,
+    "frames": 2.0
+   },
+   "walk": {
+    "cols": 6,
+    "crop": [
+     149,
+     88,
+     153,
+     195
+    ],
+    "file": "res://assets/unit_frames/spear_skeleton__he3/walk.webp",
+    "fps": 18.0,
+    "frames": 18.0
+   },
+   "win": {
+    "cols": 6,
+    "crop": [
+     207,
+     18,
+     91,
+     266
+    ],
+    "file": "res://assets/unit_frames/spear_skeleton__he3/win.webp",
+    "fps": 18.0,
+    "frames": 12.0
+   }
+  },
+  "fps": 18.0,
+  "frame_h": 448.0,
+  "frame_w": 481.0,
+  "ss": 2.0
+ },
+ "spear_skeleton__he3__nohead": {
+  "aabb": {
+   "pos": [
+    -127.51042175293,
+    -81.2398071289063,
+    -99.5537185668945
+   ],
+   "size": [
+    234.478088378906,
+    217.817794799805,
+    168.638732910156
+   ]
+  },
+  "atlas": "res://assets/units/spear_skeleton.webp",
+  "clips": {
+   "attack_a": {
+    "cols": 3,
+    "crop": [
+     0,
+     169,
+     329,
+     114
+    ],
+    "file": "res://assets/unit_frames/spear_skeleton__he3__nohead/attack_a.webp",
+    "fps": 18.0,
+    "frames": 15.0
+   },
+   "attack_b": {
+    "cols": 3,
+    "crop": [
+     34,
+     46,
+     302,
+     239
+    ],
+    "file": "res://assets/unit_frames/spear_skeleton__he3__nohead/attack_b.webp",
+    "fps": 18.0,
+    "frames": 17.0
+   },
+   "damage": {
+    "cols": 3,
+    "crop": [
+     131,
+     80,
+     161,
+     204
+    ],
+    "file": "res://assets/unit_frames/spear_skeleton__he3__nohead/damage.webp",
+    "fps": 18.0,
+    "frames": 9.0
+   },
+   "idle": {
+    "cols": 1,
+    "crop": [
+     122,
+     168,
+     187,
+     115
+    ],
+    "file": "res://assets/unit_frames/spear_skeleton__he3__nohead/idle.webp",
+    "fps": 18.0,
+    "frames": 2.0
+   },
+   "walk": {
+    "cols": 6,
+    "crop": [
+     149,
+     88,
+     153,
+     195
+    ],
+    "file": "res://assets/unit_frames/spear_skeleton__he3__nohead/walk.webp",
+    "fps": 18.0,
+    "frames": 18.0
+   },
+   "win": {
+    "cols": 6,
+    "crop": [
+     207,
+     18,
+     83,
+     266
+    ],
+    "file": "res://assets/unit_frames/spear_skeleton__he3__nohead/win.webp",
+    "fps": 18.0,
+    "frames": 12.0
+   }
+  },
+  "fps": 18.0,
+  "frame_h": 448.0,
+  "frame_w": 481.0,
+  "ss": 2.0
+ },
+ "spear_skeleton__he4": {
+  "aabb": {
+   "pos": [
+    -127.51042175293,
+    -81.2398071289063,
+    -99.5537185668945
+   ],
+   "size": [
+    234.478088378906,
+    217.817794799805,
+    168.638732910156
+   ]
+  },
+  "atlas": "res://assets/units/spear_skeleton.webp",
+  "clips": {
+   "attack_a": {
+    "cols": 3,
+    "crop": [
+     0,
+     153,
+     329,
+     130
+    ],
+    "file": "res://assets/unit_frames/spear_skeleton__he4/attack_a.webp",
+    "fps": 18.0,
+    "frames": 15.0
+   },
+   "attack_b": {
+    "cols": 3,
+    "crop": [
+     34,
+     46,
+     302,
+     239
+    ],
+    "file": "res://assets/unit_frames/spear_skeleton__he4/attack_b.webp",
+    "fps": 18.0,
+    "frames": 17.0
+   },
+   "damage": {
+    "cols": 3,
+    "crop": [
+     131,
+     80,
+     161,
+     204
+    ],
+    "file": "res://assets/unit_frames/spear_skeleton__he4/damage.webp",
+    "fps": 18.0,
+    "frames": 9.0
+   },
+   "die": {
+    "cols": 4,
+    "crop": [
+     161,
+     38,
+     194,
+     251
+    ],
+    "file": "res://assets/unit_frames/spear_skeleton__he4/die.webp",
+    "fps": 18.0,
+    "frames": 12.0
+   },
+   "idle": {
+    "cols": 1,
+    "crop": [
+     122,
+     153,
+     187,
+     130
+    ],
+    "file": "res://assets/unit_frames/spear_skeleton__he4/idle.webp",
+    "fps": 18.0,
+    "frames": 2.0
+   },
+   "walk": {
+    "cols": 6,
+    "crop": [
+     149,
+     88,
+     153,
+     195
+    ],
+    "file": "res://assets/unit_frames/spear_skeleton__he4/walk.webp",
+    "fps": 18.0,
+    "frames": 18.0
+   },
+   "win": {
+    "cols": 6,
+    "crop": [
+     207,
+     18,
+     83,
+     266
+    ],
+    "file": "res://assets/unit_frames/spear_skeleton__he4/win.webp",
+    "fps": 18.0,
+    "frames": 12.0
+   }
+  },
+  "fps": 18.0,
+  "frame_h": 448.0,
+  "frame_w": 481.0,
+  "ss": 2.0
+ },
+ "spear_skeleton__he4__nohead": {
+  "aabb": {
+   "pos": [
+    -127.51042175293,
+    -81.2398071289063,
+    -99.5537185668945
+   ],
+   "size": [
+    234.478088378906,
+    217.817794799805,
+    168.638732910156
+   ]
+  },
+  "atlas": "res://assets/units/spear_skeleton.webp",
+  "clips": {
+   "attack_a": {
+    "cols": 3,
+    "crop": [
+     0,
+     169,
+     329,
+     114
+    ],
+    "file": "res://assets/unit_frames/spear_skeleton__he4__nohead/attack_a.webp",
+    "fps": 18.0,
+    "frames": 15.0
+   },
+   "attack_b": {
+    "cols": 3,
+    "crop": [
+     34,
+     46,
+     302,
+     239
+    ],
+    "file": "res://assets/unit_frames/spear_skeleton__he4__nohead/attack_b.webp",
+    "fps": 18.0,
+    "frames": 17.0
+   },
+   "damage": {
+    "cols": 3,
+    "crop": [
+     131,
+     80,
+     161,
+     204
+    ],
+    "file": "res://assets/unit_frames/spear_skeleton__he4__nohead/damage.webp",
+    "fps": 18.0,
+    "frames": 9.0
+   },
+   "idle": {
+    "cols": 1,
+    "crop": [
+     122,
+     168,
+     187,
+     115
+    ],
+    "file": "res://assets/unit_frames/spear_skeleton__he4__nohead/idle.webp",
+    "fps": 18.0,
+    "frames": 2.0
+   },
+   "walk": {
+    "cols": 6,
+    "crop": [
+     149,
+     88,
+     153,
+     195
+    ],
+    "file": "res://assets/unit_frames/spear_skeleton__he4__nohead/walk.webp",
+    "fps": 18.0,
+    "frames": 18.0
+   },
+   "win": {
+    "cols": 6,
+    "crop": [
+     207,
+     18,
+     83,
+     266
+    ],
+    "file": "res://assets/unit_frames/spear_skeleton__he4__nohead/win.webp",
+    "fps": 18.0,
+    "frames": 12.0
+   }
+  },
+  "fps": 18.0,
+  "frame_h": 448.0,
+  "frame_w": 481.0,
+  "ss": 2.0
+ },
+ "spearman": {
+  "aabb": {
+   "pos": [
+    -158.472076416016,
+    -76.0214996337891,
+    -96.2780685424805
+   ],
+   "size": [
+    286.692138671875,
+    228.271850585938,
+    161.434326171875
+   ]
+  },
+  "atlas": "res://assets/units/spearman.webp",
+  "clips": {
+   "attack_a": {
+    "cols": 3,
+    "crop": [
+     234,
+     189,
+     346,
+     128
+    ],
+    "file": "res://assets/unit_frames/spearman/attack_a.webp",
+    "fps": 18.0,
+    "frames": 18.0
+   },
+   "attack_b": {
+    "cols": 3,
+    "crop": [
+     134,
+     53,
+     447,
+     262
+    ],
+    "file": "res://assets/unit_frames/spearman/attack_b.webp",
+    "fps": 18.0,
+    "frames": 21.0
+   },
+   "damage": {
+    "cols": 3,
+    "crop": [
+     253,
+     114,
+     236,
+     207
+    ],
+    "file": "res://assets/unit_frames/spearman/damage.webp",
+    "fps": 18.0,
+    "frames": 13.0
+   },
+   "die": {
+    "cols": 3,
+    "crop": [
+     153,
+     155,
+     312,
+     171
+    ],
+    "file": "res://assets/unit_frames/spearman/die.webp",
+    "fps": 18.0,
+    "frames": 15.0
+   },
+   "idle": {
+    "cols": 1,
+    "crop": [
+     252,
+     189,
+     233,
+     124
+    ],
+    "file": "res://assets/unit_frames/spearman/idle.webp",
+    "fps": 18.0,
+    "frames": 2.0
+   },
+   "walk": {
+    "cols": 4,
+    "crop": [
+     294,
+     116,
+     172,
+     206
+    ],
+    "file": "res://assets/unit_frames/spearman/walk.webp",
+    "fps": 18.0,
+    "frames": 12.0
+   },
+   "win": {
+    "cols": 7,
+    "crop": [
+     297,
+     30,
+     70,
+     285
+    ],
+    "file": "res://assets/unit_frames/spearman/win.webp",
+    "fps": 18.0,
+    "frames": 14.0
+   }
+  },
+  "fps": 18.0,
+  "frame_h": 469.0,
+  "frame_w": 586.0,
+  "ss": 2.0
+ },
+ "sword_skeleton": {
+  "aabb": {
+   "pos": [
+    -34.7835159301758,
+    -4.67676067352295,
+    -25.7714786529541
+   ],
+   "size": [
+    59.1839447021484,
+    67.1303939819336,
+    19.8293323516846
+   ]
+  },
+  "atlas": "res://assets/units/sword_skeleton.webp",
+  "clips": {
+   "attack_a": {
+    "cols": 6,
+    "crop": [
+     17,
+     27,
+     96,
+     107
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton/attack_a.webp",
+    "fps": 18.0,
+    "frames": 17.0
+   },
+   "attack_b": {
+    "cols": 4,
+    "crop": [
+     10,
+     38,
+     111,
+     95
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton/attack_b.webp",
+    "fps": 18.0,
+    "frames": 16.0
+   },
+   "damage": {
+    "cols": 3,
+    "crop": [
+     17,
+     38,
+     94,
+     97
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton/damage.webp",
+    "fps": 18.0,
+    "frames": 9.0
+   },
+   "die": {
+    "cols": 4,
+    "crop": [
+     11,
+     8,
+     102,
+     130
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton/die.webp",
+    "fps": 18.0,
+    "frames": 12.0
+   },
+   "idle": {
+    "cols": 6,
+    "crop": [
+     19,
+     38,
+     93,
+     95
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton/idle.webp",
+    "fps": 18.0,
+    "frames": 23.0
+   },
+   "walk": {
+    "cols": 6,
+    "crop": [
+     20,
+     33,
+     97,
+     101
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton/walk.webp",
+    "fps": 18.0,
+    "frames": 18.0
+   },
+   "win": {
+    "cols": 4,
+    "crop": [
+     23,
+     22,
+     82,
+     112
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton/win.webp",
+    "fps": 18.0,
+    "frames": 11.0
+   }
+  },
+  "fps": 18.0,
+  "frame_h": 147.0,
+  "frame_w": 131.0,
+  "ss": 2.0
+ },
+ "sword_skeleton__he1_sh1": {
+  "aabb": {
+   "pos": [
+    -85.7835159301758,
+    -55.6767616271973,
+    -76.7714767456055
+   ],
+   "size": [
+    161.183944702148,
+    169.130401611328,
+    121.829330444336
+   ]
+  },
+  "atlas": "res://assets/units/sword_skeleton.webp",
+  "clips": {
+   "attack_a": {
+    "cols": 3,
+    "crop": [
+     42,
+     60,
+     206,
+     176
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he1_sh1/attack_a.webp",
+    "fps": 18.0,
+    "frames": 17.0
+   },
+   "attack_b": {
+    "cols": 4,
+    "crop": [
+     45,
+     93,
+     178,
+     142
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he1_sh1/attack_b.webp",
+    "fps": 18.0,
+    "frames": 16.0
+   },
+   "damage": {
+    "cols": 3,
+    "crop": [
+     90,
+     84,
+     117,
+     153
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he1_sh1/damage.webp",
+    "fps": 18.0,
+    "frames": 9.0
+   },
+   "die": {
+    "cols": 3,
+    "crop": [
+     53,
+     58,
+     187,
+     182
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he1_sh1/die.webp",
+    "fps": 18.0,
+    "frames": 12.0
+   },
+   "idle": {
+    "cols": 6,
+    "crop": [
+     114,
+     93,
+     100,
+     142
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he1_sh1/idle.webp",
+    "fps": 18.0,
+    "frames": 23.0
+   },
+   "walk": {
+    "cols": 6,
+    "crop": [
+     114,
+     84,
+     105,
+     152
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he1_sh1/walk.webp",
+    "fps": 18.0,
+    "frames": 18.0
+   },
+   "win": {
+    "cols": 6,
+    "crop": [
+     118,
+     39,
+     89,
+     197
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he1_sh1/win.webp",
+    "fps": 18.0,
+    "frames": 11.0
+   }
+  },
+  "fps": 18.0,
+  "frame_h": 351.0,
+  "frame_w": 335.0,
+  "ss": 2.0
+ },
+ "sword_skeleton__he1_sh1__nohead": {
+  "aabb": {
+   "pos": [
+    -85.7835159301758,
+    -55.6767616271973,
+    -76.7714767456055
+   ],
+   "size": [
+    161.183944702148,
+    169.130401611328,
+    121.829330444336
+   ]
+  },
+  "atlas": "res://assets/units/sword_skeleton.webp",
+  "clips": {
+   "attack_a": {
+    "cols": 3,
+    "crop": [
+     42,
+     60,
+     206,
+     176
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he1_sh1__nohead/attack_a.webp",
+    "fps": 18.0,
+    "frames": 17.0
+   },
+   "attack_b": {
+    "cols": 4,
+    "crop": [
+     45,
+     93,
+     178,
+     142
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he1_sh1__nohead/attack_b.webp",
+    "fps": 18.0,
+    "frames": 16.0
+   },
+   "damage": {
+    "cols": 3,
+    "crop": [
+     88,
+     84,
+     119,
+     153
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he1_sh1__nohead/damage.webp",
+    "fps": 18.0,
+    "frames": 9.0
+   },
+   "idle": {
+    "cols": 6,
+    "crop": [
+     114,
+     93,
+     100,
+     142
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he1_sh1__nohead/idle.webp",
+    "fps": 18.0,
+    "frames": 23.0
+   },
+   "walk": {
+    "cols": 6,
+    "crop": [
+     114,
+     84,
+     105,
+     152
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he1_sh1__nohead/walk.webp",
+    "fps": 18.0,
+    "frames": 18.0
+   },
+   "win": {
+    "cols": 6,
+    "crop": [
+     117,
+     39,
+     90,
+     197
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he1_sh1__nohead/win.webp",
+    "fps": 18.0,
+    "frames": 11.0
+   }
+  },
+  "fps": 18.0,
+  "frame_h": 351.0,
+  "frame_w": 335.0,
+  "ss": 2.0
+ },
+ "sword_skeleton__he2_sh2": {
+  "aabb": {
+   "pos": [
+    -85.7835159301758,
+    -55.6767616271973,
+    -76.7714767456055
+   ],
+   "size": [
+    161.183944702148,
+    169.130401611328,
+    121.829330444336
+   ]
+  },
+  "atlas": "res://assets/units/sword_skeleton.webp",
+  "clips": {
+   "attack_a": {
+    "cols": 3,
+    "crop": [
+     42,
+     60,
+     206,
+     176
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he2_sh2/attack_a.webp",
+    "fps": 18.0,
+    "frames": 17.0
+   },
+   "attack_b": {
+    "cols": 4,
+    "crop": [
+     45,
+     93,
+     178,
+     142
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he2_sh2/attack_b.webp",
+    "fps": 18.0,
+    "frames": 16.0
+   },
+   "damage": {
+    "cols": 3,
+    "crop": [
+     89,
+     84,
+     122,
+     153
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he2_sh2/damage.webp",
+    "fps": 18.0,
+    "frames": 9.0
+   },
+   "die": {
+    "cols": 4,
+    "crop": [
+     53,
+     58,
+     181,
+     183
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he2_sh2/die.webp",
+    "fps": 18.0,
+    "frames": 12.0
+   },
+   "idle": {
+    "cols": 6,
+    "crop": [
+     114,
+     93,
+     100,
+     142
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he2_sh2/idle.webp",
+    "fps": 18.0,
+    "frames": 23.0
+   },
+   "walk": {
+    "cols": 6,
+    "crop": [
+     114,
+     84,
+     105,
+     152
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he2_sh2/walk.webp",
+    "fps": 18.0,
+    "frames": 18.0
+   },
+   "win": {
+    "cols": 6,
+    "crop": [
+     118,
+     39,
+     89,
+     197
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he2_sh2/win.webp",
+    "fps": 18.0,
+    "frames": 11.0
+   }
+  },
+  "fps": 18.0,
+  "frame_h": 351.0,
+  "frame_w": 335.0,
+  "ss": 2.0
+ },
+ "sword_skeleton__he2_sh2__nohead": {
+  "aabb": {
+   "pos": [
+    -85.7835159301758,
+    -55.6767616271973,
+    -76.7714767456055
+   ],
+   "size": [
+    161.183944702148,
+    169.130401611328,
+    121.829330444336
+   ]
+  },
+  "atlas": "res://assets/units/sword_skeleton.webp",
+  "clips": {
+   "attack_a": {
+    "cols": 3,
+    "crop": [
+     42,
+     61,
+     206,
+     175
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he2_sh2__nohead/attack_a.webp",
+    "fps": 18.0,
+    "frames": 17.0
+   },
+   "attack_b": {
+    "cols": 4,
+    "crop": [
+     45,
+     93,
+     178,
+     142
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he2_sh2__nohead/attack_b.webp",
+    "fps": 18.0,
+    "frames": 16.0
+   },
+   "damage": {
+    "cols": 3,
+    "crop": [
+     88,
+     84,
+     123,
+     153
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he2_sh2__nohead/damage.webp",
+    "fps": 18.0,
+    "frames": 9.0
+   },
+   "idle": {
+    "cols": 6,
+    "crop": [
+     114,
+     93,
+     100,
+     142
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he2_sh2__nohead/idle.webp",
+    "fps": 18.0,
+    "frames": 23.0
+   },
+   "walk": {
+    "cols": 6,
+    "crop": [
+     114,
+     84,
+     105,
+     152
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he2_sh2__nohead/walk.webp",
+    "fps": 18.0,
+    "frames": 18.0
+   },
+   "win": {
+    "cols": 6,
+    "crop": [
+     118,
+     39,
+     89,
+     197
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he2_sh2__nohead/win.webp",
+    "fps": 18.0,
+    "frames": 11.0
+   }
+  },
+  "fps": 18.0,
+  "frame_h": 351.0,
+  "frame_w": 335.0,
+  "ss": 2.0
+ },
+ "sword_skeleton__he3_sh3": {
+  "aabb": {
+   "pos": [
+    -85.7835159301758,
+    -55.6767616271973,
+    -76.7714767456055
+   ],
+   "size": [
+    161.183944702148,
+    169.130401611328,
+    121.829330444336
+   ]
+  },
+  "atlas": "res://assets/units/sword_skeleton.webp",
+  "clips": {
+   "attack_a": {
+    "cols": 3,
+    "crop": [
+     42,
+     60,
+     206,
+     176
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he3_sh3/attack_a.webp",
+    "fps": 18.0,
+    "frames": 17.0
+   },
+   "attack_b": {
+    "cols": 4,
+    "crop": [
+     45,
+     93,
+     178,
+     142
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he3_sh3/attack_b.webp",
+    "fps": 18.0,
+    "frames": 16.0
+   },
+   "damage": {
+    "cols": 3,
+    "crop": [
+     88,
+     84,
+     127,
+     153
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he3_sh3/damage.webp",
+    "fps": 18.0,
+    "frames": 9.0
+   },
+   "die": {
+    "cols": 4,
+    "crop": [
+     53,
+     58,
+     188,
+     189
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he3_sh3/die.webp",
+    "fps": 18.0,
+    "frames": 12.0
+   },
+   "idle": {
+    "cols": 6,
+    "crop": [
+     114,
+     93,
+     100,
+     142
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he3_sh3/idle.webp",
+    "fps": 18.0,
+    "frames": 23.0
+   },
+   "walk": {
+    "cols": 6,
+    "crop": [
+     114,
+     84,
+     105,
+     152
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he3_sh3/walk.webp",
+    "fps": 18.0,
+    "frames": 18.0
+   },
+   "win": {
+    "cols": 6,
+    "crop": [
+     118,
+     39,
+     96,
+     197
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he3_sh3/win.webp",
+    "fps": 18.0,
+    "frames": 11.0
+   }
+  },
+  "fps": 18.0,
+  "frame_h": 351.0,
+  "frame_w": 335.0,
+  "ss": 2.0
+ },
+ "sword_skeleton__he3_sh3__nohead": {
+  "aabb": {
+   "pos": [
+    -85.7835159301758,
+    -55.6767616271973,
+    -76.7714767456055
+   ],
+   "size": [
+    161.183944702148,
+    169.130401611328,
+    121.829330444336
+   ]
+  },
+  "atlas": "res://assets/units/sword_skeleton.webp",
+  "clips": {
+   "attack_a": {
+    "cols": 3,
+    "crop": [
+     42,
+     60,
+     206,
+     176
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he3_sh3__nohead/attack_a.webp",
+    "fps": 18.0,
+    "frames": 17.0
+   },
+   "attack_b": {
+    "cols": 4,
+    "crop": [
+     45,
+     93,
+     178,
+     142
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he3_sh3__nohead/attack_b.webp",
+    "fps": 18.0,
+    "frames": 16.0
+   },
+   "damage": {
+    "cols": 3,
+    "crop": [
+     88,
+     84,
+     127,
+     153
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he3_sh3__nohead/damage.webp",
+    "fps": 18.0,
+    "frames": 9.0
+   },
+   "idle": {
+    "cols": 6,
+    "crop": [
+     114,
+     93,
+     100,
+     142
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he3_sh3__nohead/idle.webp",
+    "fps": 18.0,
+    "frames": 23.0
+   },
+   "walk": {
+    "cols": 6,
+    "crop": [
+     114,
+     84,
+     105,
+     152
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he3_sh3__nohead/walk.webp",
+    "fps": 18.0,
+    "frames": 18.0
+   },
+   "win": {
+    "cols": 6,
+    "crop": [
+     117,
+     39,
+     97,
+     197
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he3_sh3__nohead/win.webp",
+    "fps": 18.0,
+    "frames": 11.0
+   }
+  },
+  "fps": 18.0,
+  "frame_h": 351.0,
+  "frame_w": 335.0,
+  "ss": 2.0
+ },
+ "sword_skeleton__he4_sh4": {
+  "aabb": {
+   "pos": [
+    -85.7835159301758,
+    -55.6767616271973,
+    -76.7714767456055
+   ],
+   "size": [
+    161.183944702148,
+    169.130401611328,
+    121.829330444336
+   ]
+  },
+  "atlas": "res://assets/units/sword_skeleton.webp",
+  "clips": {
+   "attack_a": {
+    "cols": 3,
+    "crop": [
+     42,
+     60,
+     206,
+     176
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he4_sh4/attack_a.webp",
+    "fps": 18.0,
+    "frames": 17.0
+   },
+   "attack_b": {
+    "cols": 4,
+    "crop": [
+     45,
+     93,
+     178,
+     142
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he4_sh4/attack_b.webp",
+    "fps": 18.0,
+    "frames": 16.0
+   },
+   "damage": {
+    "cols": 3,
+    "crop": [
+     90,
+     84,
+     124,
+     153
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he4_sh4/damage.webp",
+    "fps": 18.0,
+    "frames": 9.0
+   },
+   "die": {
+    "cols": 4,
+    "crop": [
+     53,
+     58,
+     184,
+     187
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he4_sh4/die.webp",
+    "fps": 18.0,
+    "frames": 12.0
+   },
+   "idle": {
+    "cols": 6,
+    "crop": [
+     114,
+     93,
+     100,
+     142
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he4_sh4/idle.webp",
+    "fps": 18.0,
+    "frames": 23.0
+   },
+   "walk": {
+    "cols": 6,
+    "crop": [
+     114,
+     84,
+     105,
+     152
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he4_sh4/walk.webp",
+    "fps": 18.0,
+    "frames": 18.0
+   },
+   "win": {
+    "cols": 6,
+    "crop": [
+     118,
+     39,
+     92,
+     197
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he4_sh4/win.webp",
+    "fps": 18.0,
+    "frames": 11.0
+   }
+  },
+  "fps": 18.0,
+  "frame_h": 351.0,
+  "frame_w": 335.0,
+  "ss": 2.0
+ },
+ "sword_skeleton__he4_sh4__nohead": {
+  "aabb": {
+   "pos": [
+    -85.7835159301758,
+    -55.6767616271973,
+    -76.7714767456055
+   ],
+   "size": [
+    161.183944702148,
+    169.130401611328,
+    121.829330444336
+   ]
+  },
+  "atlas": "res://assets/units/sword_skeleton.webp",
+  "clips": {
+   "attack_a": {
+    "cols": 3,
+    "crop": [
+     41,
+     60,
+     207,
+     176
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he4_sh4__nohead/attack_a.webp",
+    "fps": 18.0,
+    "frames": 17.0
+   },
+   "attack_b": {
+    "cols": 4,
+    "crop": [
+     45,
+     93,
+     178,
+     142
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he4_sh4__nohead/attack_b.webp",
+    "fps": 18.0,
+    "frames": 16.0
+   },
+   "damage": {
+    "cols": 3,
+    "crop": [
+     89,
+     84,
+     125,
+     153
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he4_sh4__nohead/damage.webp",
+    "fps": 18.0,
+    "frames": 9.0
+   },
+   "idle": {
+    "cols": 6,
+    "crop": [
+     114,
+     93,
+     100,
+     142
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he4_sh4__nohead/idle.webp",
+    "fps": 18.0,
+    "frames": 23.0
+   },
+   "walk": {
+    "cols": 6,
+    "crop": [
+     114,
+     84,
+     105,
+     152
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he4_sh4__nohead/walk.webp",
+    "fps": 18.0,
+    "frames": 18.0
+   },
+   "win": {
+    "cols": 6,
+    "crop": [
+     118,
+     39,
+     92,
+     197
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he4_sh4__nohead/win.webp",
+    "fps": 18.0,
+    "frames": 11.0
+   }
+  },
+  "fps": 18.0,
+  "frame_h": 351.0,
+  "frame_w": 335.0,
+  "ss": 2.0
+ },
+ "sword_skeleton__he5_sh5": {
+  "aabb": {
+   "pos": [
+    -85.7835159301758,
+    -55.6767616271973,
+    -76.7714767456055
+   ],
+   "size": [
+    161.183944702148,
+    169.130401611328,
+    121.829330444336
+   ]
+  },
+  "atlas": "res://assets/units/sword_skeleton.webp",
+  "clips": {
+   "attack_a": {
+    "cols": 3,
+    "crop": [
+     42,
+     60,
+     206,
+     176
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he5_sh5/attack_a.webp",
+    "fps": 18.0,
+    "frames": 17.0
+   },
+   "attack_b": {
+    "cols": 4,
+    "crop": [
+     45,
+     93,
+     178,
+     142
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he5_sh5/attack_b.webp",
+    "fps": 18.0,
+    "frames": 16.0
+   },
+   "damage": {
+    "cols": 3,
+    "crop": [
+     88,
+     84,
+     126,
+     153
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he5_sh5/damage.webp",
+    "fps": 18.0,
+    "frames": 9.0
+   },
+   "die": {
+    "cols": 4,
+    "crop": [
+     53,
+     58,
+     184,
+     186
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he5_sh5/die.webp",
+    "fps": 18.0,
+    "frames": 12.0
+   },
+   "idle": {
+    "cols": 6,
+    "crop": [
+     114,
+     93,
+     100,
+     142
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he5_sh5/idle.webp",
+    "fps": 18.0,
+    "frames": 23.0
+   },
+   "walk": {
+    "cols": 6,
+    "crop": [
+     114,
+     84,
+     105,
+     152
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he5_sh5/walk.webp",
+    "fps": 18.0,
+    "frames": 18.0
+   },
+   "win": {
+    "cols": 6,
+    "crop": [
+     117,
+     39,
+     93,
+     197
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he5_sh5/win.webp",
+    "fps": 18.0,
+    "frames": 11.0
+   }
+  },
+  "fps": 18.0,
+  "frame_h": 351.0,
+  "frame_w": 335.0,
+  "ss": 2.0
+ },
+ "sword_skeleton__he5_sh5__nohead": {
+  "aabb": {
+   "pos": [
+    -85.7835159301758,
+    -55.6767616271973,
+    -76.7714767456055
+   ],
+   "size": [
+    161.183944702148,
+    169.130401611328,
+    121.829330444336
+   ]
+  },
+  "atlas": "res://assets/units/sword_skeleton.webp",
+  "clips": {
+   "attack_a": {
+    "cols": 3,
+    "crop": [
+     42,
+     60,
+     206,
+     176
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he5_sh5__nohead/attack_a.webp",
+    "fps": 18.0,
+    "frames": 17.0
+   },
+   "attack_b": {
+    "cols": 4,
+    "crop": [
+     45,
+     93,
+     178,
+     142
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he5_sh5__nohead/attack_b.webp",
+    "fps": 18.0,
+    "frames": 16.0
+   },
+   "damage": {
+    "cols": 3,
+    "crop": [
+     88,
+     84,
+     126,
+     153
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he5_sh5__nohead/damage.webp",
+    "fps": 18.0,
+    "frames": 9.0
+   },
+   "idle": {
+    "cols": 6,
+    "crop": [
+     114,
+     93,
+     100,
+     142
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he5_sh5__nohead/idle.webp",
+    "fps": 18.0,
+    "frames": 23.0
+   },
+   "walk": {
+    "cols": 6,
+    "crop": [
+     114,
+     84,
+     105,
+     152
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he5_sh5__nohead/walk.webp",
+    "fps": 18.0,
+    "frames": 18.0
+   },
+   "win": {
+    "cols": 6,
+    "crop": [
+     118,
+     39,
+     92,
+     197
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he5_sh5__nohead/win.webp",
+    "fps": 18.0,
+    "frames": 11.0
+   }
+  },
+  "fps": 18.0,
+  "frame_h": 351.0,
+  "frame_w": 335.0,
+  "ss": 2.0
+ },
+ "sword_skeleton__he6_sh6": {
+  "aabb": {
+   "pos": [
+    -85.7835159301758,
+    -55.6767616271973,
+    -76.7714767456055
+   ],
+   "size": [
+    161.183944702148,
+    169.130401611328,
+    121.829330444336
+   ]
+  },
+  "atlas": "res://assets/units/sword_skeleton.webp",
+  "clips": {
+   "attack_a": {
+    "cols": 3,
+    "crop": [
+     42,
+     60,
+     206,
+     176
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he6_sh6/attack_a.webp",
+    "fps": 18.0,
+    "frames": 17.0
+   },
+   "attack_b": {
+    "cols": 4,
+    "crop": [
+     45,
+     93,
+     178,
+     142
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he6_sh6/attack_b.webp",
+    "fps": 18.0,
+    "frames": 16.0
+   },
+   "damage": {
+    "cols": 3,
+    "crop": [
+     88,
+     84,
+     124,
+     153
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he6_sh6/damage.webp",
+    "fps": 18.0,
+    "frames": 9.0
+   },
+   "die": {
+    "cols": 4,
+    "crop": [
+     53,
+     58,
+     187,
+     189
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he6_sh6/die.webp",
+    "fps": 18.0,
+    "frames": 12.0
+   },
+   "idle": {
+    "cols": 6,
+    "crop": [
+     114,
+     93,
+     100,
+     142
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he6_sh6/idle.webp",
+    "fps": 18.0,
+    "frames": 23.0
+   },
+   "walk": {
+    "cols": 6,
+    "crop": [
+     114,
+     84,
+     105,
+     152
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he6_sh6/walk.webp",
+    "fps": 18.0,
+    "frames": 18.0
+   },
+   "win": {
+    "cols": 4,
+    "crop": [
+     118,
+     39,
+     101,
+     197
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he6_sh6/win.webp",
+    "fps": 18.0,
+    "frames": 11.0
+   }
+  },
+  "fps": 18.0,
+  "frame_h": 351.0,
+  "frame_w": 335.0,
+  "ss": 2.0
+ },
+ "sword_skeleton__he6_sh6__nohead": {
+  "aabb": {
+   "pos": [
+    -85.7835159301758,
+    -55.6767616271973,
+    -76.7714767456055
+   ],
+   "size": [
+    161.183944702148,
+    169.130401611328,
+    121.829330444336
+   ]
+  },
+  "atlas": "res://assets/units/sword_skeleton.webp",
+  "clips": {
+   "attack_a": {
+    "cols": 3,
+    "crop": [
+     42,
+     61,
+     206,
+     175
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he6_sh6__nohead/attack_a.webp",
+    "fps": 18.0,
+    "frames": 17.0
+   },
+   "attack_b": {
+    "cols": 4,
+    "crop": [
+     45,
+     93,
+     178,
+     142
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he6_sh6__nohead/attack_b.webp",
+    "fps": 18.0,
+    "frames": 16.0
+   },
+   "damage": {
+    "cols": 3,
+    "crop": [
+     88,
+     84,
+     124,
+     153
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he6_sh6__nohead/damage.webp",
+    "fps": 18.0,
+    "frames": 9.0
+   },
+   "idle": {
+    "cols": 6,
+    "crop": [
+     114,
+     93,
+     100,
+     142
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he6_sh6__nohead/idle.webp",
+    "fps": 18.0,
+    "frames": 23.0
+   },
+   "walk": {
+    "cols": 6,
+    "crop": [
+     114,
+     84,
+     105,
+     152
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he6_sh6__nohead/walk.webp",
+    "fps": 18.0,
+    "frames": 18.0
+   },
+   "win": {
+    "cols": 4,
+    "crop": [
+     117,
+     39,
+     102,
+     197
+    ],
+    "file": "res://assets/unit_frames/sword_skeleton__he6_sh6__nohead/win.webp",
+    "fps": 18.0,
+    "frames": 11.0
+   }
+  },
+  "fps": 18.0,
+  "frame_h": 351.0,
+  "frame_w": 335.0,
+  "ss": 2.0
+ },
+ "swordboy": {
+  "aabb": {
+   "pos": [
+    -44.1232948303223,
+    -5.13413572311401,
+    -21.7048168182373
+   ],
+   "size": [
+    83.2651443481445,
+    93.8012237548828,
+    19.3337078094482
+   ]
+  },
+  "atlas": "res://assets/units/swordboy.webp",
+  "clips": {
+   "attack_a": {
+    "cols": 4,
+    "crop": [
+     45,
+     63,
+     121,
+     124
+    ],
+    "file": "res://assets/unit_frames/swordboy/attack_a.webp",
+    "fps": 18.0,
+    "frames": 11.0
+   },
+   "attack_b": {
+    "cols": 4,
+    "crop": [
+     45,
+     63,
+     121,
+     124
+    ],
+    "file": "res://assets/unit_frames/swordboy/attack_b.webp",
+    "fps": 18.0,
+    "frames": 11.0
+   },
+   "damage": {
+    "cols": 5,
+    "crop": [
+     47,
+     48,
+     116,
+     139
+    ],
+    "file": "res://assets/unit_frames/swordboy/damage.webp",
+    "fps": 18.0,
+    "frames": 10.0
+   },
+   "die": {
+    "cols": 5,
+    "crop": [
+     10,
+     12,
+     143,
+     180
+    ],
+    "file": "res://assets/unit_frames/swordboy/die.webp",
+    "fps": 18.0,
+    "frames": 14.0
+   },
+   "idle": {
+    "cols": 4,
+    "crop": [
+     45,
+     63,
+     121,
+     124
+    ],
+    "file": "res://assets/unit_frames/swordboy/idle.webp",
+    "fps": 18.0,
+    "frames": 11.0
+   },
+   "walk": {
+    "cols": 4,
+    "crop": [
+     42,
+     46,
+     119,
+     143
+    ],
+    "file": "res://assets/unit_frames/swordboy/walk.webp",
+    "fps": 18.0,
+    "frames": 12.0
+   },
+   "win": {
+    "cols": 6,
+    "crop": [
+     49,
+     48,
+     122,
+     134
+    ],
+    "file": "res://assets/unit_frames/swordboy/win.webp",
+    "fps": 18.0,
+    "frames": 17.0
+   }
+  },
+  "fps": 18.0,
+  "frame_h": 200.0,
+  "frame_w": 179.0,
+  "ss": 2.0
+ },
+ "swordsman": {
+  "aabb": {
+   "pos": [
+    -124.456558227539,
+    -98.1312103271484,
+    -94.5255584716797
+   ],
+   "size": [
+    276.441467285156,
+    281.035400390625,
+    188.288162231445
+   ]
+  },
+  "atlas": "res://assets/units/swordsman.webp",
+  "clips": {
+   "attack_a": {
+    "cols": 3,
+    "crop": [
+     196,
+     209,
+     175,
+     170
+    ],
+    "file": "res://assets/unit_frames/swordsman/attack_a.webp",
+    "fps": 18.0,
+    "frames": 9.0
+   },
+   "attack_b": {
+    "cols": 3,
+    "crop": [
+     218,
+     268,
+     165,
+     106
+    ],
+    "file": "res://assets/unit_frames/swordsman/attack_b.webp",
+    "fps": 18.0,
+    "frames": 12.0
+   },
+   "damage": {
+    "cols": 3,
+    "crop": [
+     207,
+     243,
+     105,
+     131
+    ],
+    "file": "res://assets/unit_frames/swordsman/damage.webp",
+    "fps": 18.0,
+    "frames": 9.0
+   },
+   "die": {
+    "cols": 5,
+    "crop": [
+     183,
+     184,
+     165,
+     208
+    ],
+    "file": "res://assets/unit_frames/swordsman/die.webp",
+    "fps": 18.0,
+    "frames": 15.0
+   },
+   "idle": {
+    "cols": 2,
+    "crop": [
+     218,
+     254,
+     88,
+     120
+    ],
+    "file": "res://assets/unit_frames/swordsman/idle.webp",
+    "fps": 18.0,
+    "frames": 2.0
+   },
+   "walk": {
+    "cols": 4,
+    "crop": [
+     213,
+     244,
+     97,
+     130
+    ],
+    "file": "res://assets/unit_frames/swordsman/walk.webp",
+    "fps": 18.0,
+    "frames": 12.0
+   },
+   "win": {
+    "cols": 6,
+    "crop": [
+     213,
+     194,
+     114,
+     180
+    ],
+    "file": "res://assets/unit_frames/swordsman/win.webp",
+    "fps": 18.0,
+    "frames": 17.0
+   }
+  },
+  "fps": 18.0,
+  "frame_h": 575.0,
+  "frame_w": 565.0,
+  "ss": 2.0
+ },
+ "torchboy": {
+  "aabb": {
+   "pos": [
+    -53.4071388244629,
+    -4.96460962295532,
+    -24.0244312286377
+   ],
+   "size": [
+    85.0823516845703,
+    92.6574630737305,
+    21.4605979919434
+   ]
+  },
+  "atlas": "res://assets/units/torchboy.webp",
+  "clips": {
+   "attack_a": {
+    "cols": 4,
+    "crop": [
+     64,
+     61,
+     109,
+     124
+    ],
+    "file": "res://assets/unit_frames/torchboy/attack_a.webp",
+    "fps": 18.0,
+    "frames": 11.0
+   },
+   "attack_b": {
+    "cols": 4,
+    "crop": [
+     64,
+     61,
+     109,
+     124
+    ],
+    "file": "res://assets/unit_frames/torchboy/attack_b.webp",
+    "fps": 18.0,
+    "frames": 11.0
+   },
+   "damage": {
+    "cols": 5,
+    "crop": [
+     65,
+     44,
+     108,
+     140
+    ],
+    "file": "res://assets/unit_frames/torchboy/damage.webp",
+    "fps": 18.0,
+    "frames": 10.0
+   },
+   "die": {
+    "cols": 4,
+    "crop": [
+     9,
+     6,
+     158,
+     184
+    ],
+    "file": "res://assets/unit_frames/torchboy/die.webp",
+    "fps": 18.0,
+    "frames": 16.0
+   },
+   "idle": {
+    "cols": 4,
+    "crop": [
+     64,
+     62,
+     109,
+     123
+    ],
+    "file": "res://assets/unit_frames/torchboy/idle.webp",
+    "fps": 18.0,
+    "frames": 11.0
+   },
+   "walk": {
+    "cols": 4,
+    "crop": [
+     61,
+     44,
+     110,
+     143
+    ],
+    "file": "res://assets/unit_frames/torchboy/walk.webp",
+    "fps": 18.0,
+    "frames": 12.0
+   },
+   "win": {
+    "cols": 4,
+    "crop": [
+     68,
+     48,
+     107,
+     136
+    ],
+    "file": "res://assets/unit_frames/torchboy/win.webp",
+    "fps": 18.0,
+    "frames": 16.0
+   }
+  },
+  "fps": 18.0,
+  "frame_h": 198.0,
+  "frame_w": 183.0,
+  "ss": 2.0
+ },
+ "vortex_book": {
+  "aabb": {
+   "pos": [
+    -151.874389648438,
+    61.9164848327637,
+    -71.0907516479492
+   ],
+   "size": [
+    78.2949523925781,
+    45.1479225158691,
+    71.0887680053711
+   ]
+  },
+  "atlas": "res://assets/units/vortex_book.webp",
+  "clips": {
+   "idle": {
+    "cols": 6,
+    "file": "res://assets/unit_frames/vortex_book/idle.webp",
+    "fps": 18.0,
+    "frames": 48.0
+   }
+  },
+  "fps": 18.0,
+  "frame_h": 103.0,
+  "frame_w": 169.0,
+  "ss": 2.0
+ },
+ "wiseman": {
+  "aabb": {
+   "pos": [
+    -76.4571304321289,
+    -11.1925144195557,
+    -18.5436973571777
+   ],
+   "size": [
+    127.286277770996,
+    107.168601989746,
+    10.9984521865845
+   ]
+  },
+  "atlas": "res://assets/units/wiseman.webp",
+  "clips": {
+   "attack_a": {
+    "cols": 3,
+    "crop": [
+     95,
+     46,
+     161,
+     154
+    ],
+    "file": "res://assets/unit_frames/wiseman/attack_a.webp",
+    "fps": 18.0,
+    "frames": 21.0
+   },
+   "attack_ab": {
+    "cols": 3,
+    "crop": [
+     96,
+     46,
+     160,
+     154
+    ],
+    "file": "res://assets/unit_frames/wiseman/attack_ab.webp",
+    "fps": 18.0,
+    "frames": 21.0
+   },
+   "attack_b": {
+    "cols": 3,
+    "crop": [
+     96,
+     46,
+     160,
+     154
+    ],
+    "file": "res://assets/unit_frames/wiseman/attack_b.webp",
+    "fps": 18.0,
+    "frames": 21.0
+   },
+   "damage": {
+    "cols": 4,
+    "crop": [
+     93,
+     47,
+     117,
+     154
+    ],
+    "file": "res://assets/unit_frames/wiseman/damage.webp",
+    "fps": 18.0,
+    "frames": 11.0
+   },
+   "die": {
+    "cols": 5,
+    "crop": [
+     6,
+     12,
+     215,
+     208
+    ],
+    "file": "res://assets/unit_frames/wiseman/die.webp",
+    "fps": 18.0,
+    "frames": 24.0
+   },
+   "idle": {
+    "cols": 4,
+    "crop": [
+     95,
+     42,
+     116,
+     158
+    ],
+    "file": "res://assets/unit_frames/wiseman/idle.webp",
+    "fps": 18.0,
+    "frames": 11.0
+   },
+   "walk": {
+    "cols": 4,
+    "crop": [
+     94,
+     39,
+     122,
+     162
+    ],
+    "file": "res://assets/unit_frames/wiseman/walk.webp",
+    "fps": 18.0,
+    "frames": 12.0
+   },
+   "win": {
+    "cols": 6,
+    "crop": [
+     88,
+     43,
+     123,
+     159
+    ],
+    "file": "res://assets/unit_frames/wiseman/win.webp",
+    "fps": 18.0,
+    "frames": 17.0
+   }
+  },
+  "fps": 18.0,
+  "frame_h": 227.0,
+  "frame_w": 267.0,
+  "ss": 2.0
+ },
+ "witch": {
+  "aabb": {
+   "pos": [
+    -66.0681076049805,
+    -13.8081874847412,
+    -2.66139221191406
+   ],
+   "size": [
+    231.935455322266,
+    113.721878051758,
+    2.3286509513855
+   ]
+  },
+  "atlas": "res://assets/units/witch.webp",
+  "clips": {
+   "attack_a": {
+    "cols": 3,
+    "crop": [
+     7,
+     41,
+     201,
+     167
+    ],
+    "file": "res://assets/unit_frames/witch/attack_a.webp",
+    "fps": 18.0,
+    "frames": 18.0
+   },
+   "attack_b": {
+    "cols": 3,
+    "crop": [
+     7,
+     41,
+     201,
+     167
+    ],
+    "file": "res://assets/unit_frames/witch/attack_b.webp",
+    "fps": 18.0,
+    "frames": 18.0
+   },
+   "bind": {
+    "cols": 1,
+    "crop": [
+     78,
+     45,
+     115,
+     163
+    ],
+    "file": "res://assets/unit_frames/witch/bind.webp",
+    "fps": 18.0,
+    "frames": 1.0
+   },
+   "damage": {
+    "cols": 4,
+    "crop": [
+     62,
+     45,
+     145,
+     163
+    ],
+    "file": "res://assets/unit_frames/witch/damage.webp",
+    "fps": 18.0,
+    "frames": 12.0
+   },
+   "die": {
+    "cols": 4,
+    "crop": [
+     77,
+     7,
+     393,
+     225
+    ],
+    "file": "res://assets/unit_frames/witch/die.webp",
+    "fps": 18.0,
+    "frames": 27.0
+   },
+   "idel": {
+    "cols": 4,
+    "crop": [
+     81,
+     41,
+     114,
+     167
+    ],
+    "file": "res://assets/unit_frames/witch/idel.webp",
+    "fps": 18.0,
+    "frames": 16.0
+   },
+   "walk": {
+    "cols": 6,
+    "crop": [
+     77,
+     39,
+     124,
+     171
+    ],
+    "file": "res://assets/unit_frames/witch/walk.webp",
+    "fps": 18.0,
+    "frames": 17.0
+   },
+   "win": {
+    "cols": 6,
+    "crop": [
+     77,
+     39,
+     126,
+     169
+    ],
+    "file": "res://assets/unit_frames/witch/win.webp",
+    "fps": 18.0,
+    "frames": 18.0
+   }
+  },
+  "fps": 18.0,
+  "frame_h": 240.0,
+  "frame_w": 476.0,
+  "ss": 2.0
+ }
+}

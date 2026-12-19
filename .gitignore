@@ -1,0 +1,33 @@
+# Godot
+.godot/
+*.import.tmp
+export_credentials.cfg
+# Build outputs (upload to GitHub Releases instead)
+*.dmg
+*.exe
+*.pck
+*.ipa
+*.apk
+*.aab
+build_out/
+# OS
+.DS_Store
+UPLOAD_GUIDE.txt
+README_preview.html
+
+# Web export for GitHub Pages
+!docs/index.pck
+
+# Developer caches, local credentials and signing files
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.mobileprovision
+*.keystore
+*.jks
+*.log
+*.zip
