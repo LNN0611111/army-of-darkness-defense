@@ -13,41 +13,12 @@ jobs:
     timeout-minutes: 25
     steps:
       - uses: actions/checkout@v4
-      - name: Verify and preserve the current release for rollback
-        shell: python
-        env:
-          GH_TOKEN: ${{ github.token }}
-        run: |
-          import hashlib, json, os, pathlib, subprocess, zipfile
-          base='repos/LNN0611111/army-of-darkness-defense/releases'
-          r=json.loads(subprocess.check_output(['gh','api',base+'/tags/motionfix-3']))
-          assert r['id']==489278196 and len(r['assets'])==12
-          out=pathlib.Path(os.environ['RUNNER_TEMP'])/'rollback'
-          out.mkdir()
-          for a in r['assets']:
-              if a['name']=='MotionFix3-update.zip':
-                  assert a['digest']=='sha256:dec0165b0796592234b62b37df93905dbefb628fce95f636372c45a9e8505b10'
-                  continue
-              assert a['name']==pathlib.Path(a['name']).name and a['name'].startswith(('AOD','SHA256SUMS','aod-web'))
-              path=out/a['name']
-              with path.open('wb') as f:
-                  subprocess.run(['gh','api','-H','Accept: application/octet-stream',base+'/assets/'+str(a['id'])],stdout=f,check=True)
-              with path.open('rb') as f:
-                  assert 'sha256:'+hashlib.file_digest(f,'sha256').hexdigest()==a['digest']
-          assert len(list(out.iterdir()))==11
-      - uses: actions/upload-artifact@v4
-        with:
-          name: previous-motionfix-3
-          path: ${{ runner.temp }}/rollback/
-          retention-days: 3
-          compression-level: 0
-          if-no-files-found: error
       - name: Verify, replace in place and check MotionFix 3
         shell: python
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          import os, pathlib, zipfile, hashlib, subprocess, json, urllib.request, time, concurrent.futures
+          import os, zipfile, hashlib, subprocess, json
           from pathlib import Path
           repo='LNN0611111/army-of-darkness-defense'
           rid=489278196
@@ -69,14 +40,6 @@ jobs:
               assert a['id']==i and a['name']==name
           def delete(i):
               gh(f'{api}/assets/{i}','-X','DELETE')
-          def upload(k):
-              p=tmp/k
-              req=urllib.request.Request('https://uploads.github.com/'+api+'/'+str(rid)+'/assets?name=next-'+k,headers={'Authorization':'Bearer '+os.environ['GH_TOKEN'],'Content-Type':'application/octet-stream','Content-Length':str(p.stat().st_size)},method='POST')
-              with p.open('rb') as f, urllib.request.urlopen(req,data=f,timeout=300) as response:
-                  a=json.load(response)
-              assert a['digest']==meta[k][2] and a['state']=='uploaded'
-              print('Prepared',k,flush=True)
-              return k,a['id']
           assert os.environ['GITHUB_REPOSITORY']==repo
           current=assets()
           assert current[bundle]['digest']==sha
@@ -85,7 +48,7 @@ jobs:
           assert digest(tmp/bundle)==sha
           with zipfile.ZipFile(tmp/bundle) as z:
               meta=json.loads(z.read('checks.json'))
-              assert len(meta)==11 and set(current)==set(meta)|{bundle}
+              assert len(meta)==11 and set(meta)|{bundle} <= set(current) <= set(meta)|{bundle}|{"next-"+k for k in meta}
               for k,(i,old,new) in meta.items():
                   assert k==Path(k).name and current[k]['id']==i and current[k]['digest']==old
                   z.extract(k,tmp)
@@ -104,12 +67,22 @@ jobs:
               subprocess.run(['git',*args],check=True)
           git('add','-f','--',*changed)
           git('-c','user.name=github-actions[bot]','-c','user.email=41898282+github-actions[bot]@users.noreply.github.com','commit','-m','Restore summon smoke and fix the Android black screen on startup')
-          with concurrent.futures.ThreadPoolExecutor(3) as pool:
-              newids=dict(pool.map(upload,meta))
+          paths=[]
+          for k in meta:
+              name='next-'+k
+              if name in current:
+                  assert current[name]['state']=='uploaded' and current[name]['digest']==meta[k][2]
+                  continue
+              (tmp/k).rename(tmp/name)
+              paths.append(str(tmp/name))
+          if paths:
+              subprocess.run(['gh','release','upload','motionfix-3','--repo',repo,*paths],check=True)
           ready=assets()
+          newids={k:ready['next-'+k]['id'] for k in meta}
           for k,(i,old,new) in meta.items():
               assert ready[k]['id']==i and ready[k]['digest']==old
               assert ready['next-'+k]['id']==newids[k] and ready['next-'+k]['digest']==new
+          assert set(ready)==set(meta)|{bundle}|{'next-'+k for k in meta}
           swapped=[]
           try:
               for k,(i,old,new) in meta.items():
@@ -121,7 +94,7 @@ jobs:
               git('push','origin','HEAD:main')
           except Exception:
               for k in reversed(swapped):
-                  rename(newids[k],'next-'+k)
+                  if assets().get(k,{}).get('id')==newids[k]: rename(newids[k],'next-'+k)
                   rename(meta[k][0],k)
               raise
           for k in meta:
