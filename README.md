@@ -223,18 +223,37 @@ From the repository root, run `python3 -m http.server 8000 --bind 127.0.0.1 --di
 
 在项目根目录运行上方命令，再打开本地游戏链接。浏览器需支持 WebGL 2。
 
-## 📦 Platforms / 支援平台
+## 📦 Platforms / 支援平台 / 支持平台
+
+<div align="center">
+
+<a href="https://lnn0611111.github.io/army-of-darkness-defense/"><img src="docs/media/aod-platforms.jpg" alt="Army of Darkness Defense running on a desktop, laptop, tablet and two phones" width="820"></a>
+
+**Play on desktop, tablet or phone**  
+Windows · macOS · Android · iOS · iPadOS · Web
+
+**電腦、平板、手機都能玩** · **电脑、平板、手机都能玩**
+
+</div>
 
 | Platform | Web link or build filename |
 |---|---|
 | 🌐 Web | [Play now](https://lnn0611111.github.io/army-of-darkness-defense/) |
-| 🍎 macOS · Apple silicon / Intel | [AOD-Mac.dmg](https://github.com/LNN0611111/army-of-darkness-defense/releases/download/motionfix-3/AOD-Mac.dmg) |
+| 🍎 macOS · 13+ (Apple silicon) / 11+ (Intel) | [AOD-Mac.dmg](https://github.com/LNN0611111/army-of-darkness-defense/releases/download/motionfix-3/AOD-Mac.dmg) |
 | 🪟 Windows x64 / ARM64 | [x86-64 · AOD.exe](https://github.com/LNN0611111/army-of-darkness-defense/releases/download/motionfix-3/AOD.exe) / [AOD-ARM64.exe](https://github.com/LNN0611111/army-of-darkness-defense/releases/download/motionfix-3/AOD-ARM64.exe) |
-| 📱 iOS / iPadOS | [AOD-iOS.ipa](https://github.com/LNN0611111/army-of-darkness-defense/releases/download/motionfix-3/AOD-iOS.ipa)（需自行簽署 / sideload） |
-| 🤖 Android | [AOD-Android.apk](https://github.com/LNN0611111/army-of-darkness-defense/releases/download/motionfix-3/AOD-Android.apk) |
+| 📱 iOS / iPadOS · 15.0+ · A12 or later | [AOD-iOS.ipa](https://github.com/LNN0611111/army-of-darkness-defense/releases/download/motionfix-3/AOD-iOS.ipa)（需自行簽署 / sideload） |
+| 🤖 Android · 7.0+ (API 24) · OpenGL ES 3.0+ | [AOD-Android.apk](https://github.com/LNN0611111/army-of-darkness-defense/releases/download/motionfix-3/AOD-Android.apk) |
 | Web export | [aod-web-html5.zip](https://github.com/LNN0611111/army-of-darkness-defense/releases/download/motionfix-3/aod-web-html5.zip) |
 | Game data (included in both Windows executables) | [AOD.pck](https://github.com/LNN0611111/army-of-darkness-defense/releases/download/motionfix-3/AOD.pck) |
 | Native source / Xcode project | [AOD-Source.zip](https://github.com/LNN0611111/army-of-darkness-defense/releases/download/motionfix-3/AOD-Source.zip) / [AOD-Xcode.zip](https://github.com/LNN0611111/army-of-darkness-defense/releases/download/motionfix-3/AOD-Xcode.zip) |
+
+**Installation minimums** are listed above. For the default graphics settings, we recommend Android 9+ with Vulkan or iOS/iPadOS 16+ with an A12 or newer chip.
+
+> **Can't install the app?** [Play in your browser](https://lnn0611111.github.io/army-of-darkness-defense/) with WebGL 2. Enjoy the same waves, troops and skills without installing anything. Performance may vary by device.
+>
+> 裝置未達安裝需求？可用支援 WebGL 2 的瀏覽器[直接遊玩](https://lnn0611111.github.io/army-of-darkness-defense/)。關卡、兵種和技能與原生版相同，流暢度依裝置而異。
+>
+> 设备未达到安装要求？可用支持 WebGL 2 的浏览器[直接游玩](https://lnn0611111.github.io/army-of-darkness-defense/)。关卡、兵种和技能与原生版相同，流畅度因设备而异。
 
 ## 🛠️ Build from source
 Open `Project/source/project.godot` with **Godot 4.7.2**. Scripts live in `Project/source/scripts` (`Project/GDScript` is a synced mirror).
