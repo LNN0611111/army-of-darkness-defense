@@ -1,8 +1,8 @@
 <div align="center">
 
-# ⚔️ AOD — Army of Darkness Defense
+# Army of Darkness Defense — A Faithful & Expanded Fan Remake
 
-### Godot 4.7.2 Remake & Free DLC Expansion · Up to 100 waves
+### Up to 100 Waves · Free DLC Expansion · Insane Mode · Cross-Platform Support
 
 **[English](#english) · [繁體中文](#zh-tw) · [简体中文](#zh-cn)**
 
