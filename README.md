@@ -1,6 +1,6 @@
 <div align="center">
 
-# Army of Darkness Defense — A Faithful & Expanded Fan Remake
+# Army of Darkness Defense — The 2011 Classic, Faithfully Recreated
 
 ### Up to 100 Waves · Free DLC Expansion · Insane Mode · Cross-Platform Support
 
