@@ -534,7 +534,12 @@ func transition(next: Callable, boot := false) -> void:
 	if boot:
 		# Hold black loading curtain cleanly while saved mobile Portrait orientation settles so menus never jump aspect.
 		var need_portrait_wait := PauseMenu.is_mobile() and PauseMenu.portrait_enabled and (vp0 == null or vp0.get_visible_rect().size.y <= vp0.get_visible_rect().size.x)
-		tw.tween_interval(0.32 if need_portrait_wait else 0.08)
+		# Android can spend the first frame recreating its surface after rotation.
+		# Draw the Loading badge before building the title and starting its audio.
+		var delay := 0.32 if need_portrait_wait else 0.08
+		if OS.get_name() == "Android" and DisplayServer.get_name() != "headless":
+			delay = 0.45
+		tw.tween_interval(delay)
 	else:
 		shade.modulate.a = 0.0
 		tw.tween_property(shade, "modulate:a", 1.0, 0.20)

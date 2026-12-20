@@ -4810,7 +4810,8 @@ func _spawn_granny_effect(model_uri: String, clip: String, at: Vector2, z: int,
 	if not ResourceLoader.exists(tex_path):
 		return null
 	var a := GrannyActor3D.new()
-	if not a.setup(model_uri, load(tex_path)):
+	if not a.setup(model_uri, load(tex_path)) or not a.has_clip(clip):
+		a.free()
 		return null
 	a.position = at
 	a.z_index = z
@@ -4882,6 +4883,9 @@ func _magic_words_summon(lvl: int) -> void:
 	if GameState.dlc_upgrades_unlocked() and lvl >= 11:
 		# DLC Magic Words (Lv 11-15): summon levels scale +2 per spell level (11->12, 12->14, 13->16, 14->18, 15->20).
 		sum_lvl = 10 + (lvl - 10) * 2
+	# All summoned allies appear on the same frame. Render the Mac poof once
+	# per cast, even on phones or a busy field, and share it across the group.
+	var summon_poof: GrannyActor3D = null
 	for i in range(1, n + 1):
 		var x := clampf(ash.position.x - 30.0 * float(i), ally_spawn_x, enemy_spawn_x - 40.0)
 		var u := _make_unit(type_name, sum_lvl, Unit.Team.ALLY)
@@ -4903,7 +4907,12 @@ func _magic_words_summon(lvl: int) -> void:
 		var tw := u.create_tween()
 		tw.tween_interval(0.25)
 		tw.tween_property(u, "modulate:a", 1.0, 0.5)
-		_spawn_poof(u)
+		if i == 1:
+			summon_poof = _spawn_granny_effect("mesh/objects/spells/poof.gr2", "poof", u.position, 5) as GrannyActor3D
+		if summon_poof == null:
+			_spawn_poof_sprite(u)
+		elif i > 1:
+			summon_poof.add_effect_copy(u.position - summon_poof.position)
 		_maybe_spawn_subordinates(u)
 
 static var _catapult_burst_atlas: AtlasTexture = null
@@ -4938,6 +4947,9 @@ func _spawn_poof(u: Unit) -> void:
 	var allow_3d_fx: bool = not PauseMenu.is_mobile() and GrannyActor3D.live_actor_count() < GrannyActor3D.max_3d_budget() and (fx_layer == null or fx_layer.get_child_count() < 50)
 	if allow_3d_fx and _spawn_granny_effect("mesh/objects/spells/poof.gr2", "poof", u.position, 5) != null:
 		return
+	_spawn_poof_sprite(u)
+
+func _spawn_poof_sprite(u: Unit) -> void:
 	if fx_layer == null:
 		return
 	if _poof_puff_atlas == null:

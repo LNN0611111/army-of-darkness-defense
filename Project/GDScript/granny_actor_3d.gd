@@ -422,6 +422,17 @@ func setup(model_uri: String, tex: Texture2D, stem_override := "") -> bool:
 		_live_3d_count += 1
 	return true
 
+func add_effect_copy(offset: Vector2) -> void:
+	# Use the live viewport, including its original pivot, scale and alpha.
+	# Parenting the copies here also removes them on wave teardown or clip end.
+	var replica := Sprite2D.new()
+	replica.centered = false
+	replica.texture = _vp.get_texture()
+	replica.texture_filter = _container.texture_filter
+	replica.transform = _container.get_transform()
+	replica.position += offset
+	_root.add_child(replica)
+
 func park_gpu(parked: bool) -> void:
 	## Shrink idle pre-allocated spell SubViewports (e.g. vortex/magic_words) to 1x1 so they consume zero VRAM between casts.
 	if _vp == null or not is_instance_valid(_vp) or _gpu_parked == parked:
