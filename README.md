@@ -32,6 +32,8 @@ The original iOS game was a 32-bit app. You can now defend the castle on **Windo
 
 **Up to 100 waves** — replay the 50 classic waves with the Wave Picker, or turn on the **Free DLC Expansion** for 50 more waves and Insane Mode.
 
+**One save for the challenge, another for the chaos.** I added multiple save slots so you can keep your main campaign intact. Go to **Options → Save Files** and choose **Save Copy**. You’ll switch straight to the copy. Try the DLC, turn it off again, or crank up your levels and steamroll a few early waves. Use **Load** to switch back anytime. The DLC switch applies to all saves, so check it when you switch back.
+
 ### 🎮 Original Content
 
 | Main menu | Battle gameplay |
@@ -47,7 +49,7 @@ The original iOS game was a 32-bit app. You can now defend the castle on **Windo
 
 ### 🔥 Free DLC Expansion
 
-> Enable **DLC Content** in Settings (turning it off never touches your save). Clearing Wave 50 unlocks raised level caps and these new mechanics:
+> Enable **DLC Content** in Settings (turn it off to return to classic mode without losing your DLC wave). Clearing Wave 50 unlocks raised level caps and these new mechanics:
 
 **DLC upgrade screen**
 
@@ -101,6 +103,8 @@ The original iOS game was a 32-bit app. You can now defend the castle on **Windo
 
 **最多可玩到第 100 波**。你可以自由選關，重溫經典的 50 波戰役，也可以開啟**免費 DLC 擴充內容**，再戰 50 波，挑戰 Insane 瘋狂模式。
 
+**一個存檔認真守城，另一個放手玩。** 我加入了多存檔功能。到「設定 → 存檔管理」選擇**「另存副本」**，遊戲就會自動切到副本。想開關 DLC 試試兩種玩法，或把等級調高，回前幾波痛快輾壓敵軍，都不會覆蓋原本的進度。想接著挑戰時，按「讀取」就能切回原存檔。DLC 開關由所有存檔共用，切回時記得確認一下。
+
 ### 🎮 原版內容
 
 | 遊戲主畫面 | 遊戲實機畫面 |
@@ -118,7 +122,7 @@ The original iOS game was a 32-bit app. You can now defend the castle on **Windo
 
 ### 🔥 免費 DLC 擴充內容
 
-> 於設定中勾選 **DLC Content** 開啟，關閉後不會影響原有進度；破完第 50 波後解鎖等級上限提升與以下新機制。
+> 於設定中勾選 **DLC Content** 開啟，關閉後會保留 DLC 波數並回到經典模式；破完第 50 波後解鎖等級上限提升與以下新機制。
 
 **DLC 升級介面一覽**
 
@@ -172,6 +176,8 @@ The original iOS game was a 32-bit app. You can now defend the castle on **Windo
 
 **最多可玩到第 100 波**。你可以自由选关，重温经典的 50 波战役，也可以开启**免费 DLC 扩展内容**，再战 50 波，挑战 Insane 疯狂模式。
 
+**一个存档认真守城，另一个放开玩。** 我加入了多存档功能。在“设置 → 存档管理”中选择**“另存副本”**，游戏就会自动切到副本。想开关 DLC 试试两种玩法，或把等级调高，回前几波痛快碾压敌军，都不会覆盖原来的进度。想接着挑战时，点“读取”就能切回原存档。所有存档共用同一个 DLC 开关，切回时记得确认一下。
+
 ### 🎮 原版内容
 
 | 游戏主画面 | 实机战斗 |
@@ -187,7 +193,7 @@ The original iOS game was a 32-bit app. You can now defend the castle on **Windo
 
 ### 🔥 免费 DLC 扩展内容
 
-> 在设置中勾选 **DLC Content** 开启，关闭不影响原有进度；通关第 50 波后解锁等级上限提升与以下新机制。
+> 在设置中勾选 **DLC Content** 开启，关闭后会保留 DLC 波数并回到经典模式；通关第 50 波后解锁等级上限提升与以下新机制。
 
 **DLC 升级界面一览**
 
