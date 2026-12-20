@@ -24,7 +24,11 @@ The original Godot rebuild is by [Sparky125](https://github.com/Sparky125/aod-re
 
 [Play in your browser](https://lnn0611111.github.io/army-of-darkness-defense/)
 
-The original 2011 iOS release of *Army of Darkness Defense* shipped only as a 32-bit app. This Godot remake brings the fight back to the screens we use today. Defend the Necronomicon on **Windows (x64 or ARM64), macOS (Apple silicon or Intel), Android, iPhone and iPad**, or play in a **WebGL 2 browser** on a compatible computer, tablet or phone. The iOS and iPadOS package requires your own signature.
+**For everyone who defended the Necronomicon alongside Ash in 2011, and everyone stepping into the castle for the first time.**
+
+My goal is to make this one of the most complete and faithful fan remakes of *Army of Darkness Defense* to date. I started with [Sparky125](https://github.com/Sparky125/aod-rebuild)’s Godot rebuild and compared it side by side with the original. I fine-tuned the animations, combat balance and skill effects, right down to the rhythm of Ash’s chainsaw swings and how far a shotgun blast knocks enemies back.
+
+The original iOS game was a 32-bit app. You can now defend the castle on **Windows (x64 or ARM64), macOS (Apple silicon or Intel), Android, iPhone and iPad**, or play in a **WebGL 2 browser** on a compatible computer, tablet or phone. The iOS and iPadOS package requires your own signature.
 
 **Up to 100 waves** — replay the 50 classic waves with the Wave Picker, or turn on the **Free DLC Expansion** for 50 more waves and Insane Mode.
 
@@ -89,7 +93,11 @@ The original 2011 iOS release of *Army of Darkness Defense* shipped only as a 32
 
 [線上遊玩](https://lnn0611111.github.io/army-of-darkness-defense/)
 
-2011 年推出的《Army of Darkness Defense》iOS 原版只支援 32 位元，換了新手機，許多老玩家也就告別了那座城堡。這次用 Godot 重製，讓大家能在 **Windows（x64、ARM64）、macOS（Apple 晶片、Intel）、Android、iPhone 和 iPad** 上重返戰場，也能在支援 **WebGL 2** 的電腦、平板或手機瀏覽器直接遊玩。iOS 與 iPadOS 安裝檔需自行簽署。
+**獻給 2011 年曾與 Ash 並肩守護死亡之書的你，也獻給第一次踏進這座城堡的你。**
+
+我希望這能成為迄今最完整、最忠於原作的《Army of Darkness Defense》粉絲復刻版之一。我以 [Sparky125](https://github.com/Sparky125/aod-rebuild) 的 Godot 重建版為基礎，反覆對照原版。從 Ash 揮動電鋸的節奏到霰彈槍擊退敵人的距離，我一點一點調整動畫、戰鬥數值與技能效果，想把當年守城的手感帶回來。
+
+當年的 iOS 原版只支援 32 位元。如今，你可以在 **Windows（x64、ARM64）、macOS（Apple 晶片、Intel）、Android、iPhone 和 iPad** 上重返戰場，也能在支援 **WebGL 2** 的電腦、平板或手機瀏覽器直接遊玩。iOS 與 iPadOS 安裝檔需自行簽署。
 
 **最多可玩到第 100 波**。你可以自由選關，重溫經典的 50 波戰役，也可以開啟**免費 DLC 擴充內容**，再戰 50 波，挑戰 Insane 瘋狂模式。
 
@@ -156,7 +164,11 @@ The original 2011 iOS release of *Army of Darkness Defense* shipped only as a 32
 
 [在线游玩](https://lnn0611111.github.io/army-of-darkness-defense/)
 
-2011 年推出的《Army of Darkness Defense》iOS 原版只支持 32 位，换了新手机，许多老玩家也就告别了那座城堡。这次用 Godot 重制，让大家能在 **Windows（x64、ARM64）、macOS（Apple 芯片、Intel）、Android、iPhone 和 iPad** 上重返战场，也能在支持 **WebGL 2** 的电脑、平板或手机浏览器直接游玩。iOS 与 iPadOS 安装包需自行签名。
+**献给 2011 年曾与 Ash 并肩守护死亡之书的你，也献给第一次踏进这座城堡的你。**
+
+我希望这能成为迄今最完整、最忠于原作的《Army of Darkness Defense》粉丝复刻版之一。我以 [Sparky125](https://github.com/Sparky125/aod-rebuild) 的 Godot 重建版为基础，反复对照原版。从 Ash 挥动电锯的节奏到霰弹枪击退敌人的距离，我一点点调整动画、战斗数值和技能效果，想把当年守城的手感带回来。
+
+当年的 iOS 原版只支持 32 位。如今，你可以在 **Windows（x64、ARM64）、macOS（Apple 芯片、Intel）、Android、iPhone 和 iPad** 上重返战场，也能在支持 **WebGL 2** 的电脑、平板或手机浏览器直接游玩。iOS 与 iPadOS 安装包需自行签名。
 
 **最多可玩到第 100 波**。你可以自由选关，重温经典的 50 波战役，也可以开启**免费 DLC 扩展内容**，再战 50 波，挑战 Insane 疯狂模式。
 
